@@ -44,6 +44,6 @@ void main() {
       () {
     final result = suggestMeals(sampleMeals, {});
 
-    expect(result.map((meal) => meal.prepMinutes), [15, 18, 20]);
+    expect(result.map((meal) => meal.prepMinutes), [15, 18, 20, 25]);
   });
 }

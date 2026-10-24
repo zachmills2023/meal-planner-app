@@ -1,26 +1,47 @@
-# Meal Planner App Starter
+# Meal Planner App
 
-This folder contains a Flutter app written in Dart, intended to share its
-application code across Linux desktop and mobile. The current screen is a
-"Hello, world!" example built with Flutter's built-in widgets. The sample meal
-data and suggestion logic are also here for you to explore as you expand the
-app. There is no paid API, AI model, database, or extra package.
+This Flutter/Dart app targets Android and iOS; Linux desktop is enabled as a
+development convenience. The current UI has a searchable recipe browser,
+recipe details, and a weekly planner for breakfast, lunch, and dinner across
+seven days. Users can assign, change, or remove a recipe, adjust planned
+servings, view scaled ingredients, and open a combined shopping list for the
+week. Recipes and the weekly plan are stored in a local SQLite database. The
+four sample recipes seed a relational catalog with separate ingredient and
+instruction records. Existing weekly plans saved by the earlier prototype are
+migrated from shared preferences the first time the database-backed planner
+opens. The recipe ID rename for Teriyaki Chicken is also migrated without
+losing its ingredients, instructions, or existing weekly-plan assignments. The
+user has confirmed the app runs on Linux desktop and an Android emulator. iOS
+has not been tested.
+
+There is no nutrition database or paid API/AI model.
 
 ## Project files
 
 - `pubspec.yaml` tells Flutter the app's package name, Dart version range, and
-  dependencies. For now, Flutter itself is the only dependency.
-- `lib/main.dart` starts the app and builds the Hello World screen. `main()` is
-  the entry point; `HelloWorldApp` describes the screen as Flutter widgets.
+  dependencies. SQLite is used for the recipe catalog and weekly plan;
+  `shared_preferences` remains only to migrate plans created by the earlier
+  prototype.
+- `lib/main.dart` starts the app and builds its navigation, recipe browser,
+  recipe details, and database-backed weekly planner. `main()` opens the
+  database before showing the app.
+- `lib/meal_database.dart` creates the SQLite schema, seeds the initial sample
+  catalog, and provides recipe and weekly-plan queries.
 - `lib/meal.dart` defines `Meal` recipes, structured `Ingredient` quantities
-  and units, serving counts, preparation steps, and sample recipes.
+  and units, planned servings, shopping-list aggregation, and sample recipes.
 - `lib/meal_suggester.dart` contains the recommendation rule. It ranks meals
   with more selected ingredients first, then uses shorter preparation time to
-  break ties. This is ordinary, explainable app logic, not generative AI.
-- `test/meal_test.dart` checks sample recipe completeness and immutable lists.
+  break ties. This is ordinary, explainable app logic, not generative AI; it is
+  not connected to the current UI.
+- `test/meal_test.dart` checks sample recipe completeness, scaling, shopping
+  list aggregation, and immutable lists.
 - `test/meal_suggester_test.dart` checks the recommendation rule with a few
   examples.
-- `test/widget_test.dart` checks that the app displays "Hello, world!".
+- `test/meal_database_test.dart` verifies catalog seeding and that weekly plans
+  survive closing and reopening the SQLite database.
+- `test/widget_test.dart` checks the recipe browser, recipe details, weekly
+  planning, scaled ingredients, shopping list UI, and restoring the plan in a
+  newly created app widget.
 
 ## Get it running
 
@@ -30,7 +51,12 @@ Install the Flutter SDK and follow the setup instructions for your target:
 - Linux desktop dependencies: <https://docs.flutter.dev/platform-integration/linux/setup>
 - Android development: <https://docs.flutter.dev/platform-integration/android/setup>
 
-From this folder, enable the Linux desktop runner (one time):
+Open this folder (the one containing `pubspec.yaml`) as the Flutter project in
+Android Studio. Enable the Flutter and Dart plugins, and set Android Studio's
+Flutter SDK path to the installed Flutter SDK directory (not its `bin`
+subdirectory). The Android module is in `android/`.
+
+If the Linux runner is missing, enable it once from this folder:
 
 ```sh
 flutter create --platforms=linux .
@@ -68,12 +94,12 @@ tests cannot run until the SDK is available.
 
 `lib/meal_suggester.dart` ranks meals by the number of selected ingredients,
 then by shorter preparation time. It is ordinary, explainable app logic, not
-generative AI. The current Hello World screen does not use this code yet.
+generative AI. The current UI does not use this code yet.
 
 ## Suggested next steps
 
-1. Replace the Hello World screen with recipe browsing and detail views.
-2. Add dietary preferences and explicit filters before considering them in
-   recommendations.
-3. Decide how to save a weekly plan; keep storage local unless the project
-   later needs accounts or syncing.
+1. Replace the small seeded sample catalog with a substantial catalog whose
+   source and license permit the intended project use.
+2. Add explicit dietary/allergy filters, then connect the rule-based
+   recommender to the UI.
+3. Add nutrition estimates.
