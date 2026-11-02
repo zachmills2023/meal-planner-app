@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'meal.dart';
@@ -8,7 +9,11 @@ import 'meal_database.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  final database = await MealPlannerDatabase.open();
+  final usdaDatasetJson =
+      await rootBundle.loadString('data/FoodData_Recipe.json');
+  final database = await MealPlannerDatabase.open(
+    usdaDatasetJson: usdaDatasetJson,
+  );
   runApp(MealPlannerApp(database: database));
 }
 

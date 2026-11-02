@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:path/path.dart' as p;
@@ -5,6 +6,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 import 'meal.dart';
+import 'usda_food.dart';
 
 class MealPlannerDatabase {
   MealPlannerDatabase._(this._database);
@@ -15,13 +17,14 @@ class MealPlannerDatabase {
     DatabaseFactory? factory,
     String? path,
     Iterable<Meal>? catalogSeeds,
+    String? usdaDatasetJson,
   }) async {
     final databaseFactory = factory ?? await _platformDatabaseFactory();
     final databasePath = path ?? await _platformDatabasePath();
     final database = await databaseFactory.openDatabase(
       databasePath,
       options: OpenDatabaseOptions(
-        version: 2,
+        version: 3,
         onConfigure: (database) async {
           await database.execute('PRAGMA foreign_keys = ON');
         },
@@ -31,6 +34,9 @@ class MealPlannerDatabase {
     );
     final plannerDatabase = MealPlannerDatabase._(database);
     await plannerDatabase._seedMeals(catalogSeeds ?? sampleMeals);
+    if (usdaDatasetJson != null) {
+      await plannerDatabase.importUsdaDataset(usdaDatasetJson);
+    }
     return plannerDatabase;
   }
 
@@ -93,6 +99,7 @@ class MealPlannerDatabase {
         PRIMARY KEY (day, slot)
       )
     ''');
+    await _createUsdaSchema(database);
   }
 
   static Future<void> _upgradeSchema(
@@ -117,6 +124,275 @@ class MealPlannerDatabase {
         );
       }
     }
+    if (oldVersion < 3) {
+      await _createUsdaSchema(database);
+    }
+  }
+
+  static Future<void> _createUsdaSchema(DatabaseExecutor database) async {
+    await database.execute('''
+      CREATE TABLE usda_foods (
+        fdc_id INTEGER PRIMARY KEY,
+        description TEXT NOT NULL,
+        category TEXT,
+        data_type TEXT NOT NULL
+      )
+    ''');
+    await database.execute(
+      'CREATE INDEX usda_foods_description_idx '
+      'ON usda_foods(description COLLATE NOCASE)',
+    );
+    await database.execute('''
+      CREATE TABLE usda_nutrients (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        fdc_id INTEGER NOT NULL REFERENCES usda_foods(fdc_id)
+          ON DELETE CASCADE,
+        nutrient_number TEXT,
+        name TEXT NOT NULL,
+        unit TEXT NOT NULL,
+        amount REAL,
+        UNIQUE (fdc_id, nutrient_number)
+      )
+    ''');
+    await database.execute('''
+      CREATE TABLE usda_portions (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        fdc_id INTEGER NOT NULL REFERENCES usda_foods(fdc_id)
+          ON DELETE CASCADE,
+        position INTEGER NOT NULL,
+        amount REAL,
+        unit TEXT,
+        modifier TEXT NOT NULL,
+        gram_weight REAL NOT NULL,
+        UNIQUE (fdc_id, position)
+      )
+    ''');
+  }
+
+  Future<void> importUsdaDataset(String datasetJson) async {
+    final existingFoods = await _database.rawQuery(
+      'SELECT COUNT(*) AS count FROM usda_foods',
+    );
+    if ((existingFoods.single['count']! as int) > 0) {
+      return;
+    }
+
+    final decoded = jsonDecode(datasetJson);
+    if (decoded is! Map<String, dynamic> ||
+        decoded['FoundationFoods'] is! List) {
+      throw const FormatException(
+        'USDA dataset must contain a FoundationFoods list.',
+      );
+    }
+
+    final foods = <UsdaFood>[];
+    for (final record in decoded['FoundationFoods'] as List) {
+      if (record == null) {
+        continue;
+      }
+      if (record is! Map<String, dynamic>) {
+        throw const FormatException('USDA food records must be objects.');
+      }
+      foods.add(_parseUsdaFood(record));
+    }
+
+    await _database.transaction((transaction) async {
+      final batch = transaction.batch();
+      for (final food in foods) {
+        batch.insert('usda_foods', {
+          'fdc_id': food.fdcId,
+          'description': food.description,
+          'category': food.category,
+          'data_type': food.dataType,
+        });
+        for (final nutrient in food.nutrients) {
+          batch.insert('usda_nutrients', {
+            'fdc_id': food.fdcId,
+            'nutrient_number': nutrient.number,
+            'name': nutrient.name,
+            'unit': nutrient.unit,
+            'amount': nutrient.amount,
+          });
+        }
+        for (var index = 0; index < food.portions.length; index++) {
+          final portion = food.portions[index];
+          batch.insert('usda_portions', {
+            'fdc_id': food.fdcId,
+            'position': index,
+            'amount': portion.amount,
+            'unit': portion.unit,
+            'modifier': portion.modifier,
+            'gram_weight': portion.gramWeight,
+          });
+        }
+      }
+      await batch.commit(noResult: true);
+    });
+  }
+
+  static UsdaFood _parseUsdaFood(Map<String, dynamic> record) {
+    final fdcId = record['fdcId'];
+    final description = record['description'];
+    if (fdcId is! int || description is! String || description.isEmpty) {
+      throw const FormatException(
+        'USDA food records require an integer fdcId and description.',
+      );
+    }
+
+    final nutrients = <UsdaNutrient>[];
+    final nutrientRecords = record['foodNutrients'];
+    if (nutrientRecords is List) {
+      for (final nutrientRecord in nutrientRecords) {
+        if (nutrientRecord == null) {
+          continue;
+        }
+        if (nutrientRecord is! Map<String, dynamic>) {
+          throw const FormatException('USDA nutrients must be objects.');
+        }
+        final nutrient = nutrientRecord['nutrient'];
+        if (nutrient is! Map<String, dynamic>) {
+          continue;
+        }
+        final number = nutrient['number'];
+        final name = nutrient['name'];
+        final unit = nutrient['unitName'];
+        final amount = nutrientRecord['amount'];
+        if ((number != null && number is! String) ||
+            name is! String ||
+            unit is! String ||
+            (amount != null && amount is! num)) {
+          continue;
+        }
+        nutrients.add(
+          UsdaNutrient(
+            number: number is String && number.isNotEmpty ? number : null,
+            name: name,
+            unit: unit,
+            amount: (amount as num?)?.toDouble(),
+          ),
+        );
+      }
+    }
+
+    final portions = <UsdaPortion>[];
+    final portionRecords = record['foodPortions'];
+    if (portionRecords is List) {
+      for (final portionRecord in portionRecords) {
+        if (portionRecord == null) {
+          continue;
+        }
+        if (portionRecord is! Map<String, dynamic>) {
+          throw const FormatException('USDA portions must be objects.');
+        }
+        final gramWeight = portionRecord['gramWeight'];
+        if (gramWeight is! num || gramWeight <= 0) {
+          continue;
+        }
+        final measureUnit = portionRecord['measureUnit'];
+        portions.add(
+          UsdaPortion(
+            amount: (portionRecord['amount'] as num?)?.toDouble(),
+            unit: measureUnit is Map<String, dynamic>
+                ? measureUnit['name'] as String?
+                : null,
+            modifier: portionRecord['modifier'] as String? ?? '',
+            gramWeight: gramWeight.toDouble(),
+          ),
+        );
+      }
+    }
+
+    final foodCategory = record['foodCategory'];
+    return UsdaFood(
+      fdcId: fdcId,
+      description: description,
+      category: foodCategory is Map<String, dynamic>
+          ? foodCategory['description'] as String?
+          : null,
+      dataType: record['dataType'] as String? ?? 'Foundation',
+      nutrients: List.unmodifiable(nutrients),
+      portions: List.unmodifiable(portions),
+    );
+  }
+
+  Future<List<UsdaFood>> searchUsdaFoods(
+    String query, {
+    int limit = 50,
+  }) async {
+    if (limit <= 0) {
+      throw ArgumentError.value(limit, 'limit', 'Must be greater than zero.');
+    }
+    final normalizedQuery = query.trim();
+    final rows = await _database.query(
+      'usda_foods',
+      where: normalizedQuery.isEmpty ? null : 'description LIKE ?',
+      whereArgs: normalizedQuery.isEmpty ? null : ['%$normalizedQuery%'],
+      orderBy: 'description COLLATE NOCASE',
+      limit: limit,
+    );
+    return rows
+        .map(
+          (row) => UsdaFood(
+            fdcId: row['fdc_id']! as int,
+            description: row['description']! as String,
+            category: row['category'] as String?,
+            dataType: row['data_type']! as String,
+            nutrients: const [],
+            portions: const [],
+          ),
+        )
+        .toList(growable: false);
+  }
+
+  Future<UsdaFood?> getUsdaFood(int fdcId) async {
+    final foodRows = await _database.query(
+      'usda_foods',
+      where: 'fdc_id = ?',
+      whereArgs: [fdcId],
+      limit: 1,
+    );
+    if (foodRows.isEmpty) {
+      return null;
+    }
+    final nutrientRows = await _database.query(
+      'usda_nutrients',
+      where: 'fdc_id = ?',
+      whereArgs: [fdcId],
+      orderBy: 'name COLLATE NOCASE',
+    );
+    final portionRows = await _database.query(
+      'usda_portions',
+      where: 'fdc_id = ?',
+      whereArgs: [fdcId],
+      orderBy: 'position',
+    );
+    final row = foodRows.single;
+    return UsdaFood(
+      fdcId: row['fdc_id']! as int,
+      description: row['description']! as String,
+      category: row['category'] as String?,
+      dataType: row['data_type']! as String,
+      nutrients: List.unmodifiable(
+        nutrientRows.map(
+          (nutrient) => UsdaNutrient(
+            number: nutrient['nutrient_number'] as String?,
+            name: nutrient['name']! as String,
+            unit: nutrient['unit']! as String,
+            amount: (nutrient['amount'] as num?)?.toDouble(),
+          ),
+        ),
+      ),
+      portions: List.unmodifiable(
+        portionRows.map(
+          (portion) => UsdaPortion(
+            amount: (portion['amount'] as num?)?.toDouble(),
+            unit: portion['unit'] as String?,
+            modifier: portion['modifier']! as String,
+            gramWeight: (portion['gram_weight']! as num).toDouble(),
+          ),
+        ),
+      ),
+    );
   }
 
   Future<void> _seedMeals(Iterable<Meal> meals) async {

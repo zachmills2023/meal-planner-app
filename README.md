@@ -14,7 +14,15 @@ losing its ingredients, instructions, or existing weekly-plan assignments. The
 user has confirmed the app runs on Linux desktop and an Android emulator. iOS
 has not been tested.
 
-There is no nutrition database or paid API/AI model.
+The app also bundles a USDA FoodData Central Foundation Foods snapshot. On
+startup, it loads the JSON asset and imports its 363 valid food records,
+nutrients, and household portions into separate SQLite tables when those
+tables are empty; 32 empty entries in the supplied dataset are skipped. The
+database supports searching foods by description and retrieving a food's
+nutrients and portions. This is data-layer support only: there is no USDA
+browser in the UI yet, and recipe-ingredient matching, supported unit
+conversions, and recipe nutrition estimates remain unimplemented. USDA
+FoodData Central is credited as the source. No paid API or AI model is used.
 
 ## Project files
 
@@ -23,12 +31,19 @@ There is no nutrition database or paid API/AI model.
   `shared_preferences` remains only to migrate plans created by the earlier
   prototype.
 - `lib/main.dart` starts the app and builds its navigation, recipe browser,
-  recipe details, and database-backed weekly planner. `main()` opens the
-  database before showing the app.
+  recipe details, and database-backed weekly planner. `main()` loads the USDA
+  JSON asset and opens the database before showing the app.
 - `lib/meal_database.dart` creates the SQLite schema, seeds the initial sample
-  catalog, and provides recipe and weekly-plan queries.
+  catalog, imports the bundled USDA dataset when the USDA tables are empty,
+  and provides recipe, USDA food, and weekly-plan queries.
 - `lib/meal.dart` defines `Meal` recipes, structured `Ingredient` quantities
   and units, planned servings, shopping-list aggregation, and sample recipes.
+- `lib/usda_food.dart` defines USDA food, nutrient, and household portion
+  records.
+- `data/FoodData_Recipe.json` contains the bundled USDA Foundation Foods
+  snapshot (about 6.7 MB). USDA requests source credit; suggested citation:
+  U.S. Department of Agriculture, Agricultural Research Service. FoodData
+  Central. <https://fdc.nal.usda.gov/>.
 - `lib/meal_suggester.dart` contains the recommendation rule. It ranks meals
   with more selected ingredients first, then uses shorter preparation time to
   break ties. This is ordinary, explainable app logic, not generative AI; it is
@@ -39,6 +54,9 @@ There is no nutrition database or paid API/AI model.
   examples.
 - `test/meal_database_test.dart` verifies catalog seeding and that weekly plans
   survive closing and reopening the SQLite database.
+- `test/usda_database_test.dart` verifies importing and searching the USDA
+  foods, preserving nutrient amounts and serving portions, and idempotent
+  imports, including null nutrient amounts.
 - `test/widget_test.dart` checks the recipe browser, recipe details, weekly
   planning, scaled ingredients, shopping list UI, and restoring the plan in a
   newly created app widget.
@@ -102,4 +120,7 @@ generative AI. The current UI does not use this code yet.
    source and license permit the intended project use.
 2. Add explicit dietary/allergy filters, then connect the rule-based
    recommender to the UI.
-3. Add nutrition estimates.
+3. Match recipe ingredients to appropriate USDA foods, implement only
+   supported unit conversions, and add tested, clearly labeled nutrition
+   estimates. The USDA records are available in SQLite but are not yet shown
+   or used by the UI.
