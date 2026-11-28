@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "status": "review_only_not_app_catalog",
+  "dataset": "OpenRecipes",
+  "dataset_source_url": "https://github.com/fictivekin/openrecipes",
+  "dataset_license": "CC BY 3.0",
+  "dataset_license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "dataset_license_verified_by_project_owner": true,
+  "source_file": "recipeItems.json",
+  "source_sha256": "201abcfc622e306648880100661eaf004454a40bcb4665076648748e7de20330",
+  "source_record_count": 173278,
+  "selection_method": "One candidate per source; prefer available dataset directions, cook time, a simple yield, and a moderate ingredient count.",
+  "review_note": "The dataset license does not by itself establish reuse rights for every linked source. Verify per-recipe provenance and rights, review ingredient data, and provide or verify directions before approving any entry for the app.",
+  "recipes": [
+    {
+      "id": "openrecipes:54dbed2296cc62584b7a9cda",
+      "source_record_id": "54dbed2296cc62584b7a9cda",
+      "name": "Kale Quinoa Bites",
+      "source": "101cookbooks",
+      "source_url": "http://www.101cookbooks.com/archives/kale-quinoa-bites-recipe.html",
+      "source_yield": "Makes 2 dozen mini-bites.",
+      "source_prep_time": "PT10M",
+      "source_cook_time": "PT25M",
+      "raw_ingredients": [
+        "unsalted butter",
+        "2 1/2 cups cooked quinoa, at room temperature",
+        "4 large eggs, beaten",
+        "scant 1/2 teaspoon fine grain sea salt",
+        "1 small onion, finely chopped",
+        "1/2 cup crumbled feta",
+        "1 clove garlic, minced",
+        "1 cup very finely chopped kale",
+        "1/2 cup shelled edamame",
+        "3/4 cup breadcrumbs",
+        "to serve: avocado, chives."
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:516c18e996cc62548fd28377",
+      "source_record_id": "516c18e996cc62548fd28377",
+      "name": "'But Why Is The Rum Gone?' Grilled Shrimp",
+      "source": "allrecipes",
+      "source_url": "http://allrecipes.com/Recipe/But-Why-Is-The-Rum-Gone-Grilled-Shrimp/Detail.aspx",
+      "source_yield": "6 servings",
+      "source_prep_time": "PT20M",
+      "source_cook_time": "PT5M",
+      "raw_ingredients": [
+        "1/4 cup chopped fresh mint leaves",
+        "1/3 cup white sugar",
+        "1 shallot, minced",
+        "1/3 cup white rum",
+        "1/4 cup fresh lime juice",
+        "1 teaspoon freshly grated lime zest, or more to taste",
+        "1 teaspoon salt",
+        "ground black pepper to taste",
+        "1 1/2 pounds peeled and deveined medium shrimp, tail-on",
+        "2 tablespoons fresh lime juice"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:53545fd596cc6269f31f71b3",
+      "source_record_id": "53545fd596cc6269f31f71b3",
+      "name": "Almond Joy Homemade Granola Recipe",
+      "source": "aspicyperspective",
+      "source_url": "http://www.aspicyperspective.com/2014/04/almond-joy-homemade-granola-recipe.html",
+      "source_yield": "6 cups",
+      "source_prep_time": "PT5M",
+      "source_cook_time": "PT25M",
+      "raw_ingredients": [
+        "2 cups rolled oats",
+        "1 1/2 cups sliced almonds",
+        "1/4 cups unsweetened cocoa powder",
+        "3/4 tsp. ground cinnamon",
+        "1 tsp. instant coffee granules",
+        "1/2 tsp. salt",
+        "1/3 cup honey",
+        "1/2 tsp. vanilla extract",
+        "1 1/4 cups large unsweetened coconut flakes",
+        "3/4 cup mini chocolate chips"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:5169f07b96cc624c46a3e550",
+      "source_record_id": "5169f07b96cc624c46a3e550",
+      "name": "Bakey Cheesy Pasta",
+      "source": "backtoherroots",
+      "source_url": "http://www.recipage.com/recipes/6000759.html",
+      "source_yield": "(6 servings)",
+      "source_prep_time": "PT15M",
+      "source_cook_time": "PT20M",
+      "raw_ingredients": [
+        "1 T. olive oil",
+        "1/2 green pepper, diced",
+        "1/2 red pepper, diced",
+        "1 small onion, diced",
+        "1 clove garlic, minced",
+        "1/2 pound ground beef",
+        "12 ounces whole wheat penne (or other medium-sized pasta), cooked per directions",
+        "1/2 jar pasta sauce",
+        "1 c. shredded mozzarella",
+        "Handful basil leaves, chiffonade (optional)"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:51607bf696cc6208c1793672",
+      "source_record_id": "51607bf696cc6208c1793672",
+      "name": "Annika's glögg (Annika’s mulled wine)",
+      "source": "bbcfood",
+      "source_url": "http://www.bbc.co.uk/food/recipes/annikas_glgg_annikas_32356",
+      "source_yield": "Makes 1 bottle",
+      "source_prep_time": "PT30M",
+      "source_cook_time": "PT10M",
+      "raw_ingredients": [
+        "1 bottle red wine",
+        "1-2 sticks cinnamon",
+        "5g dried root ginger",
+        "5g dried Seville orange",
+        "7 green cardamom",
+        "15-16 whole cloves",
+        "80g/3oz sugar",
+        "flaked almonds",
+        "raisins",
+        "splash of either vodkarumcognac"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:5169f4c396cc624c4d8ed218",
+      "source_record_id": "5169f4c396cc624c4d8ed218",
+      "name": "Apple &amp; sultana muffins",
+      "source": "bbcgoodfood",
+      "source_url": "http://www.bbcgoodfood.com/recipes/1572663/apple-and-sultana-muffins",
+      "source_yield": "Makes 12",
+      "source_prep_time": "PT15M",
+      "source_cook_time": "PT25M",
+      "raw_ingredients": [
+        "200g self-raising flour",
+        "1 tsp baking powder",
+        "1 tsp cinnamon",
+        "50g wholemeal flour",
+        "100g golden caster sugar",
+        "2 eggs",
+        "125ml semi-skimmed milk",
+        "4 tbsp sunflower oil",
+        "2 apples , grated",
+        "100g sultanas"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:51a2fc8d96cc62110320858a",
+      "source_record_id": "51a2fc8d96cc62110320858a",
+      "name": "Bacon Onion Cheddar Biscuits",
+      "source": "browneyedbaker",
+      "source_url": "http://www.browneyedbaker.com/2010/09/08/bacon-onion-cheddar-biscuits/",
+      "source_yield": "12 biscuits",
+      "source_prep_time": "PT30M",
+      "source_cook_time": "PT20M",
+      "raw_ingredients": [
+        "2 cups all-purpose flour",
+        "1 teaspoon baking powder",
+        "¾ teaspoon salt",
+        "4 tablespoons butter, cubed and chilled",
+        "10 tablespoons milk",
+        "4 tablespoons vegetable oil",
+        "1 egg",
+        "10 slices thick-cut bacon",
+        "1 cup finely diced onion",
+        "1 cup shredded cheddar cheese"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:5174823b96cc621c34212a7f",
+      "source_record_id": "5174823b96cc621c34212a7f",
+      "name": "Osso Bucco",
+      "source": "bunkycooks",
+      "source_url": "http://www.bunkycooks.com/2011/04/osso-bucco-and-a-big-bowl-of-love-cookbook-giveaway/",
+      "source_yield": "6 servings",
+      "source_prep_time": "PT15M",
+      "source_cook_time": "PT2H",
+      "raw_ingredients": [
+        "Kosher salt",
+        "Cracked pepper",
+        "4 pounds veal shanks. Rinsed and dried",
+        "¾ cup all-purpose flour",
+        "4 tablespoons olive oil",
+        "1 cup dry white wine",
+        "4 tablespoons fresh lemon juice",
+        "1 quart chicken stock, homemade of store-bought organic chicken broth (I used Swanson’s)",
+        "¼ cup loosely packed Italian parsley, chopped fine",
+        "Zest of 1 lemon"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:543b4cab96cc625219850f16",
+      "source_record_id": "543b4cab96cc625219850f16",
+      "name": "Cradle of Life Recipe",
+      "source": "chow",
+      "source_url": "http://www.chow.com/recipes/28168-cradle-life",
+      "source_yield": "1 drink",
+      "source_prep_time": "PT0H5M",
+      "source_cook_time": "PT0H5M",
+      "raw_ingredients": [
+        "Crushed ice",
+        "3/4 ounce spiced rum, such as Sailor Jerry or Montecristo",
+        "3/4 ounce white rum",
+        "2 1/4 teaspoons freshly squeezed lemon juice",
+        "2 1/4 teaspoons freshly squeezed lime juice",
+        "2 1/4 teaspoons freshly squeezed orange juice",
+        "1/2 ounce orgeat",
+        "2 dashes angostura bitters",
+        "1/2 juiced lime shell, for garnish",
+        "1/2 ounce green Chartreuse, for garnish"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:5216a65296cc62606e986e5e",
+      "source_record_id": "5216a65296cc62606e986e5e",
+      "name": "Cilantro-Pepita Pesto with Squash Ribbons and Fettuccine",
+      "source": "cookieandkate",
+      "source_url": "http://cookieandkate.com/2013/cilantro-pepita-pesto-with-squash-ribbons-and-fettuccine/",
+      "source_yield": "4",
+      "source_prep_time": "PT20M",
+      "source_cook_time": "PT10M",
+      "raw_ingredients": [
+        "1/3 cup raw pepitas (pumpkin seeds)",
+        "1 cup packed cilantro (mostly leaves, about 2 bunches’ worth)",
+        "2 teaspoons seeded and roughly chopped jalapeño",
+        "2 cloves garlic, roughly chopped",
+        "1 lime, juiced",
+        "1/2 teaspoon fine-grain sea salt",
+        "1/3 cup extra virgin olive oil",
+        "8 ounces (1/2 pound) whole grain fettuccine or linguine",
+        "2 small zucchini",
+        "1 yellow squash"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:542c95a396cc621d85aaae6d",
+      "source_record_id": "542c95a396cc621d85aaae6d",
+      "name": "Cauliflower in Puttanesca Sauce Recipe",
+      "source": "cookincanuck",
+      "source_url": "http://www.cookincanuck.com/2014/10/cauliflower-in-puttanesca-sauce-recipe/",
+      "source_yield": "Makes 4 cups",
+      "source_prep_time": "PT10M",
+      "source_cook_time": "PT20M",
+      "raw_ingredients": [
+        "2 tsp olive oil",
+        "3 garlic cloves, minced",
+        "½ tsp dried oregano",
+        "½ tsp crushed red pepper flakes",
+        "1 (28 oz.) can petite diced tomatoes",
+        "¼ cup pitted &amp; quartered kalamata olives",
+        "2 tbsp capers",
+        "1 ¾ lb. cauliflower, cut into florets (about 4 cups)",
+        "¼ cup minced flat-leaf parsley",
+        "Salt and pepper, to taste"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:5160819096cc6208e46ae43f",
+      "source_record_id": "5160819096cc6208e46ae43f",
+      "name": "Chocolate Chip Cookies",
+      "source": "delishhh",
+      "source_url": "http://delishhh.com/2012/10/23/chocolate-chip-cookies/",
+      "source_yield": "60 cookies",
+      "source_prep_time": "PT1H15M",
+      "source_cook_time": "PT10M",
+      "raw_ingredients": [
+        "2 1/4 cups all-purpose flour",
+        "1 tsp baking soda",
+        "1 tsp salt",
+        "1 cup (2 sticks) butter, softened",
+        "3/4 cup sugar",
+        "3/4 cup brown sugar",
+        "1 tsp vanilla extract",
+        "2 large eggs",
+        "2 cups (12-oz. pkg.) Semi-Sweet Chocolate Chips",
+        "1 cup chopped nuts (optional)"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:538d105e96cc621501ca76d3",
+      "source_record_id": "538d105e96cc621501ca76d3",
+      "name": "Beer Bread Recipe with Semolina, Rosemary and Cheese",
+      "source": "eatthelove",
+      "source_url": "http://www.eatthelove.com/2014/06/beer-bread/?utm_source=feedburner&amp;utm_medium=feed&amp;utm_campaign=Feed%3A+eatthelove%2Ffeed+%28Eat+The+Love%29&amp;utm_content=FeedBurner",
+      "source_yield": "1 loaf of bread",
+      "source_prep_time": "PT15M",
+      "source_cook_time": "PT35M",
+      "raw_ingredients": [
+        "1/4 cup (57 g or 1/2 stick) unsalted butter",
+        "2 1/2 cups (400 g) bread flour",
+        "1/2 cup (90 g) semolina flour",
+        "2 tablespoons (25 g) white sugar",
+        "1 tablespoon baking powder",
+        "1 teaspoon finely chopped fresh rosemary",
+        "1 teaspoon fresh ground black pepper",
+        "1 teaspoon sea or kosher salt",
+        "1/4 cup (25 g) finely grated hard cheese",
+        "12 oz (1 standard bottle) beer"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:5160d36f96cc620d188cb352",
+      "source_record_id": "5160d36f96cc620d188cb352",
+      "name": "Brown Rice Pilaf with Saffron and Ginger",
+      "source": "epicurious",
+      "source_url": "http://www.epicurious.com/recipes/food/views/Brown-Rice-Pilaf-with-Saffron-and-Ginger-51151200",
+      "source_yield": "Makes 6 servings",
+      "source_prep_time": "PT5M",
+      "source_cook_time": "PT30M",
+      "raw_ingredients": [
+        "1 teaspoon warm water",
+        "1/8 teaspoon saffron",
+        "1 tablespoon extra-virgin olive oil",
+        "1 tablespoon diced shallot",
+        "1 cup brown basmati rice, soaked, rinsed, and drained well",
+        "1 3/4 cups water or vegetable broth, homemade or store-bought",
+        "1/2 teaspoon sea salt",
+        "1 (1-inch) piece unpeeled fresh ginger",
+        "1 tablespoon freshly squeezed lemon juice",
+        "1 teaspoon lemon zest",
+        "1 tablespoon finely chopped fresh parsley"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:5160d17d96cc620d1f99c6d8",
+      "source_record_id": "5160d17d96cc620d1f99c6d8",
+      "name": "Born in Berkeley Burgers (winning Beef Burger)",
+      "source": "foodnetwork",
+      "source_url": "http://www.foodnetwork.com/recipes/food-network-challenge/born-in-berkeley-burgers-winning-beef-burger-recipe/index.html",
+      "source_yield": "6 burgers",
+      "source_prep_time": "PT1H0M",
+      "source_cook_time": "PT0H10M",
+      "raw_ingredients": [
+        "2 pounds ground chuck",
+        "3/4 cup packed fresh basil leaves, chopped",
+        "3/4 cup drained and chopped sun-dried tomatoes, packed in oil",
+        "1/2 cup grated onion",
+        "3 garlic cloves, minced or pressed",
+        "1 1/2 teaspoons salt",
+        "3 medium-sized lemons, preferably Meyer lemons",
+        "4 medium-sized fennel bulbs, tops removed, sliced into rings",
+        "2 tablespoons extra-virgin olive oil (recommended: Colavita)",
+        "1/4 teaspoon salt",
+        "12 slices thick-cut black pepper bacon or regular thick-cut bacon",
+        "1/2 cup chopped walnuts",
+        "4 teaspoons balsamic vinegar",
+        "4 tablespoons extra-virgin olive oil (recommended: Colavita)",
+        "Salt",
+        "6 fresh figs, stemmed and sliced lengthwise",
+        "3 cups pre-washed bagged baby arugula, roughly torn",
+        "2 to 3 tablespoons vegetable oil, for brushing on the grill rack",
+        "3/4 pound aged Teleme cheese (semi-soft cheese made in northern California), sliced thinly (Camembert or Brie may be substituted)",
+        "6 good-quality hamburger buns, split"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "present_in_dataset_unverified",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:51a2ae5596cc621007feaca9",
+      "source_record_id": "51a2ae5596cc621007feaca9",
+      "name": "Apple and almond tart recipe",
+      "source": "lovefood",
+      "source_url": "http://www.lovefood.com/guide/recipes/11778/matt-tebbutts-apple-and-almond-tart",
+      "source_yield": "6 people",
+      "source_prep_time": "PT15M",
+      "source_cook_time": "PT50M",
+      "raw_ingredients": [
+        "1 12\" Tart ring lined with un-cooked sweet pastry",
+        "250 Butter",
+        "g Sugar",
+        "250 Ground almonds",
+        "g Whole eggs",
+        "250 Vanilla Pod",
+        "g Bramley apples, peeled, cored and diced",
+        "4 Sugar",
+        "1 Raisins",
+        "2 Cox's apples, peeled, cored and halved lengthways"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:516080d496cc6208dde65a32",
+      "source_record_id": "516080d496cc6208dde65a32",
+      "name": "Baked Sweet Potato Potstickers",
+      "source": "naturallyella",
+      "source_url": "http://naturallyella.com/2011/04/20/bakedsweetpotatopotstickers/",
+      "source_yield": "1 dozen pieces",
+      "source_prep_time": "PT60M",
+      "source_cook_time": "PT20M",
+      "raw_ingredients": [
+        "1 large sweet potato peeled and cubed",
+        "½ medium onion cubed",
+        "½ tablespoon olive oil",
+        "sea salt and pepper",
+        "⅓ cup ricotta cheese",
+        "¼ cup parmesan cheese",
+        "1 tablespoon fresh rosemary",
+        "1½ dozens wonton wrappers",
+        "water for sealing the wrappers",
+        "sunflower oil to brush the potstickers"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:5160827196cc6208f284e367",
+      "source_record_id": "5160827196cc6208f284e367",
+      "name": "Dinner Tonight: Cold Soba Salad with Peppers and Ponzu Dressing",
+      "source": "seriouseats",
+      "source_url": "http://www.seriouseats.com/recipes/2011/06/cold-soba-salad-with-peppers-and-ponzu-dressing-recipe.html",
+      "source_yield": "4 people",
+      "source_prep_time": "PT20M",
+      "source_cook_time": "PT30M",
+      "raw_ingredients": [
+        "12 ounces soba",
+        "4 tablespoons ponzu",
+        "4 tablespoons reduced-sodium soy sauce",
+        "Juice of 2 limes",
+        "½ teaspoon honey",
+        "½ red bell pepper, stemmed, seeded, diced",
+        "½ orange bell pepper, stemmed, seeded, diced",
+        "4 scallions, green parts only, thinly sliced",
+        "1 teaspoon sesame seeds",
+        "togarashi (optional)"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:51a2a32f96cc620fcbaef887",
+      "source_record_id": "51a2a32f96cc620fcbaef887",
+      "name": "An Ode to Spam in the Style of Seuss",
+      "source": "steamykitchen",
+      "source_url": "http://www.steamykitchen.com/227-an-ode-to-spam-revisited.html",
+      "source_yield": "4",
+      "source_prep_time": "PT0M",
+      "source_cook_time": "PT0M",
+      "raw_ingredients": [
+        "3 cups cold, cooked rice, chunks broken up so grains are loose &amp; separate",
+        "1/2 can of Spam, cut into small dice",
+        "2 eggs, beaten",
+        "2 stalks green onion, minced",
+        "1 tsp minced garlic",
+        "1 tsp grated fresh ginger",
+        "2 cups fresh spinach leaves, finely chopped",
+        "1 tbl Chinese rice wine (or dry sherry)",
+        "2 tsp soy sauce (or 1 tsp fish sauce)",
+        "freshly ground black pepper"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    },
+    {
+      "id": "openrecipes:516191e496cc620d26158fe7",
+      "source_record_id": "516191e496cc620d26158fe7",
+      "name": "$20 Potatoes",
+      "source": "tastykitchen",
+      "source_url": "http://tastykitchen.com/recipes/sidedishes/20-potatoes/",
+      "source_yield": "8",
+      "source_prep_time": "PT5M",
+      "source_cook_time": "PT1H",
+      "raw_ingredients": [
+        "1 bag 1 bag",
+        "¼ cups ¼ cups",
+        "3 Tablespoons 3 Tablespoons",
+        "1 can 1 can",
+        "1 pint 1 pint",
+        "1 teaspoon 1 teaspoon",
+        "½ teaspoons ½ teaspoons",
+        "1 cup 1 cup",
+        "2 Tablespoons 2 Tablespoons",
+        "½ cups ½ cups"
+      ],
+      "review": {
+        "provenance": "pending",
+        "ingredient_review": "pending",
+        "directions": "missing_from_dataset",
+        "approval": "pending"
+      }
+    }
+  ]
+}

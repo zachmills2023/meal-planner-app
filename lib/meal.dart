@@ -1,19 +1,66 @@
+enum IngredientKind { food, pantry, supply }
+
 class Ingredient {
   const Ingredient({
     required this.name,
     required this.quantity,
     required this.unit,
+    this.sourceText,
+    this.kind = IngredientKind.food,
+    this.optional = false,
+    this.scaleWithServings = true,
   });
 
   final String name;
   final double quantity;
   final String unit;
+  final String? sourceText;
+  final IngredientKind kind;
+  final bool optional;
+  final bool scaleWithServings;
 
   double quantityForServings({
     required int originalServings,
     required int desiredServings,
   }) {
+    if (!scaleWithServings) {
+      return quantity;
+    }
     return quantity * desiredServings / originalServings;
+  }
+}
+
+class EntreeDetails {
+  EntreeDetails({
+    required this.countryNumber,
+    required this.country,
+    required this.servingsText,
+    required this.prepTime,
+    required this.cookTime,
+    required this.foodSafety,
+    required this.sources,
+    required this.review,
+    required List<String> sourceIngredients,
+  }) : sourceIngredients = List.unmodifiable(sourceIngredients);
+
+  final int countryNumber;
+  final String country;
+  final String servingsText;
+  final String prepTime;
+  final String cookTime;
+  final String foodSafety;
+  final String sources;
+  final String review;
+  final List<String> sourceIngredients;
+
+  String get reviewStatus => review.split(' — ').first.trim();
+
+  String? get reviewNote {
+    final separator = review.indexOf(' — ');
+    if (separator < 0) {
+      return null;
+    }
+    return review.substring(separator + 3).trim();
   }
 }
 
@@ -26,16 +73,101 @@ class Meal {
     required this.servings,
     required List<Ingredient> ingredients,
     required List<String> instructions,
+    this.composition,
+    this.entreeDetails,
   })  : ingredients = List.unmodifiable(ingredients),
         instructions = List.unmodifiable(instructions);
 
   final String id;
   final String name;
   final String description;
-  final int prepMinutes;
+  final int? prepMinutes;
   final int servings;
   final List<Ingredient> ingredients;
   final List<String> instructions;
+  final MealComposition? composition;
+  final EntreeDetails? entreeDetails;
+
+  bool get isComposed => composition != null;
+  bool get isEntree => entreeDetails != null;
+}
+
+class MealComposition {
+  const MealComposition({
+    required this.countryNumber,
+    required this.country,
+    required this.sauceId,
+    required this.sauceName,
+    required this.sauceDescription,
+    required this.protein,
+    required this.carbohydrate,
+    required this.vegetable,
+  });
+
+  final int countryNumber;
+  final String country;
+  final String sauceId;
+  final String sauceName;
+  final String sauceDescription;
+  final String protein;
+  final String carbohydrate;
+  final String? vegetable;
+
+  String get mealId {
+    final components = [
+      'custom',
+      countryNumber.toString().padLeft(3, '0'),
+      sauceId,
+      protein,
+      carbohydrate,
+      vegetable ?? 'no-vegetable',
+    ];
+    return components.map(_slug).join(':');
+  }
+}
+
+String _slug(String value) {
+  return value
+      .toLowerCase()
+      .replaceAll(RegExp(r'[^a-z0-9]+'), '-')
+      .replaceAll(RegExp(r'^-|-$'), '');
+}
+
+Meal mealFromComposition(MealComposition composition) {
+  final components = [
+    composition.protein,
+    composition.carbohydrate,
+    if (composition.vegetable != null) composition.vegetable!,
+  ];
+  return Meal(
+    id: composition.mealId,
+    name: '${composition.protein} with ${composition.sauceName}',
+    description: 'Custom meal idea with ${components.join(', ')}. '
+        '${composition.sauceDescription} '
+        'Component amounts are portions, not measured recipe quantities.',
+    prepMinutes: null,
+    servings: 1,
+    composition: composition,
+    ingredients: [
+      Ingredient(name: composition.sauceName, quantity: 1, unit: 'portion'),
+      Ingredient(name: composition.protein, quantity: 1, unit: 'portion'),
+      Ingredient(
+        name: composition.carbohydrate,
+        quantity: 1,
+        unit: 'portion',
+      ),
+      if (composition.vegetable != null)
+        Ingredient(name: composition.vegetable!, quantity: 1, unit: 'portion'),
+    ],
+    instructions: [
+      'Use the sauce guide description as inspiration; it is not a measured '
+          'sauce recipe.',
+      'Prepare the selected protein using your preferred cooking method and '
+          'follow food-safety guidance.',
+      'Prepare the selected carbohydrate and vegetable separately, then serve '
+          'with the sauce and protein.',
+    ],
+  );
 }
 
 class PlannedMeal {
@@ -53,15 +185,21 @@ class PlannedMeal {
 }
 
 class ShoppingListItem {
-  const ShoppingListItem({
+  ShoppingListItem({
     required this.name,
     required this.quantity,
     required this.unit,
-  });
+    this.kind = IngredientKind.food,
+    this.optional = false,
+    List<String> sourceTexts = const [],
+  }) : sourceTexts = List.unmodifiable(sourceTexts);
 
   final String name;
   final double quantity;
   final String unit;
+  final IngredientKind kind;
+  final bool optional;
+  final List<String> sourceTexts;
 }
 
 List<ShoppingListItem> buildShoppingList(
@@ -73,19 +211,33 @@ List<ShoppingListItem> buildShoppingList(
     for (final ingredient in plannedMeal.meal.ingredients) {
       final normalizedName = ingredient.name.trim().toLowerCase();
       final normalizedUnit = ingredient.unit.trim().toLowerCase();
-      final key = '$normalizedName\u0000$normalizedUnit';
+      final key = '${ingredient.kind.name}\u0000${ingredient.optional}\u0000'
+          '$normalizedName\u0000$normalizedUnit';
       final existing = items[key];
+      final sourceTexts = existing?.sourceTexts ?? const <String>[];
+      final sourceText = ingredient.sourceText;
       items[key] = ShoppingListItem(
         name: existing?.name ?? ingredient.name.trim(),
         quantity:
             (existing?.quantity ?? 0) + plannedMeal.scaledQuantity(ingredient),
         unit: existing?.unit ?? ingredient.unit.trim(),
+        kind: ingredient.kind,
+        optional: ingredient.optional,
+        sourceTexts: [
+          ...sourceTexts,
+          if (sourceText != null && !sourceTexts.contains(sourceText))
+            sourceText,
+        ],
       );
     }
   }
 
   final result = items.values.toList()
     ..sort((first, second) {
+      final kindOrder = first.kind.index.compareTo(second.kind.index);
+      if (kindOrder != 0) {
+        return kindOrder;
+      }
       final nameOrder =
           first.name.toLowerCase().compareTo(second.name.toLowerCase());
       return nameOrder != 0

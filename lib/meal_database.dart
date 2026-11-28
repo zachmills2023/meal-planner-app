@@ -24,7 +24,7 @@ class MealPlannerDatabase {
     final database = await databaseFactory.openDatabase(
       databasePath,
       options: OpenDatabaseOptions(
-        version: 3,
+        version: 5,
         onConfigure: (database) async {
           await database.execute('PRAGMA foreign_keys = ON');
         },
@@ -63,7 +63,7 @@ class MealPlannerDatabase {
         id TEXT PRIMARY KEY,
         name TEXT NOT NULL,
         description TEXT NOT NULL,
-        prep_minutes INTEGER NOT NULL CHECK (prep_minutes > 0),
+        prep_minutes INTEGER CHECK (prep_minutes IS NULL OR prep_minutes > 0),
         servings INTEGER NOT NULL CHECK (servings > 0)
       )
     ''');
@@ -75,6 +75,10 @@ class MealPlannerDatabase {
         name TEXT NOT NULL,
         quantity REAL NOT NULL CHECK (quantity > 0),
         unit TEXT NOT NULL,
+        source_text TEXT,
+        kind TEXT NOT NULL DEFAULT 'food',
+        optional INTEGER NOT NULL DEFAULT 0,
+        scale_with_servings INTEGER NOT NULL DEFAULT 1,
         UNIQUE (meal_id, position)
       )
     ''');
@@ -100,6 +104,8 @@ class MealPlannerDatabase {
       )
     ''');
     await _createUsdaSchema(database);
+    await _createCompositionSchema(database);
+    await _createEntreeDetailsSchema(database);
   }
 
   static Future<void> _upgradeSchema(
@@ -127,6 +133,137 @@ class MealPlannerDatabase {
     if (oldVersion < 3) {
       await _createUsdaSchema(database);
     }
+    if (oldVersion < 4) {
+      await _rebuildMealTablesForOptionalPrepTime(database);
+      await _createCompositionSchema(database);
+    }
+    if (oldVersion < 5) {
+      await database
+          .execute('ALTER TABLE ingredients ADD COLUMN source_text TEXT');
+      await database.execute(
+        "ALTER TABLE ingredients ADD COLUMN kind TEXT NOT NULL DEFAULT 'food'",
+      );
+      await database.execute(
+        'ALTER TABLE ingredients ADD COLUMN optional INTEGER NOT NULL DEFAULT 0',
+      );
+      await database.execute(
+        'ALTER TABLE ingredients ADD COLUMN scale_with_servings '
+        'INTEGER NOT NULL DEFAULT 1',
+      );
+      await _createEntreeDetailsSchema(database);
+    }
+  }
+
+  static Future<void> _createEntreeDetailsSchema(
+    DatabaseExecutor database,
+  ) async {
+    await database.execute('''
+      CREATE TABLE entree_details (
+        meal_id TEXT PRIMARY KEY REFERENCES meals(id) ON DELETE CASCADE,
+        country_number INTEGER NOT NULL,
+        country TEXT NOT NULL,
+        servings_text TEXT NOT NULL,
+        prep_time TEXT NOT NULL,
+        cook_time TEXT NOT NULL,
+        food_safety TEXT NOT NULL,
+        sources TEXT NOT NULL,
+        review TEXT NOT NULL,
+        source_ingredients TEXT NOT NULL
+      )
+    ''');
+  }
+
+  static Future<void> _rebuildMealTablesForOptionalPrepTime(
+    DatabaseExecutor database,
+  ) async {
+    await database.execute('PRAGMA defer_foreign_keys = ON');
+    await database.execute('''
+      CREATE TABLE meals_v4 (
+        id TEXT PRIMARY KEY,
+        name TEXT NOT NULL,
+        description TEXT NOT NULL,
+        prep_minutes INTEGER CHECK (
+          prep_minutes IS NULL OR prep_minutes > 0
+        ),
+        servings INTEGER NOT NULL CHECK (servings > 0)
+      )
+    ''');
+    await database.execute('''
+      INSERT INTO meals_v4 (id, name, description, prep_minutes, servings)
+      SELECT id, name, description, prep_minutes, servings FROM meals
+    ''');
+    await database.execute('''
+      CREATE TABLE ingredients_v4 (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        meal_id TEXT NOT NULL REFERENCES meals_v4(id) ON DELETE CASCADE,
+        position INTEGER NOT NULL,
+        name TEXT NOT NULL,
+        quantity REAL NOT NULL CHECK (quantity > 0),
+        unit TEXT NOT NULL,
+        UNIQUE (meal_id, position)
+      )
+    ''');
+    await database.execute('''
+      INSERT INTO ingredients_v4 (id, meal_id, position, name, quantity, unit)
+      SELECT id, meal_id, position, name, quantity, unit FROM ingredients
+    ''');
+    await database.execute('''
+      CREATE TABLE instructions_v4 (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        meal_id TEXT NOT NULL REFERENCES meals_v4(id) ON DELETE CASCADE,
+        position INTEGER NOT NULL,
+        text TEXT NOT NULL,
+        UNIQUE (meal_id, position)
+      )
+    ''');
+    await database.execute('''
+      INSERT INTO instructions_v4 (id, meal_id, position, text)
+      SELECT id, meal_id, position, text FROM instructions
+    ''');
+    await database.execute('''
+      CREATE TABLE weekly_plan_v4 (
+        day TEXT NOT NULL CHECK (
+          day IN ('Monday', 'Tuesday', 'Wednesday', 'Thursday',
+                  'Friday', 'Saturday', 'Sunday')
+        ),
+        slot TEXT NOT NULL CHECK (slot IN ('breakfast', 'lunch', 'dinner')),
+        meal_id TEXT NOT NULL REFERENCES meals_v4(id),
+        servings INTEGER NOT NULL CHECK (servings > 0),
+        PRIMARY KEY (day, slot)
+      )
+    ''');
+    await database.execute('''
+      INSERT INTO weekly_plan_v4 (day, slot, meal_id, servings)
+      SELECT day, slot, meal_id, servings FROM weekly_plan
+    ''');
+    await database.execute('DROP TABLE weekly_plan');
+    await database.execute('DROP TABLE instructions');
+    await database.execute('DROP TABLE ingredients');
+    await database.execute('DROP TABLE meals');
+    await database.execute('ALTER TABLE meals_v4 RENAME TO meals');
+    await database.execute('ALTER TABLE ingredients_v4 RENAME TO ingredients');
+    await database.execute(
+      'ALTER TABLE instructions_v4 RENAME TO instructions',
+    );
+    await database.execute('ALTER TABLE weekly_plan_v4 RENAME TO weekly_plan');
+  }
+
+  static Future<void> _createCompositionSchema(
+    DatabaseExecutor database,
+  ) async {
+    await database.execute('''
+      CREATE TABLE meal_compositions (
+        meal_id TEXT PRIMARY KEY REFERENCES meals(id) ON DELETE CASCADE,
+        country_number INTEGER NOT NULL,
+        country TEXT NOT NULL,
+        sauce_id TEXT NOT NULL,
+        sauce_name TEXT NOT NULL,
+        sauce_description TEXT NOT NULL,
+        protein TEXT NOT NULL,
+        carbohydrate TEXT NOT NULL,
+        vegetable TEXT
+      )
+    ''');
   }
 
   static Future<void> _createUsdaSchema(DatabaseExecutor database) async {
@@ -424,6 +561,10 @@ class MealPlannerDatabase {
             'name': ingredient.name,
             'quantity': ingredient.quantity,
             'unit': ingredient.unit,
+            'source_text': ingredient.sourceText,
+            'kind': ingredient.kind.name,
+            'optional': ingredient.optional ? 1 : 0,
+            'scale_with_servings': ingredient.scaleWithServings ? 1 : 0,
           });
         }
         for (var index = 0; index < meal.instructions.length; index++) {
@@ -431,6 +572,21 @@ class MealPlannerDatabase {
             'meal_id': meal.id,
             'position': index,
             'text': meal.instructions[index],
+          });
+        }
+        final entreeDetails = meal.entreeDetails;
+        if (entreeDetails != null) {
+          await transaction.insert('entree_details', {
+            'meal_id': meal.id,
+            'country_number': entreeDetails.countryNumber,
+            'country': entreeDetails.country,
+            'servings_text': entreeDetails.servingsText,
+            'prep_time': entreeDetails.prepTime,
+            'cook_time': entreeDetails.cookTime,
+            'food_safety': entreeDetails.foodSafety,
+            'sources': entreeDetails.sources,
+            'review': entreeDetails.review,
+            'source_ingredients': jsonEncode(entreeDetails.sourceIngredients),
           });
         }
       }
@@ -448,6 +604,8 @@ class MealPlannerDatabase {
       'instructions',
       orderBy: 'meal_id, position',
     );
+    final compositionRows = await _database.query('meal_compositions');
+    final entreeRows = await _database.query('entree_details');
     final ingredientsByMeal = <String, List<Ingredient>>{};
     for (final row in ingredientRows) {
       (ingredientsByMeal[row['meal_id']! as String] ??= []).add(
@@ -455,6 +613,10 @@ class MealPlannerDatabase {
           name: row['name']! as String,
           quantity: (row['quantity']! as num).toDouble(),
           unit: row['unit']! as String,
+          sourceText: row['source_text'] as String?,
+          kind: IngredientKind.values.byName(row['kind']! as String),
+          optional: row['optional']! as int == 1,
+          scaleWithServings: row['scale_with_servings']! as int == 1,
         ),
       );
     }
@@ -464,6 +626,41 @@ class MealPlannerDatabase {
         row['text']! as String,
       );
     }
+    final compositionsByMeal = <String, MealComposition>{};
+    for (final row in compositionRows) {
+      compositionsByMeal[row['meal_id']! as String] = MealComposition(
+        countryNumber: row['country_number']! as int,
+        country: row['country']! as String,
+        sauceId: row['sauce_id']! as String,
+        sauceName: row['sauce_name']! as String,
+        sauceDescription: row['sauce_description']! as String,
+        protein: row['protein']! as String,
+        carbohydrate: row['carbohydrate']! as String,
+        vegetable: row['vegetable'] as String?,
+      );
+    }
+    final entreesByMeal = <String, EntreeDetails>{};
+    for (final row in entreeRows) {
+      final sourceIngredients =
+          jsonDecode(row['source_ingredients']! as String);
+      if (sourceIngredients is! List ||
+          sourceIngredients.any((item) => item is! String)) {
+        throw const FormatException(
+          'Saved entrée ingredient text is invalid.',
+        );
+      }
+      entreesByMeal[row['meal_id']! as String] = EntreeDetails(
+        countryNumber: row['country_number']! as int,
+        country: row['country']! as String,
+        servingsText: row['servings_text']! as String,
+        prepTime: row['prep_time']! as String,
+        cookTime: row['cook_time']! as String,
+        foodSafety: row['food_safety']! as String,
+        sources: row['sources']! as String,
+        review: row['review']! as String,
+        sourceIngredients: sourceIngredients.cast<String>(),
+      );
+    }
 
     return mealRows.map((row) {
       final mealId = row['id']! as String;
@@ -471,12 +668,97 @@ class MealPlannerDatabase {
         id: mealId,
         name: row['name']! as String,
         description: row['description']! as String,
-        prepMinutes: row['prep_minutes']! as int,
+        prepMinutes: row['prep_minutes'] as int?,
         servings: row['servings']! as int,
         ingredients: ingredientsByMeal[mealId] ?? const [],
         instructions: instructionsByMeal[mealId] ?? const [],
+        composition: compositionsByMeal[mealId],
+        entreeDetails: entreesByMeal[mealId],
       );
     }).toList(growable: false);
+  }
+
+  Future<Meal> saveComposedMeal({
+    required MealComposition composition,
+    required String day,
+    required String slot,
+    required int servings,
+  }) async {
+    if (servings < 1) {
+      throw ArgumentError.value(servings, 'servings', 'Must be positive.');
+    }
+    final meal = mealFromComposition(composition);
+    await _database.transaction((transaction) async {
+      final existing = await transaction.query(
+        'meals',
+        columns: ['id'],
+        where: 'id = ?',
+        whereArgs: [meal.id],
+        limit: 1,
+      );
+      if (existing.isEmpty) {
+        await transaction.insert('meals', {
+          'id': meal.id,
+          'name': meal.name,
+          'description': meal.description,
+          'prep_minutes': null,
+          'servings': meal.servings,
+        });
+        await transaction.insert('meal_compositions', {
+          'meal_id': meal.id,
+          'country_number': composition.countryNumber,
+          'country': composition.country,
+          'sauce_id': composition.sauceId,
+          'sauce_name': composition.sauceName,
+          'sauce_description': composition.sauceDescription,
+          'protein': composition.protein,
+          'carbohydrate': composition.carbohydrate,
+          'vegetable': composition.vegetable,
+        });
+        for (var index = 0; index < meal.ingredients.length; index++) {
+          final ingredient = meal.ingredients[index];
+          await transaction.insert('ingredients', {
+            'meal_id': meal.id,
+            'position': index,
+            'name': ingredient.name,
+            'quantity': ingredient.quantity,
+            'unit': ingredient.unit,
+          });
+        }
+        for (var index = 0; index < meal.instructions.length; index++) {
+          await transaction.insert('instructions', {
+            'meal_id': meal.id,
+            'position': index,
+            'text': meal.instructions[index],
+          });
+        }
+      } else {
+        final compositionRows = await transaction.query(
+          'meal_compositions',
+          columns: ['meal_id'],
+          where: 'meal_id = ?',
+          whereArgs: [meal.id],
+          limit: 1,
+        );
+        if (compositionRows.isEmpty) {
+          throw StateError(
+            'The composed meal ID conflicts with an existing recipe.',
+          );
+        }
+      }
+
+      await transaction.insert(
+        'weekly_plan',
+        {
+          'day': day,
+          'slot': slot,
+          'meal_id': meal.id,
+          'servings': servings,
+        },
+        conflictAlgorithm: ConflictAlgorithm.replace,
+      );
+    });
+    return meal;
   }
 
   Future<List<Map<String, Object?>>> getPlannedMeals() {

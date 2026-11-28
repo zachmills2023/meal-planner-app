@@ -24,3 +24,5 @@ flutter:
   uses-material-design: true
   assets:
     - data/FoodData_Recipe.json
+    - data/sauce_catalog.json
+    - data/entree_shopping_prototype_30.json

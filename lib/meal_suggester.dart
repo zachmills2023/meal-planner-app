@@ -14,7 +14,15 @@ List<Meal> suggestMeals(
     if (matchesComparison != 0) {
       return matchesComparison;
     }
-    return a.meal.prepMinutes.compareTo(b.meal.prepMinutes);
+    final firstPrepTime = a.meal.prepMinutes;
+    final secondPrepTime = b.meal.prepMinutes;
+    if (firstPrepTime == null && secondPrepTime != null) {
+      return 1;
+    }
+    if (firstPrepTime != null && secondPrepTime == null) {
+      return -1;
+    }
+    return (firstPrepTime ?? 0).compareTo(secondPrepTime ?? 0);
   });
 
   return rankedMeals.map((rankedMeal) => rankedMeal.meal).toList();

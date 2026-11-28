@@ -1,0 +1,2108 @@
+{
+  "schemaVersion": 1,
+  "source": "sauces.md",
+  "countryCount": 100,
+  "sauceCount": 300,
+  "countries": [
+    {
+      "number": 1,
+      "name": "United States",
+      "sauces": [
+        {
+          "id": "001-1",
+          "name": "Barbecue Sauce (BBQ Sauce)",
+          "description": "A diverse family of sweet, tangy, and smoky sauces used for basting and dipping smoked and grilled meats. Key styles include Kansas City (tomato, molasses, brown sugar, and cider vinegar), Carolina Gold (yellow mustard, vinegar, brown sugar, and spices), and Texas style (beef drippings, tomato puree, black pepper, and chili powder)."
+        },
+        {
+          "id": "001-2",
+          "name": "Buffalo Sauce",
+          "description": "A tangy, fiery emulsified sauce created in Buffalo, New York, made by blending cayenne pepper hot sauce (traditionally Frank's RedHot) with melted unsalted butter and a dash of Worcestershire sauce or garlic powder. Ubiquitously tossed over crispy fried chicken wings."
+        },
+        {
+          "id": "001-3",
+          "name": "Ranch Dressing & Dip",
+          "description": "America's most popular dressing and dipping sauce, invented by Steve Henson in the 1950s at Hidden Valley Ranch. Made from buttermilk, mayonnaise or sour cream, minced garlic, onion, mustard, and fresh herbs (dill, parsley, and chives)."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Mexico",
+      "sauces": [
+        {
+          "id": "002-1",
+          "name": "Mole Poblano",
+          "description": "A legendary, complex, and velvety sauce originating in Puebla, made by grinding dozens of ingredients including dried chiles (ancho, pasilla, mulato), Mexican dark chocolate, roasted seeds, nuts, raisins, plantains, cloves, and cinnamon. Traditionally paired with turkey or chicken."
+        },
+        {
+          "id": "002-2",
+          "name": "Salsa Verde",
+          "description": "A vibrant, tangy sauce made from husked, roasted or boiled tomatillos blended with serrano or jalapeño chiles, white onion, fresh cilantro, garlic, and lime juice. Served with enchiladas suizas, tacos, and chilaquiles."
+        },
+        {
+          "id": "002-3",
+          "name": "Guacamole / Pico de Gallo",
+          "description": "Quintessential fresh Mexican salsas. Guacamole is a rich, creamy sauce made of mashed ripe avocados, lime juice, diced white onions, cilantro, and serrano chiles; Pico de Gallo is its bright, uncooked chunky counterpart featuring diced tomatoes, onions, chiles, and cilantro."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Canada",
+      "sauces": [
+        {
+          "id": "003-1",
+          "name": "Poutine Gravy (Sauce Brune)",
+          "description": "A rich, savory brown sauce made from a roux of butter and flour, simmered with beef stock, chicken broth (or a combination of both), cracked black pepper, and Worcestershire sauce. Poured piping hot over crispy french fries and fresh white cheddar cheese curds."
+        },
+        {
+          "id": "003-2",
+          "name": "Donair Sauce",
+          "description": "The signature condiment of Halifax, Nova Scotia, created by Greek-Canadian restaurateur Peter Gamoulakos in the 1970s. A sweet, garlicky white sauce made by whisking sweetened condensed or evaporated milk, granulated sugar, garlic powder, and white vinegar."
+        },
+        {
+          "id": "003-3",
+          "name": "Maple Mustard Glaze",
+          "description": "A quintessential Canadian sweet-and-savory sauce combining pure Canadian dark amber maple syrup with coarse grainy Dijon mustard, apple cider vinegar, and fresh thyme. Used for basting roasted salmon, ham, and pork chops."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Jamaica",
+      "sauces": [
+        {
+          "id": "004-1",
+          "name": "Jerk Sauce & Marinade",
+          "description": "An intensely aromatic, fiery Jamaican seasoning sauce made by pureeing fresh Scotch bonnet peppers, allspice berries (pimento), fresh thyme, scallions, garlic, ginger, brown sugar, soy sauce, and lime juice. Slathered over chicken or pork before slow-smoking over pimento wood."
+        },
+        {
+          "id": "004-2",
+          "name": "Pickapeppa Sauce",
+          "description": "Known as \"Jamaican Ketchup,\" this tangy, aged brown sauce has been produced in Manchester, Jamaica since 1921. Made from sweet mangoes, tomatoes, raisins, onions, Scotch bonnet peppers, cane vinegar, and sea salt, aged in oak barrels."
+        },
+        {
+          "id": "004-3",
+          "name": "Scotch Bonnet Pepper Sauce",
+          "description": "A staple fiery table sauce found in every Jamaican household, made by simmering sliced Scotch bonnet peppers with vinegar, onions, carrots, garlic, and mustard seed."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Cuba",
+      "sauces": [
+        {
+          "id": "005-1",
+          "name": "Mojo Criollo",
+          "description": "The lifeblood of Cuban seasoning, this zesty sauce is made from bitter orange juice (*naranja agria*), copious crushed garlic, cumin, oregano, and hot Spanish olive oil poured over the mixture to release the aromatics. Used as a marinade and table sauce for roast pork (*lechon asado*) and cassava (*yuca con mojo*)."
+        },
+        {
+          "id": "005-2",
+          "name": "Salsa Criolla",
+          "description": "A slow-simmered, savory Creole sauce made from a base of sautéed onions, green bell peppers, garlic, crushed tomatoes, dry white cooking wine (*vino seco*), and bay leaves."
+        },
+        {
+          "id": "005-3",
+          "name": "Sofrito Cubano",
+          "description": "The foundational aromatic sauce that underpins Cuban stews and rice dishes, cooked slowly in olive oil with finely minced onions, green bell peppers, garlic, tomato paste, cumin, and oregano."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Dominican Republic",
+      "sauces": [
+        {
+          "id": "006-1",
+          "name": "Wasakaka",
+          "description": "A bright, garlicky citrus sauce used primarily for roasted chicken and grilled meats. Made with abundant pressed garlic, sour orange or lime juice, fresh parsley, olive oil, and black pepper, often whisked into a savory emulsion."
+        },
+        {
+          "id": "006-2",
+          "name": "Sofrito Dominicano (Sazón)",
+          "description": "A rich green aromatic cooking sauce made by blending cubanelle peppers, sweet chili peppers (*ajíes gustosos*), culantro, onions, garlic, and oregano, forming the bedrock of Dominican stews and beans."
+        },
+        {
+          "id": "006-3",
+          "name": "Salsa Golf (Dominican Style)",
+          "description": "A creamy pink dipping sauce blending mayonnaise, ketchup, a splash of Worcestershire sauce, lime juice, and hot pepper sauce, essential for fried plantains (*tostones*) and seafood."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Trinidad and Tobago",
+      "sauces": [
+        {
+          "id": "007-1",
+          "name": "Chadon Beni Sauce (Shadow Beni)",
+          "description": "A vibrant, herbaceous green table sauce made by blending fresh culantro (chadon beni), Scotch bonnet peppers, garlic cloves, lime juice, and sea salt. Ubiquitous alongside street-food staples like bake and shark."
+        },
+        {
+          "id": "007-2",
+          "name": "Kuchela",
+          "description": "A fiery, tangy green mango relish and condiment sauce made with grated unripe mangoes dried in the sun, spiced with amchar masala (roasted cumin, coriander, and fennel), mustard oil, garlic, and Scotch bonnet peppers."
+        },
+        {
+          "id": "007-3",
+          "name": "Trini Pepper Sauce",
+          "description": "A pungent, mustard-colored hot sauce combining local Moruga scorpion or Scotch bonnet peppers, yellow mustard, garlic, chadon beni, vinegar, and cucumber or green papaya."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Haiti",
+      "sauces": [
+        {
+          "id": "008-1",
+          "name": "Sos Ti-Malice",
+          "description": "A spicy, tangy Creole sauce named after the clever folk hero Ti-Malice. Made with sautéed shallots, garlic, habanero or Scotch bonnet chiles, tomato paste, lime juice, and cane vinegar, famously poured over fried pork (*griot*)."
+        },
+        {
+          "id": "008-2",
+          "name": "Pikliz",
+          "description": "An essential pickled chili condiment and slaw consisting of shredded cabbage, carrots, bell peppers, and fiery Scotch bonnet peppers steeped in white cane vinegar, citrus juice, and cloves."
+        },
+        {
+          "id": "008-3",
+          "name": "Sos Pwa (Bean Sauce)",
+          "description": "A silky, savory purée made by boiling black, red, or white beans with garlic, shallots, and epice seasoning, then blending and straining until velvety to spoon over rice."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Panama",
+      "sauces": [
+        {
+          "id": "009-1",
+          "name": "Ají Chombo Sauce",
+          "description": "A fiercely hot Caribbean-influenced Panamanian table sauce made from fiery ají chombo (habanero-type) peppers, yellow mustard, vinegar, garlic, and carrots."
+        },
+        {
+          "id": "009-2",
+          "name": "Salsa Criolla Panameña",
+          "description": "A rich tomato sauce simmered with culantro, sweet ají dulce peppers, onions, garlic, and achiote oil, used to smother fried fish and braised flank steak (*ropa vieja*)."
+        },
+        {
+          "id": "009-3",
+          "name": "Salsa de Culantro y Ajo",
+          "description": "An all-purpose green marinade and dipping sauce made of fresh culantro leaves, crushed garlic, lime juice, and neutral oil, served with grilled seafood and patacones."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Barbados",
+      "sauces": [
+        {
+          "id": "010-1",
+          "name": "Bajan Pepper Sauce",
+          "description": "An iconic bright yellow hot sauce made with Scotch bonnet peppers, prepared yellow mustard, onions, turmeric, vinegar, and garlic. Found on every Bajan dining table to accompany flying fish and cutters."
+        },
+        {
+          "id": "010-2",
+          "name": "Bajan Seasoning Sauce",
+          "description": "A thick, wet herb paste and sauce made from scallions, sweet marjoram, thyme, parsley, garlic, onions, and hot peppers, used to marinate poultry and seafood."
+        },
+        {
+          "id": "010-3",
+          "name": "Tamarind Dip / Sauce",
+          "description": "A sweet, tart, and spiced sauce prepared from fresh boiled tamarind pulp, brown cane sugar, garlic, and hot pepper, paired with fried fish cakes."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "name": "Argentina",
+      "sauces": [
+        {
+          "id": "011-1",
+          "name": "Chimichurri",
+          "description": "The world-famous uncooked herb sauce made of finely chopped fresh flat-leaf parsley, minced garlic, dried oregano, crushed red pepper flakes, extra virgin olive oil, and red wine vinegar. Served alongside grilled steaks (*asado*)."
+        },
+        {
+          "id": "011-2",
+          "name": "Salsa Criolla",
+          "description": "A fresh, crunchy condiment sauce made of finely diced ripe red tomatoes, red bell peppers, white onions, extra virgin olive oil, and red wine vinegar."
+        },
+        {
+          "id": "011-3",
+          "name": "Salsa Golf",
+          "description": "A creamy sauce invented at the Golf Club of Mar del Plata by Nobel laureate chemist Luis Leloir in the 1920s, made by emulsifying mayonnaise, ketchup, lemon juice, and a dash of Cognac or Tabasco."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "name": "Brazil",
+      "sauces": [
+        {
+          "id": "012-1",
+          "name": "Molho Vinagrete",
+          "description": "A fresh, tangy relish-sauce ubiquitous at Brazilian churrascarias, made with finely diced tomatoes, onions, bell peppers, fresh parsley, olive oil, and white vinegar."
+        },
+        {
+          "id": "012-2",
+          "name": "Molho de Pimenta",
+          "description": "A spicy table sauce made by infusing tiny, fiery malagueta peppers in cachaça, vinegar, olive oil, garlic, and bay leaves."
+        },
+        {
+          "id": "012-3",
+          "name": "Molho de Tucupi",
+          "description": "A golden, savory sauce extracted from wild bitter cassava root (boiled for days to remove toxins), seasoned with wild jambu leaves and garlic, central to Amazonian cooking."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "name": "Peru",
+      "sauces": [
+        {
+          "id": "013-1",
+          "name": "Salsa Huancaína",
+          "description": "A velvety, rich cheese sauce originating from Huancayo, made by blending sautéed yellow ají amarillo peppers, queso fresco, evaporated milk, garlic, and crushed saltine crackers. Served over boiled potatoes in *Papa a la Huancaína*."
+        },
+        {
+          "id": "013-2",
+          "name": "Ají Verde",
+          "description": "A vibrant, creamy green sauce made with ají amarillo paste, huacatay (Peruvian black mint), cilantro, garlic, mayonnaise, lime juice, and queso fresco, famous for accompanying Peruvian roast chicken (*Pollo a la Brasa*)."
+        },
+        {
+          "id": "013-3",
+          "name": "Salsa Criolla Peruana",
+          "description": "Thinly sliced red onions marinated in fresh key lime juice, slivers of spicy ají amarillo, chopped cilantro, and salt, creating an essential accompaniment to tamales and chicharrón."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "name": "Colombia",
+      "sauces": [
+        {
+          "id": "014-1",
+          "name": "Hogao",
+          "description": "A slow-simmered, fragrant creole sauce made of ripe tomatoes, scallions (cebolla junca), garlic, ground cumin, and cilantro sautéed in oil. Spooned over arepas, beans, and grilled meats."
+        },
+        {
+          "id": "014-2",
+          "name": "Ají Colombiano (Ají Casero)",
+          "description": "A piquant table condiment made of finely minced scallions, cilantro, red ají peppers, white vinegar, lime juice, water, and salt."
+        },
+        {
+          "id": "014-3",
+          "name": "Salsa Rosada",
+          "description": "A creamy dipping sauce made with mayonnaise, ketchup, lime juice, and a splash of brandy or Worcestershire, essential for quail eggs, hot dogs, and empanadas."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "name": "Chile",
+      "sauces": [
+        {
+          "id": "015-1",
+          "name": "Pebre",
+          "description": "Chile's national condiment, a zesty raw sauce made of chopped fresh coriander (cilantro), crushed garlic, onions, spicy green ají cristal peppers, olive oil, red wine vinegar, and a pinch of salt. Served with warm bread and barbecue."
+        },
+        {
+          "id": "015-2",
+          "name": "Chancho en Piedra",
+          "description": "A rustic fresh salsa prepared by crushing whole peeled ripe tomatoes, garlic cloves, green chili peppers, vegetable oil, and salt in a stone mortar and pestle (*piedra de granito*)."
+        },
+        {
+          "id": "015-3",
+          "name": "Salsa Americana",
+          "description": "A tangy, creamy relish-style sauce made of finely minced pickled cucumbers, pickled onions, and pickled carrots folded into mayonnaise, served on traditional Chilean *completos* (hot dogs)."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "name": "Venezuela",
+      "sauces": [
+        {
+          "id": "016-1",
+          "name": "Guasacaca",
+          "description": "Venezuela's prized avocado sauce, made by blending ripe avocados, fresh parsley, cilantro, green bell peppers, onions, garlic, vinegar, and olive oil into a silky, savory puree served with grilled meats and empanadas."
+        },
+        {
+          "id": "016-2",
+          "name": "Salsa Tártara Venezolana",
+          "description": "A rich, sweet-and-tangy mayonnaise sauce blended with chopped sweet gherkins, capers, garlic, parsley, and a hint of mustard, lavishly squirted over street-food burgers and pepitos."
+        },
+        {
+          "id": "016-3",
+          "name": "Mojo Guayanés",
+          "description": "A traditional sauce from the Guayana region prepared with crumbled white queso llanero, sweet ají dulce peppers, scallions, garlic, butter, and warm milk."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "name": "Bolivia",
+      "sauces": [
+        {
+          "id": "017-1",
+          "name": "Llajwa",
+          "description": "Bolivia's indispensable table salsa, crushed on a flat stone (*batán*) from fresh red locoto peppers, juicy tomatoes, and indigenous aromatic herbs like quirquiña or wakataya."
+        },
+        {
+          "id": "017-2",
+          "name": "Salsa de Maní",
+          "description": "A thick, savory sauce made from toasted ground raw peanuts, chicken or vegetable broth, yellow ají paste, garlic, and cumin, served over tongue (*lengua*) or pasta (*sopa de maní*)."
+        },
+        {
+          "id": "017-3",
+          "name": "Ají de Fideo Sauce",
+          "description": "A bold braising sauce made by browning sun-dried red ají panca peppers, onions, garlic, cumin, and oregano in oil, used to cook toasted noodles and beef."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "name": "Ecuador",
+      "sauces": [
+        {
+          "id": "018-1",
+          "name": "Ají de Tomate de Árbol",
+          "description": "Ecuador's signature hot sauce, made by boiling and peeling tree tomatoes (tamarillos), then blending them with hot red ají chiles, red onions, fresh cilantro, oil, and lime juice."
+        },
+        {
+          "id": "018-2",
+          "name": "Salsa de Maní Ecuatoriana",
+          "description": "A creamy peanut sauce cooked with milk, achiote oil, minced scallions, and crushed roasted peanuts, served over griddled potato patties (*llapingachos*)."
+        },
+        {
+          "id": "018-3",
+          "name": "Curtido de Cebolla y Tomate",
+          "description": "A bright pickled onion and tomato sauce dressed with bitter Seville orange or lime juice, oil, and cilantro, served with fish soups like *encebollado*."
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "name": "Paraguay",
+      "sauces": [
+        {
+          "id": "019-1",
+          "name": "Salsa Criolla Paraguaya",
+          "description": "A crisp, colorful table sauce composed of diced tomatoes, sweet bell peppers, spring onions, sunflower oil, and white vinegar, served with Paraguayan barbecue (*asado*)."
+        },
+        {
+          "id": "019-2",
+          "name": "Kuratu Sauce",
+          "description": "A vibrant green herbal sauce made from wild Paraguayan cilantro (*kuratu*), crushed garlic cloves, fresh lemon juice, and sunflower oil."
+        },
+        {
+          "id": "019-3",
+          "name": "Salsa Tártara de Mandioca",
+          "description": "A creamy condiment incorporating mashed boiled cassava, mayonnaise, garlic, lemon juice, and fresh herbs, served as a dip for fried yuca."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "name": "Uruguay",
+      "sauces": [
+        {
+          "id": "020-1",
+          "name": "Salsa Caruso",
+          "description": "An iconic, luxurious pasta sauce invented in Montevideo in the 1950s at the restaurant *Mario y Alberto* in honor of tenor Enrico Caruso. Made with heavy cream, sliced button mushrooms, diced cooked ham, grated cheese, and meat extract."
+        },
+        {
+          "id": "020-2",
+          "name": "Chimichurri Uruguayo",
+          "description": "A robust version of chimichurri with an emphasis on dried red pepper flakes (*ají molido*), abundant dried oregano, fresh garlic, parsley, red wine vinegar, and sunflower or olive oil."
+        },
+        {
+          "id": "020-3",
+          "name": "Salsa Criolla Uruguaya",
+          "description": "A crunchy barbecue relish made of finely diced red and yellow bell peppers, sweet onions, ripe tomatoes, olive oil, and white vinegar, essential for the *chivito* sandwich."
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "name": "Costa Rica",
+      "sauces": [
+        {
+          "id": "021-1",
+          "name": "Salsa Lizano",
+          "description": "Costa Rica's legendary commercially bottled brown sauce, formulated in 1920. Mildly sweet, tangy, and spiced with a blend of water, sugar, salt, onions, carrots, cauliflower, cucumbers, mustard, turmeric, and cumin. Foundational to *gallo pinto*."
+        },
+        {
+          "id": "021-2",
+          "name": "Chimichurri Costarricense",
+          "description": "The local Costa Rican fresh salsa (similar to pico de gallo) composed of diced tomatoes, white onions, lime juice, and generous amounts of fresh chopped cilantro."
+        },
+        {
+          "id": "021-3",
+          "name": "Salsa de Chiles Congos",
+          "description": "A fiery homemade hot sauce made by steeping tiny, potent wild chile congo peppers in sugarcane vinegar, lime juice, sliced onions, and garlic."
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "name": "Guatemala",
+      "sauces": [
+        {
+          "id": "022-1",
+          "name": "Chirmol",
+          "description": "A classic roasted tomato salsa made by charring ripe plum tomatoes on a comal, then peeling and crushing them with finely diced onions, fresh mint leaves (*hierbabuena*), lime juice, and salt."
+        },
+        {
+          "id": "022-2",
+          "name": "Recado Rojo (Pepián Sauce)",
+          "description": "An ancient Maya-style rich stewing sauce made from roasted pumpkin seeds (*pepitoria*), sesame seeds, charred dried guajillo and pasilla chiles, roasted tomatoes, and allspice."
+        },
+        {
+          "id": "022-3",
+          "name": "Salsa de Miltomate",
+          "description": "A tangy green cooked sauce made from simmered small wild green tomatillos (*miltomates*), green chiles, garlic, cilantro, and onions."
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "name": "El Salvador",
+      "sauces": [
+        {
+          "id": "023-1",
+          "name": "Salsa Roja para Pupusas",
+          "description": "A mild, savory cooked tomato sauce made from simmered plum tomatoes, sweet bell peppers, onions, garlic, and dried Mexican oregano, spooned over hot pupusas."
+        },
+        {
+          "id": "023-2",
+          "name": "Salsa Negra Salvadoreña",
+          "description": "A dark, piquant condiment based on Worcestershire sauce blended with lime juice, dark soy sauce, black pepper, and minced chilies, served with fresh seafood and beer cocktails."
+        },
+        {
+          "id": "023-3",
+          "name": "Chicharrón Recao Sauce",
+          "description": "A seasoned tomato, garlic, and roasted bell pepper cooking sauce used to simmer ground pork chicharrón filling for pupusas."
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "name": "France",
+      "sauces": [
+        {
+          "id": "024-1",
+          "name": "Béchamel",
+          "description": "One of the five classic French \"mother sauces\" codified by Auguste Escoffier. A velvety white sauce made from a roux of equal parts butter and flour whisked with warm whole milk, seasoned with salt, white pepper, and freshly grated nutmeg."
+        },
+        {
+          "id": "024-2",
+          "name": "Hollandaise",
+          "description": "A luxurious, warm emulsion sauce created by slowly whisking clarified butter into gently warmed egg yolks and lemon juice or white wine reduction until thick and glossy."
+        },
+        {
+          "id": "024-3",
+          "name": "Sauce Béarnaise",
+          "description": "A celebrated derivative of Hollandaise made by emulsifying egg yolks and warm clarified butter into a reduction of white wine vinegar, dry white wine, shallots, crushed peppercorns, fresh tarragon, and chervil."
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "name": "Italy",
+      "sauces": [
+        {
+          "id": "025-1",
+          "name": "Ragù alla Bolognese",
+          "description": "The world-renowned meat sauce from Bologna, made by slowly braising minced beef (and often pork), pancetta, and finely diced soffritto (onions, carrots, celery) with tomato paste, dry white wine, beef broth, and whole milk."
+        },
+        {
+          "id": "025-2",
+          "name": "Pesto alla Genovese",
+          "description": "A fragrant, uncooked green sauce originating in Liguria, prepared by pounding fresh Genovese basil leaves, toasted Mediterranean pine nuts, garlic cloves, sea salt, Parmigiano-Reggiano, Pecorino Fiore Sardo, and extra virgin olive oil in a marble mortar."
+        },
+        {
+          "id": "025-3",
+          "name": "Salsa Pomodoro / Marinara",
+          "description": "The foundational Italian tomato sauce prepared with San Marzano plum tomatoes simmered gently with extra virgin olive oil, smashed garlic cloves or onions, and fresh sweet basil leaves."
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "name": "Spain",
+      "sauces": [
+        {
+          "id": "026-1",
+          "name": "Romesco",
+          "description": "A nutty, smoky Catalan sauce originating in Valls, made by blending roasted tomatoes, whole roasted garlic heads, rehydrated dried ñora peppers, toasted almonds, hazelnuts, olive oil, and sherry vinegar, thickened with fried bread."
+        },
+        {
+          "id": "026-2",
+          "name": "Alioli",
+          "description": "A traditional emulsified sauce from Catalonia and Valencia made by laboriously pounding crushed garlic cloves and extra virgin olive oil in a mortar until a creamy, thick emulsion forms (without eggs in the authentic version)."
+        },
+        {
+          "id": "026-3",
+          "name": "Mojo Picón",
+          "description": "A zesty, spicy Canarian red sauce made of dried spicy red peppers (*pimientas piconas*), garlic, ground cumin, sweet paprika, olive oil, and sherry vinegar, served with wrinkled potatoes (*papas arrugadas*)."
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "name": "Portugal",
+      "sauces": [
+        {
+          "id": "027-1",
+          "name": "Molho Piri-Piri",
+          "description": "Portugal's fiery chili oil sauce made by infusing dried African bird's eye chiles (*piri-piri*) in warm olive oil, garlic, bay leaves, sweet paprika, and a splash of lemon juice or whisky. Famous for basting grilled piri-piri chicken (*Frango de Churrasco*)."
+        },
+        {
+          "id": "027-2",
+          "name": "Molho de Vilão",
+          "description": "A traditional Madeiran marinade and table sauce made with white wine vinegar, crushed garlic, dried oregano, hot chili peppers, water, and olive oil, paired with tuna steaks."
+        },
+        {
+          "id": "027-3",
+          "name": "Molho à Portuguesa / Molho de Leitão",
+          "description": "A savory, peppery roasting sauce made of rendered lard, abundant crushed garlic, coarse sea salt, and freshly cracked black pepper, used to roast suckling pig in Bairrada."
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "name": "United Kingdom",
+      "sauces": [
+        {
+          "id": "028-1",
+          "name": "Worcestershire Sauce",
+          "description": "A globally renowned fermented liquid condiment developed in Worcester by chemists John Wheeley Lea and William Perrins in the 1830s. Made from fermented barley malt vinegar, blackstrap molasses, salted anchovies, tamarind extract, onions, garlic, and proprietary spices."
+        },
+        {
+          "id": "028-2",
+          "name": "Mint Sauce",
+          "description": "A classic British accompaniment to roast lamb, made by steeping finely chopped fresh spearmint leaves in boiling water, white granulated sugar, and white wine or malt vinegar."
+        },
+        {
+          "id": "028-3",
+          "name": "Bread Sauce",
+          "description": "A traditional, comforting warm white sauce dating back to medieval times, made by simmering milk infused with a whole onion studded with cloves, thickened with stale white breadcrumbs, and enriched with butter and cream."
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "name": "Ireland",
+      "sauces": [
+        {
+          "id": "029-1",
+          "name": "Parsley Sauce",
+          "description": "The quintessential creamy Irish sauce made from a roux of butter and flour, enriched with whole milk or boiling bacon cooking liquor, and loaded with abundant finely chopped fresh flat-leaf or curly parsley. Paired with boiled bacon and cabbage."
+        },
+        {
+          "id": "029-2",
+          "name": "Irish Whiskey Cream Sauce",
+          "description": "A decadent pan sauce made by deglazing pan drippings with Irish whiskey, shallots, beef or poultry stock, heavy cream, and cracked black pepper."
+        },
+        {
+          "id": "029-3",
+          "name": "Irish Brown Sauce",
+          "description": "A sweet, fruity, and peppery table sauce made of malt vinegar, tomato puree, dates, apples, tamarind, and aromatic spices."
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "name": "Germany",
+      "sauces": [
+        {
+          "id": "030-1",
+          "name": "Frankfurter Grüne Soße (Frankfurt Green Sauce)",
+          "description": "A celebrated cold herb sauce protected by EU PGI status, made with sour cream, quark, or mayonnaise, hard-boiled eggs, and seven specific fresh herbs: borage, chervil, garden cress, parsley, salad burnet, sorrel, and chives."
+        },
+        {
+          "id": "030-2",
+          "name": "Currywurst Sauce",
+          "description": "A sweet, tangy, spiced tomato sauce invented in Berlin by Herta Heuwer in 1949, made by simmering tomato ketchup, Worcestershire sauce, mild yellow curry powder, onion powder, and smoked paprika."
+        },
+        {
+          "id": "030-3",
+          "name": "Senfsoße",
+          "description": "A velvety German mustard sauce made from a light roux, vegetable or fish broth, cream, and coarse German whole-grain or sweet Bavarian mustard, traditionally served with poached eggs or boiled fish."
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "name": "Austria",
+      "sauces": [
+        {
+          "id": "031-1",
+          "name": "Apfelkren",
+          "description": "A refreshing, fiery cold condiment sauce combining tart grated apples, freshly grated pungent horseradish root (*kren*), lemon juice, and a pinch of salt. Served with boiled beef (*Tafelspitz*)."
+        },
+        {
+          "id": "031-2",
+          "name": "Schnittlauchsauce",
+          "description": "A classic Viennese cold chive sauce prepared by blending stale white bread rolls soaked in milk with hard-boiled egg yolks, sour cream, sunflower oil, lemon juice, and a generous quantity of minced chives."
+        },
+        {
+          "id": "031-3",
+          "name": "Dillsoße",
+          "description": "A warm, velvety cream sauce made from a white roux, beef broth, sour cream, and fresh dill, finished with vinegar and sugar, served with beef brisket."
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "name": "Switzerland",
+      "sauces": [
+        {
+          "id": "032-1",
+          "name": "Café de Paris Sauce",
+          "description": "A complex, savory butter sauce created in the 1930s at the *Café de Paris* restaurant in Geneva. Formulated with butter whipped with Dijon mustard, anchovies, shallots, capers, parsley, chives, curry powder, tarragon, Cognac, and Worcestershire sauce."
+        },
+        {
+          "id": "032-2",
+          "name": "Sauce Fondue / Käsesauce",
+          "description": "The molten cheese sauce at the heart of Swiss fondue, made by melting shredded Gruyère AOP and Vacherin Fribourgeois cheeses with dry white wine (like Fendant), a clove of crushed garlic, cornstarch, and a splash of cherry brandy (*kirsch*)."
+        },
+        {
+          "id": "032-3",
+          "name": "Kräutersauce",
+          "description": "A Swiss cold herb dipping sauce made from rich Swiss Quark or crème fraîche blended with garlic, lemon juice, finely minced chives, parsley, and white pepper."
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "name": "Belgium",
+      "sauces": [
+        {
+          "id": "033-1",
+          "name": "Sauce Andalouse",
+          "description": "Belgium's favorite fry sauce, created by blending rich mayonnaise with tomato paste, finely diced roasted red bell peppers, shallots, lemon juice, and a hint of cayenne pepper."
+        },
+        {
+          "id": "033-2",
+          "name": "Sauce Samurai",
+          "description": "A fiery Belgian condiment made by blending thick egg mayonnaise with spicy red Tunisian harissa paste or sambal, creating a hot, creamy dipping sauce for Belgian frites."
+        },
+        {
+          "id": "033-3",
+          "name": "Béarnaise Belge",
+          "description": "A rich, fluffy warm herb emulsion prepared with clarified butter, egg yolks, shallots, fresh tarragon, chervil, and a reduction of Flemish brown beer or tarragon vinegar."
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "name": "Netherlands",
+      "sauces": [
+        {
+          "id": "034-1",
+          "name": "Satésaus (Pindasaus)",
+          "description": "A warm peanut sauce integrated into Dutch culinary culture from Indonesia. Made from ground roasted peanuts or smooth peanut butter, ketjap manis (sweet soy sauce), garlic, sambal oelek, coconut milk or water, and a touch of brown sugar. Served over fries (*patatje oorlog*)."
+        },
+        {
+          "id": "034-2",
+          "name": "Joppiesaus",
+          "description": "A popular, sweet Dutch fast-food sauce invented in Glanerbrug, made of mayonnaise, mild yellow curry powder, finely minced onions, and sweet spices."
+        },
+        {
+          "id": "034-3",
+          "name": "Ravigotesaus (Dutch Style)",
+          "description": "A cold mayonnaise-based herb sauce studded with chopped capers, pickles, tarragon, parsley, chervil, and hard-boiled eggs."
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "name": "Greece",
+      "sauces": [
+        {
+          "id": "035-1",
+          "name": "Tzatziki",
+          "description": "A world-famous refreshing cold sauce made from strained whole-milk Greek sheep or goat yogurt, salted grated cucumber squeezed dry, crushed garlic cloves, extra virgin olive oil, red wine vinegar or lemon juice, and fresh dill or mint."
+        },
+        {
+          "id": "035-2",
+          "name": "Avgolemono",
+          "description": "A silky, tangy sauce made by vigorously whisking whole eggs and fresh lemon juice, then slowly tempering them with warm chicken or lamb broth until thickened into a velvety, creamy consistency."
+        },
+        {
+          "id": "035-3",
+          "name": "Skordalia",
+          "description": "A pungent, rich Greek garlic mash and sauce made by pounding crushed garlic with either soaked stale bread or mashed potatoes, walnut meal or almond flour, extra virgin olive oil, and red wine vinegar."
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "name": "Cyprus",
+      "sauces": [
+        {
+          "id": "036-1",
+          "name": "Tahini Dip / Sauce (Tarator Kyprou)",
+          "description": "A silky Cypriot dip and sauce made by beating sesame tahini with cold water, crushed garlic, fresh lemon juice, sea salt, and finely chopped flat-leaf parsley."
+        },
+        {
+          "id": "036-2",
+          "name": "Talatouri",
+          "description": "The Cypriot version of tzatziki, distinguished by using rich strained sheep's milk yogurt, finely diced salted cucumber, garlic, olive oil, and copious dried spearmint (*dyosmos*)."
+        },
+        {
+          "id": "036-3",
+          "name": "Taramosalata",
+          "description": "A smooth, savory emulsion made by pounding cured salted cod or carp roe (*tarama*) with soaked stale crustless bread or boiled potatoes, olive oil, and freshly squeezed lemon juice."
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "name": "Sweden",
+      "sauces": [
+        {
+          "id": "037-1",
+          "name": "Brunsås (Swedish Meatball Sauce)",
+          "description": "A rich, savory brown pan gravy made from meat drippings, a butter-flour roux, rich beef stock, heavy cream, and a splash of soy sauce or blackcurrant jelly. Smothered over traditional Swedish meatballs (*köttbullar*)."
+        },
+        {
+          "id": "037-2",
+          "name": "Hovmästarsås (Gravlax Sauce)",
+          "description": "A sweet, tangy mustard-dill sauce made with Swedish sweet brown mustard, Dijon mustard, white vinegar, sugar, neutral vegetable oil, and generous amounts of fresh chopped dill."
+        },
+        {
+          "id": "037-3",
+          "name": "Lingonsylt (Lingonberry Sauce)",
+          "description": "A tart, lightly sweetened sauce made by gently heating wild Nordic lingonberries with a small amount of sugar. Acts as an indispensable fruit sauce paired with savory game meats, meatballs, and potato pancakes."
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "name": "Norway",
+      "sauces": [
+        {
+          "id": "038-1",
+          "name": "Sandefjordsmør",
+          "description": "A luxurious warm butter sauce from the coastal town of Sandefjord, made by gently reducing heavy cream, then whisking in chilled cubes of butter off the heat, seasoned with fresh lemon juice, white pepper, and minced parsley. Served with poached salmon."
+        },
+        {
+          "id": "038-2",
+          "name": "Rømmesaus",
+          "description": "A cold, velvety sauce made from traditional Norwegian sour cream (*rømme*), seasoned with fresh chives, dill, lemon juice, and sea salt."
+        },
+        {
+          "id": "038-3",
+          "name": "Brun Saus",
+          "description": "Traditional Norwegian dark brown gravy made by browning butter and flour until deeply hazelnut-colored, then simmering with meat broth, onions, and allspice."
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "name": "Denmark",
+      "sauces": [
+        {
+          "id": "039-1",
+          "name": "Persillesovs",
+          "description": "A beloved Danish warm white parsley sauce made with a butter-and-flour roux, whole milk, and generous quantities of freshly chopped curly parsley. Indispensable for Denmark's national dish, *stegt flæsk med persillesovs* (crispy pork belly with parsley sauce)."
+        },
+        {
+          "id": "039-2",
+          "name": "Dansk Remoulade",
+          "description": "A distinctive yellow sweet-and-sour relish sauce made of mayonnaise, finely chopped pickled cabbage, cauliflower, pickles, mustard, and turmeric."
+        },
+        {
+          "id": "039-3",
+          "name": "Brun Sovs",
+          "description": "A rich Danish brown gravy made with meat pan juices, thickened with roux and darkened with *madkulør* (caramel food coloring), enriched with heavy cream."
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "name": "Finland",
+      "sauces": [
+        {
+          "id": "040-1",
+          "name": "Sinappikastike (Finnish Sweet Mustard Sauce)",
+          "description": "A traditional dark, pungent, and sweet mustard sauce made by simmering ground mustard powder with heavy cream, sugar, and cider vinegar, served with pea soup, sausages, and Christmas ham."
+        },
+        {
+          "id": "040-2",
+          "name": "Tillikastike (Dill Sauce)",
+          "description": "A warm cream sauce prepared with broth, flour, sour cream, and abundant freshly chopped dill, paired with poached whitefish or boiled beef."
+        },
+        {
+          "id": "040-3",
+          "name": "Kermakastike",
+          "description": "A classic Nordic cream pan gravy made from the pan drippings of roasted meats, butter, stock, heavy cream, and freshly cracked black peppercorns."
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "name": "Poland",
+      "sauces": [
+        {
+          "id": "041-1",
+          "name": "Sos Grzybowy (Wild Mushroom Sauce)",
+          "description": "A deeply aromatic, earthy sauce made from dried European porcini mushrooms (*prawdziwki*) rehydrated and simmered with sautéed onions, butter, meat or vegetable broth, and Polish sour cream (*śmietana*). Poured over pierogi, gołąbki, and potato pancakes."
+        },
+        {
+          "id": "041-2",
+          "name": "Sos Chrzanowy (Horseradish Sauce)",
+          "description": "A fiery, creamy sauce prepared with freshly grated horseradish root, sour cream, hard-boiled eggs, vinegar, and dill, served with roasted meats and boiled sausages."
+        },
+        {
+          "id": "041-3",
+          "name": "Sos Koperkowy (Dill Sauce)",
+          "description": "A delicate, tangy cream sauce made with chicken broth, flour, sour cream, and copious finely minced fresh dill."
+        }
+      ]
+    },
+    {
+      "number": 42,
+      "name": "Czech Republic",
+      "sauces": [
+        {
+          "id": "042-1",
+          "name": "Svíčková Sauce",
+          "description": "A celebrated sweet-and-sour vegetable cream sauce made by roasting and braising root vegetables (carrots, celeriac, parsley root) and onions with beef, allspice, and bay leaves, then pureeing the mixture with heavy cream and lemon juice. Served with knedlíky (bread dumplings)."
+        },
+        {
+          "id": "042-2",
+          "name": "Rajská Omáčka",
+          "description": "A traditional Czech sweet tomato sauce made from simmered onions, tomato paste, beef broth, allspice, cinnamon, and cloves, thickened with a light roux."
+        },
+        {
+          "id": "042-3",
+          "name": "Křenová Omáčka",
+          "description": "A warm, comforting horseradish cream sauce made from beef broth, milk, cream, roux, and freshly grated pungent horseradish."
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "name": "Hungary",
+      "sauces": [
+        {
+          "id": "043-1",
+          "name": "Paprikás Sauce",
+          "description": "Hungary's signature rich red sauce, made by cooking finely diced yellow onions in lard until translucent, blooming sweet Hungarian paprika off the heat, simmering with broth and chicken, and finishing with sour cream (*tejföl*)."
+        },
+        {
+          "id": "043-2",
+          "name": "Vadasszósz (Hunter's Sauce)",
+          "description": "A savory-tart braising sauce made of caramelized carrots, parsnips, celeriac, mustard, white wine, vinegar, bay leaves, and sour cream."
+        },
+        {
+          "id": "043-3",
+          "name": "Meggyszósz",
+          "description": "A sweet-and-sour warm fruit sauce prepared from Morello sour cherries simmered with red wine, cinnamon, cloves, sugar, and sour cream, traditionally served alongside boiled beef."
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "name": "Romania",
+      "sauces": [
+        {
+          "id": "044-1",
+          "name": "Mujdei de Usturoi",
+          "description": "A potent Romanian garlic sauce made by crushing whole garlic cloves in a mortar with coarse salt, then vigorously whisking in sunflower oil and water (or vinegar) until an opaque, creamy emulsion forms. Served with fried fish and grilled meats."
+        },
+        {
+          "id": "044-2",
+          "name": "Sos de Mărar",
+          "description": "A classic Romanian warm dill sauce made with a light roux, chicken or vegetable broth, smântână (sour cream), vinegar, and fresh chopped dill."
+        },
+        {
+          "id": "044-3",
+          "name": "Rântaș",
+          "description": "A traditional roux and onion sauce base simmered into a rich paprika-scented gravy used to coat stews and meatballs (*chiftele*)."
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "name": "Ukraine",
+      "sauces": [
+        {
+          "id": "045-1",
+          "name": "Hrybna Pidlyva (Wild Mushroom Gravy)",
+          "description": "A fragrant, rich gravy made from rehydrated dried wild Carpathian porcini mushrooms simmered with browned onions, butter, sour cream (*smetana*), and dill. Served over potato varenyky and holubtsi."
+        },
+        {
+          "id": "045-2",
+          "name": "Sos Khron (Tsvikli / Horseradish-Beet Sauce)",
+          "description": "A piquant, vibrant magenta condiment sauce made by combining freshly grated pungent horseradish root with boiled grated red beets, sugar, salt, and vinegar."
+        },
+        {
+          "id": "045-3",
+          "name": "Chasnykovyy Sos",
+          "description": "A cold Ukrainian garlic sauce made by blending thick smetana with crushed fresh garlic, salt, and finely chopped dill, paired with garlic buns (*pampushky*)."
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "name": "Russia",
+      "sauces": [
+        {
+          "id": "046-1",
+          "name": "Khrenovina (Siberian Horseradish Sauce)",
+          "description": "A raw, spicy sauce made by grinding fresh ripe red tomatoes, peeled horseradish root, fresh garlic cloves, and sea salt. Eaten cold with pelmeni and cold roast meats."
+        },
+        {
+          "id": "046-2",
+          "name": "Smetanno-Chesnochnyy Sos",
+          "description": "A creamy sauce made with high-fat Russian smetana, minced garlic, black pepper, and fresh dill."
+        },
+        {
+          "id": "046-3",
+          "name": "Podlivka",
+          "description": "A savory Soviet-style canteen pan gravy made of browned flour, meat broth, sautéed onions, bay leaf, and tomato paste."
+        }
+      ]
+    },
+    {
+      "number": 47,
+      "name": "Georgia",
+      "sauces": [
+        {
+          "id": "047-1",
+          "name": "Tkemali",
+          "description": "Georgia's national sour plum sauce, made by simmering wild green or red sour tkemali plums with garlic, coriander, dill, pennyroyal (*ombalo*), and red pepper flakes. Served with grilled meats and roast potatoes."
+        },
+        {
+          "id": "047-2",
+          "name": "Bazhe / Satsivi Sauce",
+          "description": "A silky, luxurious walnut sauce made of finely stone-ground walnuts, garlic, blue fenugreek (*utskho suneli*), dried marigold petals (*imeruli shaphrana*), coriander seeds, and white wine vinegar."
+        },
+        {
+          "id": "047-3",
+          "name": "Adjika",
+          "description": "A fiery, highly aromatic paste-sauce made of hot red peppers, garlic, crushed coriander seeds, blue fenugreek, and dill, originating from the regions of Samegrelo and Abkhazia."
+        }
+      ]
+    },
+    {
+      "number": 48,
+      "name": "Armenia",
+      "sauces": [
+        {
+          "id": "048-1",
+          "name": "Khorovats Sauce",
+          "description": "A smoky, savory cooked sauce made by roasting whole tomatoes, sweet bell peppers, and chili peppers over charcoal embers, then peeling, pureeing, and simmering them with garlic and fresh cilantro. Served with grilled meat skewers (*khorovats*)."
+        },
+        {
+          "id": "048-2",
+          "name": "Matzoon Garlic Sauce",
+          "description": "A cooling, tangy yogurt sauce made by whipping cultured Armenian matzoon yogurt with minced garlic, chopped walnuts, and fresh mint or dill."
+        },
+        {
+          "id": "048-3",
+          "name": "Narsharab (Armenian Style)",
+          "description": "A tart, thick, and glossy sauce made by slowly reducing fresh pomegranate juice with a pinch of sugar until syrupy, served over sturgeon and grilled meats."
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "name": "Serbia",
+      "sauces": [
+        {
+          "id": "049-1",
+          "name": "Ajvar",
+          "description": "The \"Balkan caviar,\" a silky, smoky roasted vegetable relish and sauce made from slow-roasted sweet red horn peppers (*roga*), peeled, ground, and gently cooked in sunflower oil with salt and vinegar."
+        },
+        {
+          "id": "049-2",
+          "name": "Urnebes",
+          "description": "A spicy cheese sauce and spread originating in southern Serbia, made by mashing aged crumbly white cheese (sir) with ajvar, garlic, chili powder, and crushed red pepper flakes."
+        },
+        {
+          "id": "049-3",
+          "name": "Kajmak",
+          "description": "A rich, unpasteurized clotted dairy spread with a salty, buttery profile that melts into a decadent sauce when dolloped over hot grilled meats (*ćevapi*)."
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "name": "Croatia",
+      "sauces": [
+        {
+          "id": "050-1",
+          "name": "Pašticada Sauce",
+          "description": "A complex, dark braising sauce from Dalmatia, made by slowly reducing red wine (Plavac Mali), sweet dessert wine (Prošek), dried prunes, vinegar, cloves, root vegetables, and beef juices."
+        },
+        {
+          "id": "050-2",
+          "name": "Buzara Sauce",
+          "description": "A classic Adriatic seafood cooking sauce made with olive oil, copious amounts of minced garlic, fresh flat-leaf parsley, breadcrumbs, and white wine."
+        },
+        {
+          "id": "050-3",
+          "name": "Šalša",
+          "description": "A slow-cooked Dalmatian summer tomato sauce prepared with sweet sun-ripened tomatoes, red onions, garlic, extra virgin olive oil, and fresh parsley, simmered until thick."
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "name": "Bulgaria",
+      "sauces": [
+        {
+          "id": "051-1",
+          "name": "Lyutenitsa",
+          "description": "A thick, savory vegetable sauce made from roasted red peppers, ripe tomatoes, roasted eggplants, sunflower oil, salt, and cumin or fenugreek, eaten on bread and grilled meats."
+        },
+        {
+          "id": "051-2",
+          "name": "Kyopoolu",
+          "description": "A smoky Balkan roasted eggplant and sweet pepper dip and sauce pounded with raw garlic cloves, sunflower oil, and chopped parsley."
+        },
+        {
+          "id": "051-3",
+          "name": "Snezhanka Sauce",
+          "description": "A thick garlic-yogurt sauce made from strained Bulgarian sheep yogurt, crushed walnuts, garlic, dill, and finely diced pickled or fresh cucumbers."
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "name": "Turkey",
+      "sauces": [
+        {
+          "id": "052-1",
+          "name": "Haydari",
+          "description": "A thick, refreshing Turkish meze sauce made from strained yogurt (*süzme yoğurt*), crushed garlic, fresh dill, dried mint, crumbled white feta cheese, and extra virgin olive oil."
+        },
+        {
+          "id": "052-2",
+          "name": "Domatesli Biberli Sos (Iskender Sauce)",
+          "description": "The rich, savory red sauce poured over Iskender kebap, made by gently cooking Turkish red pepper paste (*biber salçası*) and tomato paste (*domates salçası*) in butter with dried oregano."
+        },
+        {
+          "id": "052-3",
+          "name": "Tarator (Turkish Walnut Sauce)",
+          "description": "A rich, nutty sauce made by grinding toasted walnuts with soaked stale white bread, garlic, lemon juice, olive oil, and water. Accompanies fried mussels and calamari."
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "name": "Lebanon",
+      "sauces": [
+        {
+          "id": "053-1",
+          "name": "Toum",
+          "description": "An intensely flavorful, fluffy Lebanese garlic sauce with the texture of whipped cream, made purely from fresh peeled garlic cloves, kosher salt, neutral oil, and fresh lemon juice, emulsified slowly in a food processor or mortar. Served with shawarma and grilled chicken."
+        },
+        {
+          "id": "053-2",
+          "name": "Tarator (Lebanese Tahini Sauce)",
+          "description": "A versatile sauce made by whisking sesame tahini paste with cold water, freshly squeezed lemon juice, crushed garlic, and sea salt until pale and creamy. Poured over falafel and roasted fish."
+        },
+        {
+          "id": "053-3",
+          "name": "Muhammara",
+          "description": "A smoky, savory, and sweet dip-sauce made from roasted red bell peppers, toasted walnuts, pomegranate molasses, Aleppo chili flakes, garlic, cumin, and olive oil."
+        }
+      ]
+    },
+    {
+      "number": 54,
+      "name": "Syria",
+      "sauces": [
+        {
+          "id": "054-1",
+          "name": "Muhammara (Aleppo Style)",
+          "description": "A signature Syrian sauce featuring Aleppo chili peppers, ground walnuts, sweet pomegranate molasses, toasted cumin, garlic, and extra virgin olive oil."
+        },
+        {
+          "id": "054-2",
+          "name": "Mutabal",
+          "description": "A smoky, rich dip and sauce made by charring whole eggplants over an open flame, mashing the flesh, and whipping it with tahini, crushed garlic, lemon juice, and olive oil."
+        },
+        {
+          "id": "054-3",
+          "name": "Tahina bil Khal",
+          "description": "A tangy Syrian street sauce prepared by whisking raw tahini with vinegar, water, lemon juice, cumin, and minced garlic, paired with shawarma."
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "name": "Israel",
+      "sauces": [
+        {
+          "id": "055-1",
+          "name": "Amba",
+          "description": "A tangy, pickled mango sauce brought to Israel by Iraqi Jewish immigrants, made from fermented green mangoes, ground fenugreek seeds, turmeric, mustard seeds, garlic, and chili. Essential on sabich and falafel."
+        },
+        {
+          "id": "055-2",
+          "name": "Zhug / Schug",
+          "description": "A fiery herbal hot sauce originating from Yemenite Jews, made by grinding fresh hot green or red peppers, garlic, fresh cilantro, cardamom seeds, cumin, and olive oil."
+        },
+        {
+          "id": "055-3",
+          "name": "Tahina Sauce",
+          "description": "The quintessential Israeli daily condiment made by whisking pure stone-ground sesame paste with ice water, lemon juice, garlic, and sea salt until light and fluffy."
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "name": "Jordan",
+      "sauces": [
+        {
+          "id": "056-1",
+          "name": "Jameed Sauce (Mansaf Broth)",
+          "description": "The soul of Jordan's national dish, Mansaf. Prepared by reconstituting dried hard balls of salted fermented goat's milk yogurt (*jameed*) into a rich, tangy broth simmered with lamb stock, clarified butter (*samneh*), turmeric, and spices."
+        },
+        {
+          "id": "056-2",
+          "name": "Gallayet Bandora Base",
+          "description": "A rich tomato reduction sauce simmered with hot green chiles, garlic, olive oil, and pine nuts, eaten with warm pita."
+        },
+        {
+          "id": "056-3",
+          "name": "Lemon Garlic Tahini",
+          "description": "A smooth Jordanian table sauce made of sesame paste, garlic, lemon juice, and cumin, served with grilled meats and fish."
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "name": "Saudi Arabia",
+      "sauces": [
+        {
+          "id": "057-1",
+          "name": "Dakkous (Daqqus)",
+          "description": "A zesty tomato and green chili table sauce made by blending ripe tomatoes, garlic, fiery green chilies, fresh coriander, and lemon juice. Served over spiced rice dishes like Kabsa and Mandi."
+        },
+        {
+          "id": "057-2",
+          "name": "Sahawiq (Saudi Style)",
+          "description": "A fiery red or green chili condiment ground with garlic, black pepper, cumin, and fresh tomatoes."
+        },
+        {
+          "id": "057-3",
+          "name": "Shatta Khadra",
+          "description": "A spicy green chili table sauce preserved with vinegar, lemon juice, salt, and vegetable oil."
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "name": "Yemen",
+      "sauces": [
+        {
+          "id": "058-1",
+          "name": "Sahawiq (S'hug)",
+          "description": "The authentic Yemeni stone-ground chili paste made by grinding red or green hot peppers, fresh garlic, coriander, tomatoes, black caraway, and salt on a flat basalt stone (*madhaka*)."
+        },
+        {
+          "id": "058-2",
+          "name": "Hilbeh",
+          "description": "A unique, foamy condiment made by soaking ground fenugreek seeds in water overnight, discarding the water, beating the paste until white and frothy, and blending it with sahawiq, lemon juice, and salt. Eaten with *saltah*."
+        },
+        {
+          "id": "058-3",
+          "name": "Maraq Broth-Sauce",
+          "description": "A deeply spiced, concentrated broth-sauce made from lamb or chicken bones simmered with hawaij spice mix (cumin, black pepper, turmeric, cardamom), onions, and coriander."
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "name": "Iran",
+      "sauces": [
+        {
+          "id": "059-1",
+          "name": "Fesenjan Sauce",
+          "description": "A luxurious, rich Persian sauce made by slow-simmering finely ground toasted walnuts with tart-sweet pomegranate molasses, onions, and saffron until the walnut oils release and the sauce turns deep mahogany."
+        },
+        {
+          "id": "059-2",
+          "name": "Mast-o-Khiar",
+          "description": "A cooling yogurt sauce made from thick strained yogurt (*mast*), finely diced Persian cucumbers, dried mint, crushed walnuts, golden raisins, and rose petals."
+        },
+        {
+          "id": "059-3",
+          "name": "Dalar (Nemak Sabz)",
+          "description": "An aromatic Northern Iranian salty green herb paste made from fresh young wild mint, cilantro, and sea salt, served with cucumber slices and sour fruits."
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "name": "Egypt",
+      "sauces": [
+        {
+          "id": "060-1",
+          "name": "Da'ah",
+          "description": "The pungent, tangy garlic-vinegar sauce that crowns Egypt's national dish, Koshari. Made by simmering crushed garlic, white vinegar, water, lemon juice, ground cumin, and coriander."
+        },
+        {
+          "id": "060-2",
+          "name": "Egyptian Shatta",
+          "description": "A fiery red chili sauce made by frying ground red chili powder in oil, then simmering with tomato sauce, vinegar, and garlic."
+        },
+        {
+          "id": "060-3",
+          "name": "Tehina",
+          "description": "A creamy Egyptian sesame paste sauce mixed with water, white vinegar, minced garlic, cumin, and a splash of olive oil, served with kebabs and fried fish."
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "name": "Morocco",
+      "sauces": [
+        {
+          "id": "061-1",
+          "name": "Chermoula",
+          "description": "A vibrant Moroccan marinade and sauce made of fresh flat-leaf parsley, cilantro, minced garlic, ground cumin, sweet paprika, lemon juice, preserved lemon peel, and olive oil. Paired with seafood and tagines."
+        },
+        {
+          "id": "061-2",
+          "name": "Harissa Marocaine",
+          "description": "A spicy red chili paste made from sun-dried red chiles, garlic, caraway, coriander seeds, cumin, and olive oil."
+        },
+        {
+          "id": "061-3",
+          "name": "Amlou",
+          "description": "A rich, nutty Moroccan sweet spread and sauce made from roasted sweet almonds ground into a paste, blended with pure argan oil and wild honey."
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "name": "Tunisia",
+      "sauces": [
+        {
+          "id": "062-1",
+          "name": "Harissa Tunisienne",
+          "description": "Tunisia's national condiment (inscribed on the UNESCO Intangible Cultural Heritage list). An intense red chili paste made of roasted red Baklouti peppers, garlic cloves, caraway seeds, coriander seeds, salt, and olive oil."
+        },
+        {
+          "id": "062-2",
+          "name": "Tabil Sauce",
+          "description": "An aromatic sauce prepared with tomato puree, garlic, olive oil, and the traditional Tunisian spice blend *tabil* (coriander seeds, caraway, garlic powder, and chili)."
+        },
+        {
+          "id": "062-3",
+          "name": "Slata Mechouia Dressing",
+          "description": "The zesty dressing of extra virgin olive oil, garlic, lemon juice, and caraway used to dress fire-roasted peppers and tomatoes."
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "name": "Algeria",
+      "sauces": [
+        {
+          "id": "063-1",
+          "name": "Dersa",
+          "description": "A pungent, spicy red spice paste and sauce pounded in a copper mortar (*mehraz*) from fresh garlic cloves, hot red chili flakes (*felfel ddriss*), sweet paprika, ground cumin, and olive oil."
+        },
+        {
+          "id": "063-2",
+          "name": "Sauce Blanche Algérienne",
+          "description": "A delicate, aromatic white sauce made from melted butter, grated white onions, ground cinnamon, black pepper, and chickpeas, used in festive couscous dishes."
+        },
+        {
+          "id": "063-3",
+          "name": "Harissa Algérienne",
+          "description": "A smoky red chili paste made with roasted peppers, garlic, caraway, mint, and olive oil."
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "name": "Libya",
+      "sauces": [
+        {
+          "id": "064-1",
+          "name": "Filfel Chuma",
+          "description": "An intensely fiery Libyan-Jewish chili paste and sauce made from copious amounts of crushed fresh garlic, hot and sweet paprika, caraway seeds, ground cumin, and olive oil."
+        },
+        {
+          "id": "064-2",
+          "name": "Harissa Libiya",
+          "description": "A deeply spiced chili paste cooked with tomato paste, garlic, caraway, cumin, and lemon juice."
+        },
+        {
+          "id": "064-3",
+          "name": "Dakkous Libi",
+          "description": "A cooked tomato and chili sauce seasoned with garlic, vinegar, and coriander, spooned over couscous and steamed pasta."
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "name": "Ethiopia",
+      "sauces": [
+        {
+          "id": "065-1",
+          "name": "Awaze",
+          "description": "A bold, fiery Ethiopian dipping sauce and marinade made by mixing hot berbere spice blend with water, tej (honey wine) or red wine, garlic, and ginger. Served with raw beef (*kitfo*) and roasted meats (*tibs*)."
+        },
+        {
+          "id": "065-2",
+          "name": "Shiro Sauce",
+          "description": "A thick, savory, comforting sauce made from powdered chickpeas or broad beans seasoned with berbere, garlic, onions, ginger, and niter kibbeh."
+        },
+        {
+          "id": "065-3",
+          "name": "Niter Kibbeh Seasoned Base",
+          "description": "Clarified butter infused with korarima (Ethiopian cardamom), kosseret, besobila (sacred basil), fenugreek, and turmeric, forming the aromatic sauce foundation of all *wats* (stews)."
+        }
+      ]
+    },
+    {
+      "number": 66,
+      "name": "Nigeria",
+      "sauces": [
+        {
+          "id": "066-1",
+          "name": "Obe Ata (Pepper Sauce)",
+          "description": "The ubiquitous Nigerian red pepper stew sauce made by blending red bell peppers (*tatashe*), Scotch bonnet peppers (*atarodo*), tomatoes, and onions, boiled down and fried in palm oil or vegetable oil."
+        },
+        {
+          "id": "066-2",
+          "name": "Ayamase (Designer Stew / Ofada Sauce)",
+          "description": "A fiery green pepper sauce cooked with green Scotch bonnets, green bell peppers, fermented locust beans (*iru*), bleached palm oil, and assorted meats."
+        },
+        {
+          "id": "066-3",
+          "name": "Buka Stew Sauce",
+          "description": "A rich, dark, and deeply smoky stew sauce prepared with dried smoked fish, ground crayfish, roasted pepper puree, and palm oil, famous in street bukas."
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "name": "Ghana",
+      "sauces": [
+        {
+          "id": "067-1",
+          "name": "Shito",
+          "description": "Ghana's famous black pepper sauce, made by slowly frying dried ground shrimp, dried smoked fish, onions, ginger, garlic, tomato paste, and hot chili peppers in oil for hours until it turns glossy black."
+        },
+        {
+          "id": "067-2",
+          "name": "Garden Egg Sauce",
+          "description": "A rich, savory sauce made from boiled and mashed African eggplants (*garden eggs*) simmered with palm oil, tomatoes, onions, smoked fish, and hot peppers."
+        },
+        {
+          "id": "067-3",
+          "name": "Kontomire Sauce (Palaver Sauce)",
+          "description": "A hearty green sauce made from braised cocoyam leaves or spinach simmered with ground melon seeds (*agushie*), palm oil, smoked fish, and Scotch bonnet peppers."
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "name": "Senegal",
+      "sauces": [
+        {
+          "id": "068-1",
+          "name": "Sauce Yassa",
+          "description": "A caramelized onion sauce originating from Casamance, made by cooking copious sliced onions with fresh lemon juice, Dijon mustard, garlic, and Scotch bonnet peppers until deeply tender. Served over grilled chicken (*Yassa Poulet*)."
+        },
+        {
+          "id": "068-2",
+          "name": "Mafé Sauce",
+          "description": "A rich West African peanut stew sauce made of creamy roasted peanut butter, tomato paste, garlic, broth, and root vegetables."
+        },
+        {
+          "id": "068-3",
+          "name": "Sauce Netetou",
+          "description": "A deeply savory sauce made from fermented African locust beans (*netetou/dawadawa*), dried fish, tamarind, and hot chiles, adding umami to Senegalese fish dishes."
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "name": "Ivory Coast",
+      "sauces": [
+        {
+          "id": "069-1",
+          "name": "Sauce Gombo",
+          "description": "A silky, savory okra sauce made from fresh finely sliced okra simmered with red palm oil, smoked fish, crabs, and Scotch bonnet peppers."
+        },
+        {
+          "id": "069-2",
+          "name": "Sauce Graine",
+          "description": "A thick, velvety sauce extracted from the boiled pulp of fresh oil palm nuts, simmered with smoked meats, crayfish, and local aromatic herbs."
+        },
+        {
+          "id": "069-3",
+          "name": "Sauce Arachide",
+          "description": "A rich peanut sauce prepared with smooth roasted peanut paste, pureed tomatoes, ginger, and hot peppers, served with attiéké or rice."
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "name": "Cameroon",
+      "sauces": [
+        {
+          "id": "070-1",
+          "name": "Sauce Jaune (Achu Sauce)",
+          "description": "The iconic yellow soup-sauce of the Western Highlands, made by emulsifying unrefined red palm oil with limestone water (*kanwa*) and a complex blend of traditional achu spices (including kieng and pebe), served with pounded cocoyams."
+        },
+        {
+          "id": "070-2",
+          "name": "Mbongo Tchobi Sauce",
+          "description": "A jet-black, spicy herbal stew sauce made with charred mbongo seeds (alligator pepper family), ground njangsang seeds, tomatoes, garlic, and ginger, usually paired with catfish."
+        },
+        {
+          "id": "070-3",
+          "name": "Sauce Njangsang",
+          "description": "A nutty, fragrant sauce made from the toasted seeds of the *Ricinodendron heudelotii* tree (*njangsang*), ground with garlic, onions, and crayfish."
+        }
+      ]
+    },
+    {
+      "number": 71,
+      "name": "Kenya",
+      "sauces": [
+        {
+          "id": "071-1",
+          "name": "Kachumbari Dressing",
+          "description": "A zesty, fresh salsa and dressing of finely diced tomatoes, red onions, hot bird's eye chilies, fresh coriander, and lime juice, paired with roast goat (*nyama choma*)."
+        },
+        {
+          "id": "071-2",
+          "name": "Mchuzi Gravy",
+          "description": "A rich Swahili-style curry sauce made from onions, tomatoes, garlic, ginger, and Royco Mchuzi Mix, simmered into a savory gravy for beef or chicken."
+        },
+        {
+          "id": "071-3",
+          "name": "Sukuma Wiki Gravy",
+          "description": "The savory braising sauce formed from sautéed tomatoes, onions, vegetable broth, and spices used to simmer collard greens."
+        }
+      ]
+    },
+    {
+      "number": 72,
+      "name": "Tanzania",
+      "sauces": [
+        {
+          "id": "072-1",
+          "name": "Pilipili ya Kukaanga",
+          "description": "A fiery Tanzanian fried chili sauce made with red habanero peppers, tomatoes, onions, garlic, vinegar, and oil."
+        },
+        {
+          "id": "072-2",
+          "name": "Mchuzi wa Samaki (Swahili Coconut Fish Sauce)",
+          "description": "A fragrant coastal curry sauce made from thick coconut milk, turmeric, curry powder, garlic, ginger, and fresh lime juice."
+        },
+        {
+          "id": "072-3",
+          "name": "Rost Sauce",
+          "description": "A reduced tomato, bell pepper, and onion pan sauce seasoned with garlic and cumin, poured over grilled meats."
+        }
+      ]
+    },
+    {
+      "number": 73,
+      "name": "South Africa",
+      "sauces": [
+        {
+          "id": "073-1",
+          "name": "Monkey Gland Sauce",
+          "description": "A famous South African steak sauce invented in Johannesburg restaurants in the 1930s. Contains no monkey parts; made by simmering onions, garlic, Worcestershire sauce, Mrs. Ball's peach chutney, tomato puree, brown sugar, and red wine."
+        },
+        {
+          "id": "073-2",
+          "name": "Chakalaka",
+          "description": "A spicy, colorful vegetable relish-sauce made with grated carrots, bell peppers, baked beans, tomatoes, garlic, and hot curry powder."
+        },
+        {
+          "id": "073-3",
+          "name": "Peri-Peri Basting Sauce",
+          "description": "A tangy, spicy basting sauce made from African bird's eye chilies, lemon juice, garlic, vinegar, and melted butter, used for braai grilling."
+        }
+      ]
+    },
+    {
+      "number": 74,
+      "name": "Mozambique",
+      "sauces": [
+        {
+          "id": "074-1",
+          "name": "Molho Piri-Piri Moçambicano",
+          "description": "The authentic Mozambican chili sauce made by pounding crushed fresh bird's eye piri-piri chilies with garlic, lemon juice, bay leaves, paprika, and neutral oil."
+        },
+        {
+          "id": "074-2",
+          "name": "Matapa Sauce",
+          "description": "A rich, velvety sauce made by pounding fresh cassava leaves in a wooden mortar, slow-cooked with ground raw peanuts, fresh coconut milk, and garlic, often enriched with prawns."
+        },
+        {
+          "id": "074-3",
+          "name": "Molho de Coco",
+          "description": "A creamy coconut and garlic sauce simmered with turmeric, ginger, and lime, paired with grilled seafood."
+        }
+      ]
+    },
+    {
+      "number": 75,
+      "name": "Madagascar",
+      "sauces": [
+        {
+          "id": "075-1",
+          "name": "Sakay",
+          "description": "A fiery Malagasy table chili paste made by pounding fresh red hot chilies, grated fresh ginger, garlic cloves, salt, and vegetable oil."
+        },
+        {
+          "id": "075-2",
+          "name": "Rougail Malgache",
+          "description": "A fresh, spicy tomato condiment sauce made of diced plum tomatoes, grated ginger, thinly sliced scallions, lemon juice, and bird's eye chilies."
+        },
+        {
+          "id": "075-3",
+          "name": "Lasary Voatabia",
+          "description": "A cold relish sauce made of diced ripe tomatoes, green onions, vinegar, and chili peppers, served with skewered zebu beef (*masikita*)."
+        }
+      ]
+    },
+    {
+      "number": 76,
+      "name": "Zimbabwe",
+      "sauces": [
+        {
+          "id": "076-1",
+          "name": "Usavi (Tomato & Onion Gravy)",
+          "description": "A hearty, savory gravy made from slow-cooked ripe tomatoes, onions, garlic, beef bouillon, and a touch of curry powder, eaten with sadza."
+        },
+        {
+          "id": "076-2",
+          "name": "Dovi (Peanut Butter Sauce)",
+          "description": "A rich, savory sauce prepared with smooth peanut butter, sautéed onions, tomatoes, and stock, used to simmer chicken or beef."
+        },
+        {
+          "id": "076-3",
+          "name": "Peri-Peri Zim Sauce",
+          "description": "A fiery basting sauce combining crushed hot peppers, vinegar, lemon, and garlic for flame-grilled meats."
+        }
+      ]
+    },
+    {
+      "number": 77,
+      "name": "Angola",
+      "sauces": [
+        {
+          "id": "077-1",
+          "name": "Molho Cru",
+          "description": "A fresh, raw dipping sauce made of finely minced onions, garlic, piri-piri chiles, vinegar, olive oil, and parsley, served with grilled fish."
+        },
+        {
+          "id": "077-2",
+          "name": "Molho de Ginguba",
+          "description": "A savory peanut sauce made from ground roasted peanuts (*ginguba*), onions, palm oil, garlic, and hot peppers."
+        },
+        {
+          "id": "077-3",
+          "name": "Caldo de Peixe Sauce Base",
+          "description": "A rich fish broth reduction made with tomatoes, onions, okra, and red palm oil (*óleo de palma*)."
+        }
+      ]
+    },
+    {
+      "number": 78,
+      "name": "India",
+      "sauces": [
+        {
+          "id": "078-1",
+          "name": "Makhani Sauce (Butter Chicken Sauce)",
+          "description": "A world-famous rich, velvety gravy originating from the Moti Mahal restaurant in Delhi. Made by slow-simmering ripe tomatoes with butter, heavy cream, cashew nut paste, ginger-garlic paste, kasuri methi (dried fenugreek leaves), Kashmiri red chili, and garam masala."
+        },
+        {
+          "id": "078-2",
+          "name": "Hari Chutney (Mint-Coriander Chutney)",
+          "description": "A bright, zesty green sauce made by grinding fresh cilantro, mint leaves, green chilies, ginger, roasted cumin powder, chaat masala, and lemon juice. An indispensable condiment for samosas, chaat, and kebabs."
+        },
+        {
+          "id": "078-3",
+          "name": "Imli Chutney (Sweet Tamarind Chutney)",
+          "description": "A dark, tangy-sweet sauce made from simmered tamarind pulp, jaggery (or sugar), ground cumin, dry ginger powder (*saunth*), fennel seeds, and black salt (*kala namak*)."
+        }
+      ]
+    },
+    {
+      "number": 79,
+      "name": "Pakistan",
+      "sauces": [
+        {
+          "id": "079-1",
+          "name": "Nihari Gravy",
+          "description": "A rich, velvety, slow-cooked meat gravy thickened with roasted whole wheat flour (*atta*) and infused with a potent blend of spices including fennel, ginger, long pepper (*pipli*), cardamom, and star anise."
+        },
+        {
+          "id": "079-2",
+          "name": "Zeera Raita",
+          "description": "A cooling yogurt sauce made from whisked dahi (yogurt) tempered with roasted cumin seeds (*zeera*), black salt, fresh mint, and green chilies."
+        },
+        {
+          "id": "079-3",
+          "name": "Aloo Bukhara Chutney",
+          "description": "A sweet-and-sour royal chutney sauce prepared with dried prunes/plums (*aloo bukhara*), sugar, melon seeds (*char maghaz*), cardamom, and vinegar."
+        }
+      ]
+    },
+    {
+      "number": 80,
+      "name": "Bangladesh",
+      "sauces": [
+        {
+          "id": "080-1",
+          "name": "Shorisha Bata (Mustard Paste Sauce)",
+          "description": "A pungent, sinus-clearing sauce made by grinding yellow and brown mustard seeds with green chilies, sea salt, and cold-pressed mustard oil. The foundation of *Shorshe Ilish* (hilsa fish in mustard sauce)."
+        },
+        {
+          "id": "080-2",
+          "name": "Kosha Gravy",
+          "description": "A thick, intensely caramelized curry sauce made by slow-frying onions, ginger-garlic paste, tomatoes, yogurt, and warm spices until the oil separates."
+        },
+        {
+          "id": "080-3",
+          "name": "Tetul Chutney",
+          "description": "A sweet and spicy tamarind sauce simmered with jaggery, roasted panch phoron (five-spice mix), and dried red chilies."
+        }
+      ]
+    },
+    {
+      "number": 81,
+      "name": "Sri Lanka",
+      "sauces": [
+        {
+          "id": "081-1",
+          "name": "Pol Sambol",
+          "description": "A fiery, fresh coconut condiment sauce made by grinding freshly grated coconut, dried red chilies, shallots, dried Maldive fish flakes, sea salt, and fresh lime juice on a miris gala (grindstone)."
+        },
+        {
+          "id": "081-2",
+          "name": "Kiri Hodi",
+          "description": "A delicate, aromatic coconut milk gravy infused with fenugreek seeds, turmeric, curry leaves, pandan leaf, green chilies, onions, and lime juice. Served with string hoppers."
+        },
+        {
+          "id": "081-3",
+          "name": "Lunu Miris",
+          "description": "A spicy red chili paste-sauce made by pounding crushed whole dried red chilies with shallots, Maldive fish, and fresh lime juice."
+        }
+      ]
+    },
+    {
+      "number": 82,
+      "name": "Nepal",
+      "sauces": [
+        {
+          "id": "082-1",
+          "name": "Golbheda ko Achar",
+          "description": "A beloved roasted tomato sauce and chutney flavored with distinctively numbing wild timur pepper (Himalayan Sichuan pepper), garlic, green chilies, cilantro, and mustard oil."
+        },
+        {
+          "id": "082-2",
+          "name": "Momo Achar",
+          "description": "The iconic spicy, tangy dipping sauce for momos (dumplings), made from boiled tomatoes, roasted sesame seeds (*til*), garlic, ginger, green chilies, and lemon juice."
+        },
+        {
+          "id": "082-3",
+          "name": "Timur ko Chhop",
+          "description": "A pungent, dry-to-wet chili condiment prepared from toasted ground timur peppers, dried red chilies, garlic, and rock salt."
+        }
+      ]
+    },
+    {
+      "number": 83,
+      "name": "Afghanistan",
+      "sauces": [
+        {
+          "id": "083-1",
+          "name": "Chutney Geshneez (Coriander Chutney)",
+          "description": "A vibrant, spicy green sauce made by grinding fresh cilantro, raw walnuts, garlic cloves, green chili peppers, lemon juice, and white vinegar. Served with kebabs and mantu."
+        },
+        {
+          "id": "083-2",
+          "name": "Qoroot Sauce",
+          "description": "A savory, tangy sauce made by reconstituting dried salted goat or sheep milk curd balls (*qoroot*) in water with crushed garlic and dried mint, spooned over dumplings (*aushak*)."
+        },
+        {
+          "id": "083-3",
+          "name": "Chutney Moraba-ye Torsh",
+          "description": "A sweet-and-sour pickled fruit sauce made of sour cherries or plums simmered with vinegar, sugar, and mild spices."
+        }
+      ]
+    },
+    {
+      "number": 84,
+      "name": "Uzbekistan",
+      "sauces": [
+        {
+          "id": "084-1",
+          "name": "Chakka / Suzma Sauce",
+          "description": "A thick, strained yogurt sauce flavored with crushed garlic, finely chopped dill, cilantro, and red pepper flakes, served alongside Uzbek plov."
+        },
+        {
+          "id": "084-2",
+          "name": "Lozhan",
+          "description": "A fiery Central Asian dipping sauce made of crushed hot red pepper flakes and minced garlic scalded with smoking-hot sunflower oil."
+        },
+        {
+          "id": "084-3",
+          "name": "Shakarap Dressing",
+          "description": "The natural juice-based sauce formed by tossing paper-thin sweet tomatoes, purple onions, sea salt, and cracked black pepper, served with lamb plov."
+        }
+      ]
+    },
+    {
+      "number": 85,
+      "name": "China",
+      "sauces": [
+        {
+          "id": "085-1",
+          "name": "Sweet and Sour Sauce (Tángcù Zhī)",
+          "description": "The globally famous Cantonese glossy red sauce made by balancing Chinese rice vinegar, sugar, tomato paste or ketchup, light soy sauce, and plum sauce, thickened with cornstarch."
+        },
+        {
+          "id": "085-2",
+          "name": "Hoisin Sauce",
+          "description": "A thick, fragrant, sweet-and-savory brown sauce made from fermented soybean paste, garlic, vinegar, sesame oil, chili peppers, and sweet spices. Used as a glaze for roast duck and dipping sauce for moo shu pork."
+        },
+        {
+          "id": "085-3",
+          "name": "Sichuan Chili Oil Sauce (Hong You)",
+          "description": "An intensely aromatic, numbing red oil sauce prepared by pouring sizzling hot oil over coarse chili flakes, toasted Sichuan peppercorns, star anise, cassia bark, and black cardamom, seasoned with black vinegar and sugar."
+        }
+      ]
+    },
+    {
+      "number": 86,
+      "name": "Japan",
+      "sauces": [
+        {
+          "id": "086-1",
+          "name": "Teriyaki Sauce",
+          "description": "A glossy, savory-sweet glaze and sauce created by reducing equal parts Japanese soy sauce (*shoyu*), mirin (sweet rice wine), sake, and sugar until syrupy. Used to glaze grilled meats and seafood."
+        },
+        {
+          "id": "086-2",
+          "name": "Tonkatsu Sauce",
+          "description": "A thick, tangy, dark brown Japanese fruit-and-vegetable sauce made from pureed apples, tomatoes, prunes, onions, Worcestershire sauce, soy sauce, and sugar. Drizzled over panko-breaded deep-fried pork cutlets."
+        },
+        {
+          "id": "086-3",
+          "name": "Ponzu",
+          "description": "A light, citrus-infused seasoned soy sauce prepared by simmering mirin, rice vinegar, bonito flakes (*katsuobushi*), and kombu seaweed, then steeping with fresh juice of Japanese citrus fruits like yuzu, sudachi, or kabosu."
+        }
+      ]
+    },
+    {
+      "number": 87,
+      "name": "South Korea",
+      "sauces": [
+        {
+          "id": "087-1",
+          "name": "Ssamjang",
+          "description": "Korea's indispensable barbecue wrap sauce, made by mixing fermented red pepper paste (*gochujang*), fermented soybean paste (*doenjang*), toasted sesame oil, minced garlic, scallions, and a touch of honey or sugar."
+        },
+        {
+          "id": "087-2",
+          "name": "Chogochujang",
+          "description": "A sweet, spicy, and tangy dipping sauce made from gochujang, rice vinegar, sugar or corn syrup, and toasted sesame seeds, traditionally paired with fresh sashimi (*hoe*) and seafood."
+        },
+        {
+          "id": "087-3",
+          "name": "Bulgogi Sauce / Marinade",
+          "description": "A savory-sweet soy glaze prepared with dark soy sauce, grated Asian pear (for natural enzyme tenderization), minced garlic, ginger, toasted sesame oil, brown sugar, and black pepper."
+        }
+      ]
+    },
+    {
+      "number": 88,
+      "name": "Thailand",
+      "sauces": [
+        {
+          "id": "088-1",
+          "name": "Nam Pla Prik (Prik Nam Pla)",
+          "description": "The ubiquitous Thai table condiment made of finely sliced fiery bird's eye chiles (*prik kee noo*) steeped in premium fish sauce (*nam pla*), fresh lime juice, and smashed garlic cloves."
+        },
+        {
+          "id": "088-2",
+          "name": "Nam Jim Gai (Sweet Chili Sauce)",
+          "description": "A vibrant, translucent red dipping sauce made of crushed red spur chilies, minced garlic, sugar, white vinegar, and salt, thickened into a glossy syrup. Served with fried chicken and spring rolls."
+        },
+        {
+          "id": "088-3",
+          "name": "Pad Thai Sauce",
+          "description": "The complex sweet, sour, and savory reduction that defines Pad Thai, made by boiling tamarind pulp paste with shaved palm sugar and fish sauce."
+        }
+      ]
+    },
+    {
+      "number": 89,
+      "name": "Vietnam",
+      "sauces": [
+        {
+          "id": "089-1",
+          "name": "Nước Chấm",
+          "description": "Vietnam's iconic dipping sauce that balances five fundamental tastes, made from fish sauce (*nước mắm*), warm water, fresh lime juice, sugar, minced garlic, and bird's eye chiles."
+        },
+        {
+          "id": "089-2",
+          "name": "Nước Lèo (Peanut Hoisin Dipping Sauce)",
+          "description": "A creamy, savory dipping sauce made by sautéing garlic and shallots in oil, then simmering hoisin sauce, smooth peanut butter, broth, and crushed roasted peanuts. Paired with fresh spring rolls (*gỏi cuốn*)."
+        },
+        {
+          "id": "089-3",
+          "name": "Kho Quẹt",
+          "description": "A caramelized, savory-sweet reduction sauce made by simmering fish sauce, sugar, pork belly cracklings, dried shrimp, and green peppercorns in a clay pot until thick and sticky."
+        }
+      ]
+    },
+    {
+      "number": 90,
+      "name": "Indonesia",
+      "sauces": [
+        {
+          "id": "090-1",
+          "name": "Sambal Oelek / Sambal Terasi",
+          "description": "Indonesia's fiery stone-ground chili sauces. Sambal Oelek consists of crushed red chiles and salt; Sambal Terasi adds toasted fermented shrimp paste (*terasi*), shallots, garlic, and kaffir lime juice."
+        },
+        {
+          "id": "090-2",
+          "name": "Sambal Kacang (Indonesian Peanut Sauce)",
+          "description": "A rich, complex sauce made of fried ground peanuts, shallots, garlic, kaffir lime leaves, palm sugar, tamarind juice, and kecap manis, poured over satay and gado-gado."
+        },
+        {
+          "id": "090-3",
+          "name": "Kecap Manis Glaze",
+          "description": "A thick, syrupy sweet soy sauce reduction infused with palm sugar, star anise, galangal, and Indonesian bay leaves (*daun salam*)."
+        }
+      ]
+    },
+    {
+      "number": 91,
+      "name": "Malaysia",
+      "sauces": [
+        {
+          "id": "091-1",
+          "name": "Sambal Belacan",
+          "description": "The heart of Malaysian condiments, made by pounding fresh red chiles and bird's eye chiles with toasted fermented shrimp paste (*belacan*), sugar, salt, and freshly squeezed calamansi lime juice in a stone mortar."
+        },
+        {
+          "id": "091-2",
+          "name": "Rendang Sauce Base",
+          "description": "A rich, caramelized curry reduction made by slow-simmering thick coconut milk with a spice paste of lemongrass, galangal, ginger, turmeric leaves, and *kerisik* (toasted grated coconut paste)."
+        },
+        {
+          "id": "091-3",
+          "name": "Air Asam",
+          "description": "A tangy, spicy tamarind dipping sauce made from tamarind juice, sliced shallots, bird's eye chiles, diced tomatoes, and toasted belacan, served with grilled fish (*ikan bakar*)."
+        }
+      ]
+    },
+    {
+      "number": 92,
+      "name": "Singapore",
+      "sauces": [
+        {
+          "id": "092-1",
+          "name": "Chilli Crab Sauce",
+          "description": "A rich, sweet, savory, and spicy egg gravy created by Cher Yam Tian in the 1950s. Made of fresh red chiles, shallots, garlic, tomato paste, fermented soybean paste (*taucheo*), rice vinegar, and ribboned beaten eggs."
+        },
+        {
+          "id": "092-2",
+          "name": "Hainanese Chicken Rice Chilli Sauce",
+          "description": "A vibrant, fiery condiment made of red chiles, fresh ginger, garlic, hot chicken broth, calamansi lime juice, sugar, and sesame oil."
+        },
+        {
+          "id": "092-3",
+          "name": "Laksa Broth-Sauce",
+          "description": "An aromatic, rich coconut curry sauce made with a rempah of dried chiles, dried shrimp, shallots, lemongrass, belacan, and laksa leaves (*daun kesum*)."
+        }
+      ]
+    },
+    {
+      "number": 93,
+      "name": "Philippines",
+      "sauces": [
+        {
+          "id": "093-1",
+          "name": "Banana Ketchup",
+          "description": "A uniquely Filipino sweet and tangy condiment invented by food technologist Maria Orosa during WWII. Made from mashed bananas, cane vinegar, sugar, onions, garlic, and spices, dyed red to resemble tomato ketchup."
+        },
+        {
+          "id": "093-2",
+          "name": "Toyomansi",
+          "description": "The quintessential everyday Filipino dipping sauce (*sawsawan*) made by blending soy sauce (*toyo*) with freshly squeezed calamansi citrus juice and sliced labuyo chiles."
+        },
+        {
+          "id": "093-3",
+          "name": "Mang Tomas (All-Purpose Lechon Sauce)",
+          "description": "A thick, savory-sweet, and peppery brown sauce made of pork liver or liver pate, vinegar, brown sugar, garlic, onions, breadcrumbs, and black pepper, served with roast suckling pig (*lechon*)."
+        }
+      ]
+    },
+    {
+      "number": 94,
+      "name": "Myanmar (Burma)",
+      "sauces": [
+        {
+          "id": "094-1",
+          "name": "Ngapi Yay",
+          "description": "Myanmar's staple dipping sauce, made by boiling fermented fish or shrimp paste (*ngapi*) with water, then pounding it with crushed garlic, green chilies, shallots, and fresh lime juice. Served with a platter of fresh and blanched vegetables."
+        },
+        {
+          "id": "094-2",
+          "name": "Balachaung Oil Sauce",
+          "description": "A crunchy, spicy chili condiment sauce made of sun-dried shrimp, fried sliced garlic, crispy shallots, chili powder, and peanut oil."
+        },
+        {
+          "id": "094-3",
+          "name": "A-Chin-Yay",
+          "description": "A zesty garlic-chili dipping sauce made of pounded red chilies, garlic, vinegar, sugar, and fish sauce."
+        }
+      ]
+    },
+    {
+      "number": 95,
+      "name": "Cambodia",
+      "sauces": [
+        {
+          "id": "095-1",
+          "name": "Teuk Trey Koh Kong",
+          "description": "A bright, fiery Cambodian dipping sauce from Koh Kong province, made by pounding garlic cloves, bird's eye chiles, fish sauce, lime juice, and palm sugar."
+        },
+        {
+          "id": "095-2",
+          "name": "Teuk Kroeung",
+          "description": "A savory, herb-infused dipping sauce made from minced freshwater fish, yellow kroeung paste, fermented fish paste (*prahok*), tamarind juice, and ground roasted peanuts."
+        },
+        {
+          "id": "095-3",
+          "name": "Kroeung Paste Sauce",
+          "description": "A fragrant curry paste and sauce foundation made of freshly pounded lemongrass stalks, kaffir lime zest, galangal, turmeric, garlic, shallots, and prahok."
+        }
+      ]
+    },
+    {
+      "number": 96,
+      "name": "Laos",
+      "sauces": [
+        {
+          "id": "096-1",
+          "name": "Jeow Bong",
+          "description": "A sweet, savory, and spicy Luang Prabang chili paste made of sun-dried chilies, galangal, roasted garlic, shallots, palm sugar, fish sauce, and shredded strips of dried water buffalo skin."
+        },
+        {
+          "id": "096-2",
+          "name": "Jeow Mak Keua",
+          "description": "A smoky roasted eggplant dip and sauce made by charring small eggplants, garlic, and chilies over charcoal, pounded with fermented fish sauce (*padaek*), lime juice, and cilantro."
+        },
+        {
+          "id": "096-3",
+          "name": "Jeow Som",
+          "description": "A vibrant, sour-and-spicy dipping sauce made with fresh lime juice, fish sauce, garlic, cilantro, and minced bird's eye chilies."
+        }
+      ]
+    },
+    {
+      "number": 97,
+      "name": "Mongolia",
+      "sauces": [
+        {
+          "id": "097-1",
+          "name": "Khorkhog Dipping Sauce",
+          "description": "A rich dipping sauce made from rendered mutton fat, wild mountain onions (*taana*), garlic, and black pepper, served alongside stone-roasted meat."
+        },
+        {
+          "id": "097-2",
+          "name": "Tsagaan Idee Curd Sauce",
+          "description": "A tart, creamy fermented dairy sauce prepared from sour mare's milk or cultured yogurt, seasoned with wild mountain chives and salt."
+        },
+        {
+          "id": "097-3",
+          "name": "Mongol Boodog Pan Sauce",
+          "description": "A concentrated broth sauce flavored with wild mountain herbs, onions, and natural meat juices extracted from animals roasted from the inside using hot river stones."
+        }
+      ]
+    },
+    {
+      "number": 98,
+      "name": "Australia",
+      "sauces": [
+        {
+          "id": "098-1",
+          "name": "Aussie Tomato Sauce",
+          "description": "Australia's iconic red table sauce, distinct from American ketchup by being less sweet, more savory, and subtly spiced with cloves and nutmeg. Indispensable for Australian meat pies and sausage rolls."
+        },
+        {
+          "id": "098-2",
+          "name": "Vegemite Pan Gravy",
+          "description": "A rich, deeply savory umami pan gravy made by whisking yeast extract (Vegemite) into meat drippings, beef stock, red wine, and butter."
+        },
+        {
+          "id": "098-3",
+          "name": "Lemon Myrtle Tartar Sauce",
+          "description": "A zesty, Australian seafood sauce made by blending thick whole-egg mayonnaise with native dried lemon myrtle leaves, capers, gherkins, and lemon juice."
+        }
+      ]
+    },
+    {
+      "number": 99,
+      "name": "New Zealand",
+      "sauces": [
+        {
+          "id": "099-1",
+          "name": "Kiwi Dip",
+          "description": "A legendary New Zealand cult-favorite party dip and sauce, invented in the 1960s. Made by mixing a can of Nestlé Reduced Cream with a packet of Maggi Onion Soup powder and a splash of lemon juice or malt vinegar, chilled until thick."
+        },
+        {
+          "id": "099-2",
+          "name": "Kawakawa Mint Jelly / Sauce",
+          "description": "A refreshing condiment sauce made from native kawakawa leaves (*Macropiper excelsum*), fresh garden mint, apple cider vinegar, and sugar, served with roast Canterbury lamb."
+        },
+        {
+          "id": "099-3",
+          "name": "L&P Citrus Glaze",
+          "description": "A sweet-and-tangy sauce made by reducing New Zealand's iconic Lemon & Paeroa (L&P) soda with brown sugar, ginger, soy sauce, and garlic, used for glazed ham and pork belly."
+        }
+      ]
+    },
+    {
+      "number": 100,
+      "name": "Fiji",
+      "sauces": [
+        {
+          "id": "100-1",
+          "name": "Miti",
+          "description": "A refreshing Fijian coconut sauce made from freshly extracted thick coconut milk (*lolo*), fresh lime juice, finely diced onions, sea salt, and fiery bird's eye chiles (*bongo chiles*). Spooned over freshly caught poached fish and seafood."
+        },
+        {
+          "id": "100-2",
+          "name": "Lolo Curry Sauce",
+          "description": "A fragrant Indo-Fijian curry sauce made by simmering coconut milk with curry powder, mustard seeds, cumin, garlic, and fresh turmeric."
+        },
+        {
+          "id": "100-3",
+          "name": "Fijian Tamarind Chutney",
+          "description": "A sweet, sour, and spicy sauce made by cooking fresh tamarind pulp with brown sugar, roasted cumin, garlic, and hot bongo chilies."
+        }
+      ]
+    }
+  ]
+}

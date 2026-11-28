@@ -1,0 +1,4160 @@
+{
+  "schemaVersion": 1,
+  "source": "entrees.md",
+  "sourceSha256": "7b3eca57d80fc1a488965e5683e0b9694cb03ad9975ee41b80a46cc85a6e6592",
+  "countryCount": 10,
+  "entreeCount": 30,
+  "countries": [
+    {
+      "number": 1,
+      "name": "United States",
+      "entrees": [
+        {
+          "id": "guide:entree:001-1",
+          "number": 1,
+          "name": "Smoked Texas Beef Brisket / Barbecue Ribs",
+          "description": "A Central Texas-style smoked beef brisket, rubbed with kosher salt and coarse black pepper and cooked low and slow over post oak until the bark is dark and the flat slices cleanly. This recipe covers the brisket; the pork-rib alternative in the title is not included. Serve the slices with barbecue sauce on the side if desired.",
+          "servings": "8",
+          "prepTime": "25 minutes (active), plus 12 to 24 hours dry-brining",
+          "cookTime": "8 to 10 hours (mostly unattended), plus 2 hours resting",
+          "ingredients": [
+            "1 whole beef brisket, 5 to 6 lb (2.3 to 2.7 kg), fat cap trimmed to 1/4 inch",
+            "3 tbsp kosher salt",
+            "3 tbsp coarsely ground black pepper",
+            "4 (3-inch) post oak wood chunks"
+          ],
+          "instructions": [
+            "Pat the brisket dry and trim the fat cap to 1/4 inch. Mix the salt and pepper in a small bowl and rub the mixture over all sides of the meat.",
+            "Set the brisket on a rack over a rimmed baking sheet and refrigerate uncovered for 12 to 24 hours.",
+            "Heat a smoker to 250°F (120°C) and add 2 of the post oak chunks. Set the brisket on the grate, fat side up. Maintain the smoker between 225 and 275°F (105 and 135°C).",
+            "Smoke until a dark bark forms and the thickest part of the flat registers 165 to 170°F (74 to 77°C), 5 to 7 hours, adding the remaining wood chunks, one at a time, every 1 to 2 hours for the first 4 hours.",
+            "Wrap the brisket tightly in heavy-duty aluminum foil and return it to the smoker. Cook until the flat registers 200 to 205°F (93 to 96°C) and a probe slides in with little resistance, 2 to 3 hours more.",
+            "Hold the wrapped brisket for up to 2 hours in a warm oven, keeping the meat at or above 140°F (60°C), then slice it against the grain into 1/4- to 1/2-inch slices."
+          ],
+          "foodSafety": "Whole beef is safe at 145°F (63°C) after a 3-minute rest, but that temperature will not make brisket tender. Cook until the flat is fork-tender and registers about 200°F (93°C); hold cooked brisket at or above 140°F (60°C) and reheat leftovers to 165°F (74°C).",
+          "sources": "[Texas-Style Barbecue Brisket](https://www.seriouseats.com/texas-style-barbecue-brisket-recipe-11744798) — salt-and-pepper rub, post oak smoke, 225–275°F cooking, wrapping at 170°F, finishing at 195–200°F, and resting; [This Seasoning Is the Worst-Kept Secret in Texas Barbecue](https://www.texasmonthly.com/bbq/seasoning-worst-kept-secret-texas-barbecue/) — kosher salt and coarse black pepper as the base of Texas brisket rubs, with seasoned salt added at some joints; [Barbecue in Texas](https://en.wikipedia.org/wiki/Barbecue_in_Texas) — beef brisket and pork ribs are common Texas barbecue dishes; [USDA FoodSafety.gov, Cook to a Safe Minimum Internal Temperature](https://web.archive.org/web/2025/https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — 145°F (63°C) for whole beef with a 3-minute rest and 165°F (74°C) for leftovers; [USDA FSIS, Holding Hot Food](https://ask.fsis.usda.gov/article/At-what-temperature-should-I-hold-hot-foods) — hot holding at or above 140°F (60°C).",
+          "review": "complete",
+          "shoppingServings": 8,
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 whole beef brisket, 5 to 6 lb (2.3 to 2.7 kg), fat cap trimmed to 1/4 inch",
+              "name": "whole beef brisket",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp kosher salt",
+              "name": "kosher salt",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp coarsely ground black pepper",
+              "name": "coarsely ground black pepper",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 (3-inch) post oak wood chunks",
+              "name": "post oak wood chunks",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "supply",
+              "optional": false,
+              "scaleWithServings": false
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:001-2",
+          "number": 2,
+          "name": "Classic American Pot Roast / Prime Rib",
+          "description": "An oven-braised beef chuck roast cooked with onions, carrots, celery, garlic, tomato paste, red wine, and stock until fork-tender, served over mashed potatoes with the strained braising juices as gravy. This recipe covers pot roast; prime rib, a standing rib roast cooked by dry heat, is a different dish and is not included.",
+          "servings": "6",
+          "prepTime": "30 minutes (active)",
+          "cookTime": "3 to 4 hours (mostly unattended), plus 10 minutes resting",
+          "ingredients": [
+            "3.5 lb boneless beef chuck roast",
+            "2 tbsp vegetable oil",
+            "1 tbsp kosher salt (for the roast)",
+            "1 tsp freshly ground black pepper",
+            "2 medium yellow onions (about 1 lb total), quartered",
+            "4 medium carrots, cut into 2-inch pieces",
+            "3 celery stalks, cut into 2-inch pieces",
+            "4 garlic cloves, smashed",
+            "2 tbsp tomato paste",
+            "1 cup dry red wine",
+            "3 cups beef stock",
+            "2 dried bay leaves",
+            "1 tsp dried thyme",
+            "2 lb russet potatoes, peeled and cut into 1-inch chunks",
+            "6 cups water, for boiling the potatoes",
+            "1/2 cup whole milk",
+            "4 tbsp unsalted butter",
+            "2 tsp kosher salt (for the potatoes)"
+          ],
+          "instructions": [
+            "Heat the oven to 325°F (165°C). Pat the roast dry and season it with 1 tbsp salt and 1 tsp black pepper.",
+            "Heat the oil in a Dutch oven over medium-high heat. Sear the roast on all sides, about 4 to 5 minutes per side, then transfer it to a plate.",
+            "Add the onions, carrots, and celery to the pot and cook, stirring occasionally, for 6 to 8 minutes. Add the garlic and tomato paste and cook for 1 minute.",
+            "Pour in the wine and scrape up the browned bits from the bottom; simmer for 2 minutes. Add the stock, bay leaves, thyme, and roast, then cover the pot and transfer it to the oven.",
+            "Braise for 2.5 to 3.5 hours, until the roast yields easily to a fork.",
+            "While the roast finishes, boil the potatoes in the measured water until tender, 15 to 20 minutes. Drain and mash them with the milk, butter, and 2 tsp salt.",
+            "Transfer the roast to a board and rest it for 10 minutes. Strain the braising liquid into a saucepan, leaving the vegetables in the pot, skim off the fat, and simmer the liquid for 5 to 10 minutes to concentrate it.",
+            "Slice the roast across the grain and serve it with the vegetables, gravy, and mashed potatoes."
+          ],
+          "foodSafety": "Cook until fork-tender and the roast registers at least 145°F (63°C) after a 3-minute rest; 145°F alone will not make chuck shreddable, so keep braising until it yields easily to a fork. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Pot roast](https://en.wikipedia.org/wiki/Pot_roast) — slow cooking in moist heat, chuck as a preferred cut, and carrots, potatoes, and onions as common accompaniments; [Standing rib roast](https://en.wikipedia.org/wiki/Standing_rib_roast) — prime rib is a rib cut traditionally dry-roasted, supporting the note that it is not the braised variant; [Top Tips From Home Cooks: How to Make the Best Pot Roast](https://www.allrecipes.com/article/top-tips-home-cooks-how-make-best-pot-roast/) — searing, sautéing onions, carrots, and celery, low-and-slow braising, and serving over mashed potatoes; [Awesome Red Wine Pot Roast](https://www.allrecipes.com/recipe/162091/awesome-red-wine-pot-roast/) — chuck roast, red wine, and covered oven braising; [USDA FoodSafety.gov, Cook to a Safe Minimum Internal Temperature](https://web.archive.org/web/2025/https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — 145°F (63°C) for whole beef with a 3-minute rest and 165°F (74°C) for leftovers.",
+          "review": "complete",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3.5 lb boneless beef chuck roast",
+              "name": "boneless beef chuck roast",
+              "quantity": 3.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp kosher salt (for the roast)",
+              "name": "kosher salt",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp freshly ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 medium yellow onions (about 1 lb total), quartered",
+              "name": "medium yellow onion",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 medium carrots, cut into 2-inch pieces",
+              "name": "medium carrots",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 celery stalks, cut into 2-inch pieces",
+              "name": "celery",
+              "quantity": 3,
+              "unit": "stalk",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, smashed",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup dry red wine",
+              "name": "dry red wine",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups beef stock",
+              "name": "beef stock",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 dried bay leaves",
+              "name": "dried bay leaf",
+              "quantity": 2,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried thyme",
+              "name": "dried thyme",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 lb russet potatoes, peeled and cut into 1-inch chunks",
+              "name": "russet potato",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups water, for boiling the potatoes",
+              "name": "water",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup whole milk",
+              "name": "whole milk",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 4,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp kosher salt (for the potatoes)",
+              "name": "kosher salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:001-3",
+          "number": 3,
+          "name": "Buttermilk Fried Chicken with Collard Greens",
+          "description": "Southern-style fried chicken: bone-in pieces soaked in buttermilk, dredged in seasoned flour, and skillet-fried until crisp, served with collard greens braised with bacon, onion, garlic, and a smoked ham hock. Serve the chicken with the greens and their pot likker.",
+          "servings": "6",
+          "prepTime": "30 minutes (active), plus 2 to 12 hours buttermilk soak",
+          "cookTime": "1 hour 45 minutes to 2 hours 15 minutes (greens mostly unattended; chicken fried in batches)",
+          "ingredients": [
+            "1 whole chicken, 3.5 to 4 lb (1.6 to 1.8 kg), cut into 8 pieces",
+            "2 cups buttermilk",
+            "1 tbsp hot sauce (optional)",
+            "2 tsp kosher salt (for the buttermilk soak)",
+            "2 cups all-purpose flour",
+            "1 tbsp baking powder",
+            "1 tbsp paprika",
+            "1 tbsp garlic powder",
+            "2 tsp kosher salt (for the dredge)",
+            "2 tsp freshly ground black pepper",
+            "1/2 tsp cayenne pepper",
+            "8 cups peanut oil",
+            "2 lb collard greens, stems removed and leaves chopped",
+            "4 slices bacon (about 4 oz), chopped",
+            "1 medium yellow onion (about 8 oz), chopped",
+            "3 garlic cloves, minced",
+            "1 smoked ham hock (about 12 oz)",
+            "6 cups chicken broth",
+            "2 tbsp apple cider vinegar",
+            "1 tsp granulated sugar",
+            "1/2 tsp kosher salt (for the greens)",
+            "1/2 tsp freshly ground black pepper (for the greens)"
+          ],
+          "instructions": [
+            "Whisk the buttermilk, 2 tsp salt, and hot sauce, if using, in a large bowl. Add the chicken, cover, and refrigerate for 2 to 12 hours.",
+            "Cook the bacon in a large Dutch oven over medium heat until the fat renders, about 5 minutes. Add the onion and cook for 6 to 8 minutes, then add the garlic and cook for 1 minute.",
+            "Add the ham hock, broth, collards, vinegar, sugar, 1/2 tsp salt, and 1/2 tsp pepper. Bring to a simmer, cover, and cook for 1.5 to 2 hours, until the greens are tender.",
+            "Heat the measured peanut oil to 360°F (182°C) in a deep, heavy pot that holds at least 6 qt. Fry in batches that fit without crowding.",
+            "Whisk the flour, baking powder, paprika, garlic powder, 2 tsp salt, black pepper, and cayenne in a shallow dish. Lift the chicken from the buttermilk, letting the excess drip off, and discard the buttermilk.",
+            "Dredge the chicken in the flour mixture and rest it on a rack for 15 minutes. Fry the pieces in batches, turning once, for 12 to 18 minutes, until golden and the thickest part registers 165°F (74°C). Drain on a rack.",
+            "Remove the ham hock from the greens, chop the meat, and stir it back in; discard the bone and skin. Serve the chicken with the greens and spoon some pot likker over each plate."
+          ],
+          "foodSafety": "Poultry must reach 165°F (74°C) in the thickest part, away from the bone. Discard the used buttermilk and wash hands, boards, and knives after handling raw chicken. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Fried chicken](https://en.wikipedia.org/wiki/Fried_chicken) — chicken pieces coated in seasoned flour and pan-fried; [Mama's Fried Chicken](https://www.southernliving.com/recipes/mamas-fried-chicken) — buttermilk soak of at least 2 hours, 360°F oil, 165°F doneness, and a 3-to-4-lb chicken serving 4 to 6; [Southern-Style Collard Greens](https://www.southernliving.com/recipes/southern-collard-greens) — low-and-slow collards with bacon, onion, smoked ham, garlic, broth, cider vinegar, sugar, and pot likker; [USDA FoodSafety.gov, Cook to a Safe Minimum Internal Temperature](https://web.archive.org/web/2025/https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — 165°F (74°C) for all poultry and 165°F (74°C) for leftovers.",
+          "review": "complete",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 whole chicken, 3.5 to 4 lb (1.6 to 1.8 kg), cut into 8 pieces",
+              "name": "whole chicken",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups buttermilk",
+              "name": "buttermilk",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp hot sauce (optional)",
+              "name": "hot sauce",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": true,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp kosher salt (for the buttermilk soak)",
+              "name": "kosher salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups all-purpose flour",
+              "name": "all-purpose flour",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp baking powder",
+              "name": "baking powder",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp paprika",
+              "name": "paprika",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp garlic powder",
+              "name": "garlic powder",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp kosher salt (for the dredge)",
+              "name": "kosher salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp freshly ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp cayenne pepper",
+              "name": "cayenne pepper",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 cups peanut oil",
+              "name": "peanut oil",
+              "quantity": 8,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": false
+            },
+            {
+              "sourceText": "2 lb collard greens, stems removed and leaves chopped",
+              "name": "collard greens",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 slices bacon (about 4 oz), chopped",
+              "name": "bacon",
+              "quantity": 4,
+              "unit": "slice",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 medium yellow onion (about 8 oz), chopped",
+              "name": "medium yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 smoked ham hock (about 12 oz)",
+              "name": "smoked ham hock",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups chicken broth",
+              "name": "chicken broth",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp apple cider vinegar",
+              "name": "apple cider vinegar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp granulated sugar",
+              "name": "granulated sugar",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp kosher salt (for the greens)",
+              "name": "kosher salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp freshly ground black pepper (for the greens)",
+              "name": "ground black pepper",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Mexico",
+      "entrees": [
+        {
+          "id": "guide:entree:002-1",
+          "number": 1,
+          "name": "Mole Poblano con Pollo",
+          "description": "Chicken thighs simmer in a poblano-style mole thickened with almonds and sesame. Dried chiles give the sauce its depth, while raisins and Mexican chocolate add sweetness.",
+          "servings": "6",
+          "prepTime": "30 minutes (active, estimated)",
+          "cookTime": "1 hour 30 minutes to 1 hour 45 minutes (partly unattended, estimated)",
+          "ingredients": [
+            "3 lb bone-in skinless chicken thighs",
+            "3 tbsp vegetable oil",
+            "2 dried ancho chiles, stemmed and seeded",
+            "3 dried mulato chiles, stemmed and seeded",
+            "3 dried pasilla chiles, stemmed and seeded",
+            "1 cup diced white onion",
+            "4 garlic cloves, peeled",
+            "1/3 cup unsalted almonds",
+            "1/4 cup sesame seeds",
+            "1/4 cup raisins",
+            "1 cup crushed tomatoes",
+            "4 cups unsalted chicken stock",
+            "1/2 tsp ground cinnamon",
+            "1/8 tsp ground cloves",
+            "2 oz Mexican chocolate, chopped",
+            "1 1/2 tsp fine sea salt"
+          ],
+          "instructions": [
+            "Heat 1 tbsp oil in a Dutch oven over medium heat. Briefly toast the dried chiles in batches until fragrant, then set them aside. Cook the onion and garlic in the same pot until the onion softens.",
+            "Add 1 tbsp oil, the almonds, and the sesame seeds. Stir until lightly golden. Add the raisins, tomatoes, 2 cups stock, cinnamon, cloves, and toasted chiles. Simmer for 10 minutes to soften the chiles.",
+            "Blend the mixture until smooth using an immersion blender. Add the remaining 2 cups stock and stir in the chocolate. Simmer gently, stirring along the bottom occasionally, until it lightly coats a spoon, about 35 to 45 minutes.",
+            "Season the chicken with 1 tsp salt. Heat the remaining 1 tbsp oil in a skillet and brown the thighs on both sides. Transfer them to the mole, add the remaining 1/2 tsp salt, and simmer gently until the thickest pieces reach 165°F (74°C), about 30 to 40 minutes. Spoon the sauce over each portion."
+          ],
+          "foodSafety": "Check the thickest part of the chicken away from the bone for 165°F (74°C). Use clean utensils for cooked chicken and reheat leftovers to 165°F (74°C).",
+          "sources": "[Rick Bayless, Mole Mastery](https://www.rickbayless.com/recipe/beginners-mole/) — combination of ancho, mulato, pasilla, almonds, sesame, raisins, and chocolate in a poblano-style mole served with chicken; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — poultry and leftover temperatures.",
+          "review": "needs review — test sauce thickness, seasoning, yield, and timing.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in skinless chicken thighs",
+              "name": "bone-in skinless chicken thighs",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 dried ancho chiles, stemmed and seeded",
+              "name": "dried ancho chiles",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 dried mulato chiles, stemmed and seeded",
+              "name": "dried mulato chiles",
+              "quantity": 3,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 dried pasilla chiles, stemmed and seeded",
+              "name": "dried pasilla chiles",
+              "quantity": 3,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced white onion",
+              "name": "diced white onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, peeled",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/3 cup unsalted almonds",
+              "name": "unsalted almonds",
+              "quantity": 0.3333333333333333,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup sesame seeds",
+              "name": "sesame seeds",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup raisins",
+              "name": "raisins",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup crushed tomatoes",
+              "name": "crushed tomatoes",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 cups unsalted chicken stock",
+              "name": "unsalted chicken stock",
+              "quantity": 4,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground cinnamon",
+              "name": "ground cinnamon",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/8 tsp ground cloves",
+              "name": "ground cloves",
+              "quantity": 0.125,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 oz Mexican chocolate, chopped",
+              "name": "Mexican chocolate",
+              "quantity": 2,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:002-2",
+          "number": 2,
+          "name": "Carnitas Michoacanas Platter",
+          "description": "This home-oven version uses pork shoulder braised with orange and garlic, then browned in its rendered fat. Serve the crisp-edged pork with beans, rice, and salsa verde.",
+          "servings": "6",
+          "prepTime": "20 minutes (active, estimated)",
+          "cookTime": "2 hours 15 minutes to 2 hours 45 minutes (mostly unattended, estimated)",
+          "ingredients": [
+            "3 lb boneless pork shoulder, cut into 2-inch slabs",
+            "2 tsp fine sea salt",
+            "1/2 cup orange juice",
+            "4 garlic cloves, crushed",
+            "2 dried bay leaves",
+            "1 tsp dried Mexican oregano",
+            "3 cups prepared refried beans",
+            "3 cups cooked Mexican red rice",
+            "3/4 cup prepared salsa verde"
+          ],
+          "instructions": [
+            "Heat the oven to 325°F (163°C). Salt the pork and lay it in a single layer in a snug baking dish. Pour in the orange juice and tuck the garlic, bay leaves, and oregano around the meat.",
+            "Cover tightly and bake until a fork enters the pork easily, about 1 hour 30 minutes to 1 hour 50 minutes. Discard the bay leaves and garlic.",
+            "Raise the oven temperature to 450°F (232°C) and uncover the dish. Roast until the watery juices have evaporated and the pork begins to brown. Break the slabs into large pieces, turn them in the rendered fat, and return them to the oven until the edges crisp. Allow about 40 to 55 minutes for the uncovered stage, checking regularly near the end.",
+            "Warm the beans and rice as the pork finishes. Divide the pork, beans, and rice among six plates and spoon the salsa alongside."
+          ],
+          "foodSafety": "Whole cuts of pork require at least 145°F (63°C) and a 3-minute rest. Continue cooking until the shoulder is fork-tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Rick Bayless, Home-Style Pork Carnitas](https://www.rickbayless.com/recipe/home-style-pork-carnitas/) — covered shoulder braise with orange juice and uncovered browning in rendered fat; [Rick Bayless, Michoacan-Style Pork Carnitas](https://www.rickbayless.com/recipe/michoacan-style-pork-carnitas/) — lard-cooked variant; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — pork temperature and rest, and leftover temperature.",
+          "review": "needs review — test browning time and platter yield with boneless shoulder.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb boneless pork shoulder, cut into 2-inch slabs",
+              "name": "boneless pork shoulder",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup orange juice",
+              "name": "orange juice",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, crushed",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 dried bay leaves",
+              "name": "dried bay leaf",
+              "quantity": 2,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried Mexican oregano",
+              "name": "dried Mexican oregano",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups prepared refried beans",
+              "name": "prepared refried beans",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups cooked Mexican red rice",
+              "name": "cooked Mexican red rice",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3/4 cup prepared salsa verde",
+              "name": "prepared salsa verde",
+              "quantity": 0.75,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:002-3",
+          "number": 3,
+          "name": "Birria de Res Jalisciense",
+          "description": "Beef chuck braises in a red-chile broth with garlic, vinegar, and spices. Serve the shredded beef in bowls of its consomé with onion, cilantro, lime, and warm corn tortillas.",
+          "servings": "6",
+          "prepTime": "35 minutes (active, estimated)",
+          "cookTime": "3 hours to 3 hours 30 minutes (mostly unattended, estimated)",
+          "ingredients": [
+            "3 lb boneless beef chuck roast, cut into 3-inch pieces",
+            "6 dried guajillo chiles, stemmed and seeded",
+            "3 dried ancho chiles, stemmed and seeded",
+            "2 cups hot water, for soaking the chiles",
+            "5 cups unsalted beef stock",
+            "5 garlic cloves, peeled",
+            "2 tbsp apple cider vinegar",
+            "1 tsp ground cumin",
+            "1 tsp dried Mexican oregano",
+            "1/8 tsp ground cloves",
+            "2 tsp fine sea salt",
+            "2 dried bay leaves",
+            "1/2 cup diced white onion",
+            "1/4 cup chopped cilantro",
+            "2 limes, cut into wedges",
+            "12 corn tortillas"
+          ],
+          "instructions": [
+            "Heat the oven to 325°F (163°C). Briefly toast the guajillo and ancho chiles in a dry skillet over medium heat, turning them before they darken. Soak them in the hot water for about 20 minutes, then drain.",
+            "Blend the softened chiles with 1 cup stock, garlic, vinegar, cumin, oregano, cloves, and salt. Pour the blend into a Dutch oven. Add the beef, remaining stock, and bay leaves.",
+            "Bring the broth to a simmer, cover, and braise in the oven until the beef pulls apart easily, about 3 hours. Check near the end and continue cooking if needed.",
+            "Transfer the beef to a board, remove the bay leaves, and skim excess fat from the broth. Shred the beef, return it to the broth, and bring it back to a simmer.",
+            "Ladle the beef and broth into bowls. Top with onion and cilantro, then serve with lime wedges and warmed tortillas."
+          ],
+          "foodSafety": "Whole cuts of beef require at least 145°F (63°C) and a 3-minute rest. The covered braise continues until the beef shreds easily. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Rick Bayless, Tacos de Birria](https://www.rickbayless.com/recipe/red-chile-lamb-or-goat-tacos/) — Guadalajara-inspired chile braise, beef chuck as a variation, and onion, cilantro, and lime garnishes; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — beef temperature and rest, and leftover temperature.",
+          "review": "needs review — test broth concentration, yield, and chuck tenderness at the estimated time.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb boneless beef chuck roast, cut into 3-inch pieces",
+              "name": "boneless beef chuck roast",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 dried guajillo chiles, stemmed and seeded",
+              "name": "dried guajillo chiles",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 dried ancho chiles, stemmed and seeded",
+              "name": "dried ancho chiles",
+              "quantity": 3,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups hot water, for soaking the chiles",
+              "name": "water",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "5 cups unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "5 garlic cloves, peeled",
+              "name": "garlic",
+              "quantity": 5,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp apple cider vinegar",
+              "name": "apple cider vinegar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground cumin",
+              "name": "ground cumin",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried Mexican oregano",
+              "name": "dried Mexican oregano",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/8 tsp ground cloves",
+              "name": "ground cloves",
+              "quantity": 0.125,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 dried bay leaves",
+              "name": "dried bay leaf",
+              "quantity": 2,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup diced white onion",
+              "name": "diced white onion",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped cilantro",
+              "name": "chopped cilantro",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 limes, cut into wedges",
+              "name": "lime",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "12 corn tortillas",
+              "name": "corn tortilla",
+              "quantity": 12,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Canada",
+      "entrees": [
+        {
+          "id": "guide:entree:003-1",
+          "number": 1,
+          "name": "Tourtière (French Canadian Spiced Meat Pie)",
+          "description": "A double-crust pie filled with ground pork, veal, and beef. Mashed potato binds the filling, and cinnamon, cloves, and allspice season it.",
+          "servings": "6",
+          "prepTime": "30 minutes (active, estimated), plus 30 minutes to cool the filling",
+          "cookTime": "1 hour 10 minutes to 1 hour 25 minutes (partly unattended, estimated), plus 15 minutes resting",
+          "ingredients": [
+            "8 oz russet potato, peeled and diced",
+            "4 cups water, for boiling the potato",
+            "1 tbsp vegetable oil",
+            "1 cup diced yellow onion",
+            "2 garlic cloves, minced",
+            "8 oz ground pork",
+            "4 oz ground veal",
+            "4 oz ground beef",
+            "1/2 cup unsalted chicken stock",
+            "1 tsp fine sea salt",
+            "1/2 tsp ground cinnamon",
+            "1/4 tsp ground allspice",
+            "1/8 tsp ground cloves",
+            "1/4 tsp ground black pepper",
+            "2 prepared 9-inch pie crusts",
+            "1 large egg, beaten"
+          ],
+          "instructions": [
+            "Simmer the diced potato in the water until it crushes easily with a fork. Drain and mash it.",
+            "Heat the oil in a skillet over medium heat. Soften the onion, add the garlic, then stir in the pork, veal, and beef. Break up the meat as it cooks.",
+            "Add the stock, salt, cinnamon, allspice, cloves, and pepper. Simmer until little free liquid remains and the meat mixture reaches 160°F (71°C). Stir in the mashed potato and transfer the filling to a shallow dish to cool for 30 minutes.",
+            "Heat the oven to 375°F (190°C). Line a 9-inch pie plate with one crust, spread in the filling, and lay the second crust over it. Seal the edges, cut vents in the top, and brush with the beaten egg.",
+            "Bake until the crust is golden and the center reaches 165°F (74°C), checking after 45 minutes. Let the pie stand for 15 minutes before slicing."
+          ],
+          "foodSafety": "Cook the ground meat mixture to 160°F (71°C). Check the baked pie at the center and reheat leftovers to 165°F (74°C).",
+          "sources": "[RICARDO, Meat Pies](https://www.ricardocuisine.com/en/recipes/4924-meat-pies-tourtieres) — pork and veal filling with potatoes, spices, and a double crust; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — ground meat, casseroles, and leftovers.",
+          "review": "needs review — test filling moisture, spice balance, and bake time.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "8 oz russet potato, peeled and diced",
+              "name": "russet potato",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 cups water, for boiling the potato",
+              "name": "water",
+              "quantity": 4,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced yellow onion",
+              "name": "diced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz ground pork",
+              "name": "ground pork",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 oz ground veal",
+              "name": "ground veal",
+              "quantity": 4,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 oz ground beef",
+              "name": "ground beef",
+              "quantity": 4,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup unsalted chicken stock",
+              "name": "unsalted chicken stock",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground cinnamon",
+              "name": "ground cinnamon",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground allspice",
+              "name": "ground allspice",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/8 tsp ground cloves",
+              "name": "ground cloves",
+              "quantity": 0.125,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 prepared 9-inch pie crusts",
+              "name": "prepared 9-inch pie crust",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 large egg, beaten",
+              "name": "large egg",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:003-2",
+          "number": 2,
+          "name": "Cedar-Planked Wild Pacific Salmon",
+          "description": "Skin-on Pacific salmon cooks on a soaked cedar grilling plank with a maple and Dijon glaze. Lemon is squeezed over the portions at the table.",
+          "servings": "4",
+          "prepTime": "15 minutes (active, estimated), plus 1 hour to soak the plank",
+          "cookTime": "15 to 25 minutes (estimated)",
+          "ingredients": [
+            "4 skin-on wild Pacific salmon fillets, 6 oz each",
+            "3 tbsp pure maple syrup",
+            "1 tbsp whole-grain Dijon mustard",
+            "1/2 tsp fine sea salt",
+            "1/4 tsp ground black pepper",
+            "1 lemon, cut into wedges",
+            "1 untreated food-grade cedar grilling plank, large enough for four fillets"
+          ],
+          "instructions": [
+            "Submerge an untreated, food-grade cedar grilling plank in water for at least 1 hour. Use a plank large enough to hold all four fillets with space between them.",
+            "Set up the grill for covered indirect cooking at about 400°F (204°C). Stir together the maple syrup and mustard.",
+            "Season the salmon with salt and pepper. Arrange it skin-side down on the drained plank and brush the tops with the glaze using a dedicated brush.",
+            "Place the plank over indirect heat and close the lid. Check the fish after 15 minutes and cook until each fillet reaches 145°F (63°C) in its thickest part. Lift the portions from the plank and serve with lemon wedges."
+          ],
+          "foodSafety": "Check the thickest part of every fillet for 145°F (63°C). Discard glaze that contacted the raw fish or the brush, and reheat leftovers to 165°F (74°C).",
+          "sources": "[Weber, Cedar-Planked Salmon](https://amer.weber.com/en-us/blogs/recipes/cedar-planked-salmon) — soaking a cedar plank and cooking salmon skin-side down on it; [Weber, Seafood Showdown](https://www.weber.com/CA/en/blog/seafood-showdown-ga-class-recipe/weber-2382368.html) — indirect plank grilling; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — fish and leftover temperatures.",
+          "review": "needs review — test glaze and timing with individual fillets on indirect heat.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "4 skin-on wild Pacific salmon fillets, 6 oz each",
+              "name": "skin-on wild Pacific salmon fillet",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp pure maple syrup",
+              "name": "pure maple syrup",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp whole-grain Dijon mustard",
+              "name": "whole-grain Dijon mustard",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lemon, cut into wedges",
+              "name": "lemon",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 untreated food-grade cedar grilling plank, large enough for four fillets",
+              "name": "untreated food-grade cedar grilling plank",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "supply",
+              "optional": false,
+              "scaleWithServings": false
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:003-3",
+          "number": 3,
+          "name": "Newfoundland Jiggs Dinner",
+          "description": "Salt beef, cabbage, and root vegetables simmer in one pot. Yellow split peas cook alongside the meat in a pudding bag, then get mashed with butter and pepper.",
+          "servings": "6",
+          "prepTime": "25 minutes (active, estimated), plus overnight soaking",
+          "cookTime": "2 hours 30 minutes to 3 hours (mostly unattended, estimated)",
+          "ingredients": [
+            "2 lb uncooked salt beef",
+            "1 cup dried yellow split peas",
+            "6 cups cold water, for soaking the salt beef",
+            "3 cups cold water, for soaking the peas",
+            "12 cups fresh water, for cooking",
+            "1 lb rutabaga, peeled and cut into chunks",
+            "12 oz carrots, peeled and cut into chunks",
+            "1 1/2 lb waxy potatoes, peeled and halved",
+            "1 lb green cabbage, cut into wedges",
+            "2 tbsp unsalted butter",
+            "1/4 tsp ground black pepper"
+          ],
+          "instructions": [
+            "Refrigerate the salt beef and split peas overnight in separate bowls with their measured soaking water. Drain both and discard the soaking water.",
+            "Put the beef in a stockpot with the fresh water. Bring to a boil, then lower to a steady simmer. Cover partially and cook for about 1 hour.",
+            "Put the drained peas into a clean cotton pudding bag and tie it loosely so the peas have room to expand. Submerge it alongside the beef, keeping it off the bottom of the pot, and simmer for another hour.",
+            "Add the rutabaga and carrots, followed 10 minutes later by the potatoes and cabbage. Simmer until the vegetables are tender and the beef can be pierced easily with a fork, about 20 to 30 minutes after adding the potatoes. Check that the peas mash easily before removing the bag.",
+            "Mash the drained peas with butter and pepper. Rest the beef for at least 3 minutes, then slice and serve with the drained vegetables and peas pudding."
+          ],
+          "foodSafety": "Soak the beef in the refrigerator. Cook whole-cut beef to at least 145°F (63°C) and rest for 3 minutes before slicing. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Government of Newfoundland and Labrador, Soiree menus](https://www.releases.gov.nl.ca/releases/1999/tcr/0504n01.htm) — salt beef, cabbage, and root vegetables in Jiggs dinner; [Bonita's Kitchen, Jiggs Dinner and Peas Pudding](https://www.bonitaskitchen.com/recipe/jiggs-dinner-and-peas-pudding-traditional-newfoundland/) — soaking and cooking split peas in a pudding bag and finishing them with butter and pepper; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — whole-cut beef and leftover temperatures.",
+          "review": "needs review — test salt level, liquid volume, and timing with the selected salt beef cut and pot.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 lb uncooked salt beef",
+              "name": "uncooked salt beef",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup dried yellow split peas",
+              "name": "dried yellow split peas",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups cold water, for soaking the salt beef",
+              "name": "water",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups cold water, for soaking the peas",
+              "name": "water",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "12 cups fresh water, for cooking",
+              "name": "water",
+              "quantity": 12,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb rutabaga, peeled and cut into chunks",
+              "name": "rutabaga",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "12 oz carrots, peeled and cut into chunks",
+              "name": "carrots",
+              "quantity": 12,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb waxy potatoes, peeled and halved",
+              "name": "waxy potatoes",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb green cabbage, cut into wedges",
+              "name": "green cabbage",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Jamaica",
+      "entrees": [
+        {
+          "id": "guide:entree:004-1",
+          "number": 1,
+          "name": "Jamaican Oxtail Stew with Butter Beans",
+          "description": "Oxtail is browned and braised with thyme and allspice until tender, then finished with butter beans.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "3 to 4 hours, mostly unattended (estimated)",
+          "ingredients": [
+            "3 lb beef oxtail pieces",
+            "2 tbsp vegetable oil",
+            "1 1/2 tsp fine sea salt",
+            "1 cup diced onion",
+            "4 garlic cloves, minced",
+            "1 tsp ground allspice",
+            "4 thyme sprigs",
+            "2 tbsp tomato paste",
+            "3 cups unsalted beef stock",
+            "2 cups drained cooked butter beans"
+          ],
+          "instructions": [
+            "Season the oxtail with the salt. Heat the oil in a Dutch oven and brown the pieces in batches.",
+            "Soften the onion in the drippings. Add garlic, allspice, and tomato paste, then stir in the stock and thyme. Return the oxtail, cover, and simmer gently until the meat pulls easily from the bone.",
+            "Remove the thyme, skim excess fat, and simmer the beans in the gravy for the final 15 minutes."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://gracefoods.com/en-jm/blogs/all-recipes/jamaican-oxtail) — oxtail stew with butter beans and aromatics; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Confirm the gravy concentration and variable oxtail yield.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb beef oxtail pieces",
+              "name": "beef oxtail pieces",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced onion",
+              "name": "diced onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground allspice",
+              "name": "ground allspice",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 4,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups drained cooked butter beans",
+              "name": "drained cooked butter beans",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:004-2",
+          "number": 2,
+          "name": "Curried Goat (Jamaican Curry Goat)",
+          "description": "Goat shoulder simmers in Jamaican curry seasoning with thyme, Scotch bonnet, and potatoes.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "2 to 3 hours, mostly unattended (estimated)",
+          "ingredients": [
+            "3 lb bone-in goat shoulder pieces",
+            "2 tbsp Jamaican curry powder",
+            "1 1/2 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "1 cup diced onion",
+            "4 garlic cloves, minced",
+            "1 tbsp minced ginger",
+            "4 thyme sprigs",
+            "1 whole Scotch bonnet chile",
+            "3 cups water",
+            "1 lb waxy potatoes, cubed"
+          ],
+          "instructions": [
+            "Coat the goat with the salt and half the curry powder. Brown it in the oil in batches.",
+            "Soften the onion, garlic, and ginger in the pot. Stir in the rest of the curry powder briefly, then add the water, thyme, whole chile, and goat. Cover and simmer until nearly tender.",
+            "Add the potatoes and simmer until the potatoes are tender and the goat pulls from the bone. Remove the chile intact and discard the thyme stems."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.jcskitchen.com/Jamaican-Curry-Goat-Recipe) — goat, Jamaican curry powder, and potato stew; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check heat and gravy thickness with the selected curry blend.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in goat shoulder pieces",
+              "name": "bone-in goat shoulder pieces",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp Jamaican curry powder",
+              "name": "Jamaican curry powder",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced onion",
+              "name": "diced onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp minced ginger",
+              "name": "minced ginger",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 4,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 whole Scotch bonnet chile",
+              "name": "Scotch bonnet chile",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups water",
+              "name": "water",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb waxy potatoes, cubed",
+              "name": "waxy potatoes",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:004-3",
+          "number": 3,
+          "name": "Jamaican Jerk Chicken",
+          "description": "Chicken thighs take on Scotch bonnet, scallion, thyme, and allspice in a jerk marinade before grilling.",
+          "servings": "6",
+          "prepTime": "20 minutes active, plus 4 hours refrigerated marinating (estimated)",
+          "cookTime": "30 to 45 minutes (estimated)",
+          "ingredients": [
+            "3 lb bone-in chicken thighs",
+            "4 scallions, chopped",
+            "1 Scotch bonnet chile, stemmed",
+            "4 garlic cloves",
+            "2 tsp ground allspice",
+            "2 tsp thyme leaves",
+            "2 tbsp lime juice",
+            "1 tbsp brown sugar",
+            "1 tbsp vegetable oil",
+            "1 1/2 tsp fine sea salt"
+          ],
+          "instructions": [
+            "Pulse the scallions, chile, garlic, allspice, thyme, lime juice, sugar, oil, and salt into a paste. Rub it onto the chicken and refrigerate in a covered container.",
+            "Set up the grill for two-zone cooking. Grill the chicken over indirect heat with the lid closed, turning once, until nearly cooked through.",
+            "Move the thighs briefly over direct heat to brown the skin, turning as needed. Check each thigh for 165°F (74°C) before serving."
+          ],
+          "foodSafety": "Cook poultry to 165°F (74°C), measuring in the thickest part away from bone. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.foodnetwork.com/recipes/jerk-chicken-the-walkerswood-way-1909245) — Walkerswood jerk seasoning profile and grilled chicken; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test chile heat and timing with the selected grill. This version uses a home grill.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in chicken thighs",
+              "name": "bone-in chicken thighs",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 scallions, chopped",
+              "name": "scallion",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 Scotch bonnet chile, stemmed",
+              "name": "Scotch bonnet chile",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp ground allspice",
+              "name": "ground allspice",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp thyme leaves",
+              "name": "thyme leaves",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp brown sugar",
+              "name": "brown sugar",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Cuba",
+      "entrees": [
+        {
+          "id": "guide:entree:005-1",
+          "number": 1,
+          "name": "Ropa Vieja",
+          "description": "Flank steak shreds into long strands and finishes in a tomato sauce with bell pepper, onion, and olives.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "2 hours 30 minutes to 3 hours (estimated)",
+          "ingredients": [
+            "2 lb flank steak",
+            "4 cups unsalted beef stock",
+            "1 bay leaf",
+            "2 tbsp olive oil",
+            "1 cup sliced yellow onion",
+            "1 cup sliced red bell pepper",
+            "4 garlic cloves, minced",
+            "2 cups crushed tomatoes",
+            "1 tsp ground cumin",
+            "1 tsp fine sea salt",
+            "1/3 cup sliced green olives"
+          ],
+          "instructions": [
+            "Simmer the steak and bay leaf in the stock, covered, until the meat shreds easily. Reserve 1 cup broth, discard the bay leaf, and shred the steak.",
+            "Soften onion and bell pepper in olive oil. Add garlic and cumin, then stir in tomatoes, reserved broth, and salt.",
+            "Simmer until the sauce thickens. Fold in the beef and olives and let the meat warm through in the sauce."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.cibercuba.com/s/cocinacubana/en/recipes/cuban-ropa-vieja) — shredded beef with tomato, peppers, and aromatics; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test flank steak tenderness and the sauce-to-meat ratio.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 lb flank steak",
+              "name": "flank steak",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 cups unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 4,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 bay leaf",
+              "name": "dried bay leaf",
+              "quantity": 1,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp olive oil",
+              "name": "olive oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced yellow onion",
+              "name": "sliced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced red bell pepper",
+              "name": "sliced red bell pepper",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups crushed tomatoes",
+              "name": "crushed tomatoes",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground cumin",
+              "name": "ground cumin",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/3 cup sliced green olives",
+              "name": "sliced green olives",
+              "quantity": 0.3333333333333333,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:005-2",
+          "number": 2,
+          "name": "Lechón Asado",
+          "description": "This home-oven lechón uses pork shoulder marinated with sour orange, garlic, and oregano.",
+          "servings": "6",
+          "prepTime": "20 minutes active, plus 6 hours refrigerated marinating (estimated)",
+          "cookTime": "4 to 5 hours, mostly unattended (estimated)",
+          "ingredients": [
+            "4 lb bone-in pork shoulder",
+            "3/4 cup sour orange juice",
+            "8 garlic cloves, crushed",
+            "2 tsp dried oregano",
+            "1 tsp ground cumin",
+            "2 tsp fine sea salt",
+            "1 tbsp olive oil"
+          ],
+          "instructions": [
+            "Mix the juice, garlic, oregano, cumin, salt, and oil. Coat the shoulder and refrigerate in a covered container.",
+            "Heat the oven to 325°F (163°C). Transfer the shoulder to a roasting pan, discard the used marinade, and cover the pan. Roast until a fork twists easily in the meat.",
+            "Uncover during the final half hour to brown the exterior. Rest the roast for 15 minutes before pulling the meat off the bone."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.cubarecipes.org/recipes/main-dishes/roast-pork-cuban-lechon-asado) — sour-orange and garlic mojo on roast pork; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Confirm seasoning, browning, and yield. This version uses a shoulder cut.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "4 lb bone-in pork shoulder",
+              "name": "bone-in pork shoulder",
+              "quantity": 4,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3/4 cup sour orange juice",
+              "name": "sour orange juice",
+              "quantity": 0.75,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 garlic cloves, crushed",
+              "name": "garlic",
+              "quantity": 8,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground cumin",
+              "name": "ground cumin",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp olive oil",
+              "name": "olive oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:005-3",
+          "number": 3,
+          "name": "Vaca Frita",
+          "description": "Shredded flank steak is crisped in a skillet with onion and finished with fresh lime.",
+          "servings": "4",
+          "prepTime": "20 minutes active (estimated)",
+          "cookTime": "2 hours to 2 hours 45 minutes (estimated)",
+          "ingredients": [
+            "1 1/2 lb flank steak",
+            "5 cups water",
+            "1 bay leaf",
+            "3 garlic cloves, minced",
+            "3 tbsp lime juice",
+            "1 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "1 cup sliced yellow onion"
+          ],
+          "instructions": [
+            "Simmer the steak in the water with the bay leaf until it separates easily. Drain, discard the bay leaf, and shred the meat into broad strands.",
+            "Toss the beef with garlic, salt, and 2 tbsp lime juice. Heat the oil and spread the beef in a thin layer, working in batches. Let it brown before turning.",
+            "Soften the onion in the same skillet, fold it through the beef, and add the final tablespoon of lime juice before serving."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://hungrysofia.com/2010/06/09/vaca-frita/) — braised and crisped beef served with lime and onion; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test crisping time and skillet batch size.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 1/2 lb flank steak",
+              "name": "flank steak",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "5 cups water",
+              "name": "water",
+              "quantity": 5,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 bay leaf",
+              "name": "dried bay leaf",
+              "quantity": 1,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced yellow onion",
+              "name": "sliced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Dominican Republic",
+      "entrees": [
+        {
+          "id": "guide:entree:006-1",
+          "number": 1,
+          "name": "Sancocho de Siete Carnes",
+          "description": "Seven cuts and meats simmer with squash, plantain, yuca, and corn in this Dominican-style stew.",
+          "servings": "8",
+          "prepTime": "40 minutes active (estimated)",
+          "cookTime": "2 hours 30 minutes to 3 hours (estimated)",
+          "ingredients": [
+            "8 oz beef chuck, cubed",
+            "8 oz bone-in beef short rib",
+            "8 oz pork shoulder, cubed",
+            "8 oz pork ribs",
+            "8 oz raw pork longaniza",
+            "8 oz bone-in chicken thighs",
+            "8 oz bone-in chicken drumsticks",
+            "2 tbsp vegetable oil",
+            "1 cup diced onion",
+            "4 garlic cloves, minced",
+            "1 tsp dried oregano",
+            "2 tsp fine sea salt",
+            "10 cups water, for the broth",
+            "1 lb peeled sweet yuca chunks",
+            "6 cups water, for boiling the yuca separately",
+            "1 lb peeled squash chunks",
+            "1 green plantain, peeled and sliced",
+            "2 ears corn, cut into rounds",
+            "1/4 cup chopped cilantro"
+          ],
+          "instructions": [
+            "Brown the beef, pork shoulder, and ribs in the oil in batches, then soften the onion and garlic. Add oregano, salt, and the 10 cups water for the broth and simmer the browned cuts until starting to soften.",
+            "While the meat simmers, boil the sweet yuca in its measured water in a separate pot until fully tender. Discard the yuca water and remove any stringy core. Add the raw sausage, chicken thighs and drumsticks, squash, plantain, and corn to the stew. Simmer until the vegetables are tender and the meats reach their safe temperatures.",
+            "Remove loose bones, slice the sausage, and mash a few squash pieces into the broth. Return the meat and stir in the cooked yuca and cilantro just before serving."
+          ],
+          "foodSafety": "Use sweet yuca. Cook it separately and discard its cooking water. Cook poultry to 165°F (74°C), raw pork sausage to 160°F (71°C), and whole cuts of beef and pork to at least 145°F (63°C) with a 3-minute rest. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.dominicancooking.com/sancocho) — seven-meat Dominican sancocho with starchy vegetables; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance; [FAO, Cassava](https://www.fao.org/4/x5425e/x5425e05.htm) — peeling, boiling, and discarding the water.",
+          "review": "needs review — Verify the selected seven-cut combination, local yuca preparation, broth body, and timing; this is a home adaptation.",
+          "shoppingServings": 8,
+          "shoppingIngredients": [
+            {
+              "sourceText": "8 oz beef chuck, cubed",
+              "name": "beef chuck",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz bone-in beef short rib",
+              "name": "bone-in beef short rib",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz pork shoulder, cubed",
+              "name": "pork shoulder",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz pork ribs",
+              "name": "pork ribs",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz raw pork longaniza",
+              "name": "raw pork longaniza",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz bone-in chicken thighs",
+              "name": "bone-in chicken thighs",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz bone-in chicken drumsticks",
+              "name": "bone-in chicken drumsticks",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced onion",
+              "name": "diced onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "10 cups water, for the broth",
+              "name": "water",
+              "quantity": 10,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb peeled sweet yuca chunks",
+              "name": "peeled sweet yuca chunks",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups water, for boiling the yuca separately",
+              "name": "water",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb peeled squash chunks",
+              "name": "peeled squash chunks",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 green plantain, peeled and sliced",
+              "name": "green plantain",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 ears corn, cut into rounds",
+              "name": "corn",
+              "quantity": 2,
+              "unit": "ear",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped cilantro",
+              "name": "chopped cilantro",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:006-2",
+          "number": 2,
+          "name": "Chivo Liniero (Dominican Braised Goat)",
+          "description": "Goat is braised until tender in a tomato sauce seasoned with oregano, lime, and hot chile.",
+          "servings": "6",
+          "prepTime": "25 minutes active, plus 1 hour refrigerated marinating (estimated)",
+          "cookTime": "2 to 3 hours (estimated)",
+          "ingredients": [
+            "3 lb bone-in goat shoulder pieces",
+            "2 tbsp lime juice",
+            "2 tsp dried oregano",
+            "1 1/2 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "1 cup diced red onion",
+            "4 garlic cloves, minced",
+            "1/2 Scotch bonnet chile, minced",
+            "1 cup crushed tomatoes",
+            "2 cups water"
+          ],
+          "instructions": [
+            "Refrigerate the goat with lime, oregano, and salt for 1 hour. Lift the pieces from the bowl and brown them in the oil.",
+            "Soften onion, garlic, and chile in the pot. Add the tomatoes and water, return the goat, and bring to a simmer.",
+            "Cover and braise gently until the meat pulls away from the bone. Uncover near the end to reduce the sauce if needed."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.cocinadominicana.com/chivo-guisado-picante) — Dominican spicy braised goat with oregano and aromatics; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check chile heat and tenderness for the selected goat cut.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in goat shoulder pieces",
+              "name": "bone-in goat shoulder pieces",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced red onion",
+              "name": "diced red onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 Scotch bonnet chile, minced",
+              "name": "Scotch bonnet chile",
+              "quantity": 0.5,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup crushed tomatoes",
+              "name": "crushed tomatoes",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups water",
+              "name": "water",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:006-3",
+          "number": 3,
+          "name": "Pollo Guisado Dominicano",
+          "description": "Chicken browned in caramelized sugar simmers with tomato, peppers, and oregano.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "45 to 60 minutes (estimated)",
+          "ingredients": [
+            "3 lb bone-in chicken pieces",
+            "1 tbsp lime juice",
+            "1 tsp dried oregano",
+            "1 1/2 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "2 tsp granulated sugar",
+            "1 cup sliced red onion",
+            "1 cup sliced green bell pepper",
+            "3 garlic cloves, minced",
+            "2 tbsp tomato paste",
+            "1 cup water",
+            "1/4 cup chopped cilantro"
+          ],
+          "instructions": [
+            "Season the chicken with the lime juice, oregano, and salt. Heat oil and sugar in a Dutch oven until the sugar turns amber, then carefully brown the chicken in batches, transferring each batch to a plate before starting the next.",
+            "Add the onion, pepper, and garlic, and stir until they soften. Stir in the tomato paste and water, then return the chicken.",
+            "Cover and simmer until the chicken reaches 165°F (74°C). Uncover for the last few minutes to reduce the sauce, and stir in the cilantro."
+          ],
+          "foodSafety": "Cook poultry to 165°F (74°C), measuring in the thickest part away from bone. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.dominicancooking.com/pollo-guisado) — Dominican sugar-browning technique and tomato braise; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test sugar browning and liquid reduction in the chosen pan.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in chicken pieces",
+              "name": "bone-in chicken pieces",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp granulated sugar",
+              "name": "granulated sugar",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced red onion",
+              "name": "sliced red onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced green bell pepper",
+              "name": "sliced green bell pepper",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup water",
+              "name": "water",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped cilantro",
+              "name": "chopped cilantro",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Trinidad and Tobago",
+      "entrees": [
+        {
+          "id": "guide:entree:007-1",
+          "number": 1,
+          "name": "Trinidad Pelau",
+          "description": "Chicken, pigeon peas, and rice cook together in coconut milk after the chicken is browned in caramelized sugar.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "50 to 65 minutes (estimated)",
+          "ingredients": [
+            "2 lb boneless chicken thighs, cubed",
+            "3 tbsp Trinidad green seasoning",
+            "1 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "2 tbsp brown sugar",
+            "2 cups parboiled long-grain rice, rinsed",
+            "1 1/2 cups drained cooked pigeon peas",
+            "1 cup diced carrots",
+            "1 cup unsweetened coconut milk",
+            "2 1/2 cups water",
+            "2 scallions, sliced"
+          ],
+          "instructions": [
+            "Coat chicken with green seasoning and salt. Heat oil and sugar in a Dutch oven until the sugar turns amber. Carefully add the chicken and turn to coat.",
+            "Stir in the rice, peas, and carrots. Add the coconut milk and water and bring to a boil.",
+            "Cover and simmer until the rice is tender, the liquid is absorbed, and the chicken reaches 165°F (74°C). Rest covered for 5 minutes, then fluff with the scallions."
+          ],
+          "foodSafety": "Cook poultry to 165°F (74°C), measuring in the thickest part away from bone. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://eatahfoodtt.com/recipes/mmhmm/chicken-pelau/) — sugar-browned chicken cooked with pigeon peas, rice, and coconut milk; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test the rice liquid ratio and green seasoning salinity.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 lb boneless chicken thighs, cubed",
+              "name": "boneless chicken thighs",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp Trinidad green seasoning",
+              "name": "Trinidad green seasoning",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp brown sugar",
+              "name": "brown sugar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups parboiled long-grain rice, rinsed",
+              "name": "parboiled long-grain rice",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups drained cooked pigeon peas",
+              "name": "drained cooked pigeon peas",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced carrots",
+              "name": "diced carrots",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup unsweetened coconut milk",
+              "name": "unsweetened coconut milk",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 1/2 cups water",
+              "name": "water",
+              "quantity": 2.5,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 scallions, sliced",
+              "name": "scallion",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:007-2",
+          "number": 2,
+          "name": "Curried Duck / Goat with Buss-Up-Shut Roti",
+          "description": "This duck version braises in a Trinidad-style curry flavored with green seasoning. It is served with prepared torn paratha, also called buss-up-shut.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "1 hour 30 minutes to 2 hours (estimated)",
+          "ingredients": [
+            "3 lb bone-in duck legs",
+            "3 tbsp Trinidad green seasoning",
+            "1 1/2 tsp fine sea salt",
+            "1 tbsp vegetable oil",
+            "3 tbsp Trinidad curry powder",
+            "1 cup diced onion",
+            "4 garlic cloves, minced",
+            "3 cups water",
+            "6 prepared paratha rotis"
+          ],
+          "instructions": [
+            "Coat the duck in green seasoning and salt. In a heavy pot, cook the onion and garlic in oil, then stir in the curry powder and 1/4 cup of the water until the paste is fragrant.",
+            "Add the duck and remaining water. Cover and simmer until the meat is tender and reaches at least 165°F (74°C).",
+            "Skim the rendered fat and simmer uncovered briefly to concentrate the gravy. Warm the rotis, tear them into pieces, and serve alongside."
+          ],
+          "foodSafety": "Cook poultry to 165°F (74°C), measuring in the thickest part away from bone. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://caribbeanpot.com/the-ultimate-island-curry-duck/) — Trinidad-style duck with a cooked curry paste and green seasoning; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test braise and fat yield. This entry covers duck and uses prepared roti.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in duck legs",
+              "name": "bone-in duck legs",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp Trinidad green seasoning",
+              "name": "Trinidad green seasoning",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp Trinidad curry powder",
+              "name": "Trinidad curry powder",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced onion",
+              "name": "diced onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups water",
+              "name": "water",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 prepared paratha rotis",
+              "name": "prepared paratha roti",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:007-3",
+          "number": 3,
+          "name": "Trinidad Stewed Chicken with Rice and Peas",
+          "description": "Sugar-browned chicken simmers in its gravy and is served with a separate pot of rice and pigeon peas.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "45 to 60 minutes (estimated)",
+          "ingredients": [
+            "3 lb bone-in chicken thighs",
+            "2 tbsp Trinidad green seasoning",
+            "1 1/2 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "1 tbsp brown sugar",
+            "1 cup diced onion",
+            "2 tbsp tomato paste",
+            "1 1/2 cups water, for the chicken",
+            "1 1/2 cups long-grain white rice",
+            "2 1/4 cups water, for the rice",
+            "1 1/2 cups drained cooked pigeon peas",
+            "2 thyme sprigs"
+          ],
+          "instructions": [
+            "Season the thighs with green seasoning and 1 tsp salt. Heat the oil and sugar until amber and carefully brown the chicken.",
+            "Soften the onion in the pot, then add tomato paste and the chicken water. Return the chicken, cover, and simmer to 165°F (74°C). Reduce the gravy uncovered if needed.",
+            "In a separate pot, cook the rice with its measured water, the peas, thyme, and 1/2 tsp salt. Remove thyme stems and serve the rice with the chicken and gravy."
+          ],
+          "foodSafety": "Cook poultry to 165°F (74°C), measuring in the thickest part away from bone. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://eatahfoodtt.com/recipes/mmhmm/how-to-stew-chicken/) — Trinidad-style caramel browning and gravy method; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Confirm the rice water ratio and gravy consistency.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in chicken thighs",
+              "name": "bone-in chicken thighs",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp Trinidad green seasoning",
+              "name": "Trinidad green seasoning",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp brown sugar",
+              "name": "brown sugar",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced onion",
+              "name": "diced onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups water, for the chicken",
+              "name": "water",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups long-grain white rice",
+              "name": "long-grain white rice",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 1/4 cups water, for the rice",
+              "name": "water",
+              "quantity": 2.25,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups drained cooked pigeon peas",
+              "name": "drained cooked pigeon peas",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 2,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Haiti",
+      "entrees": [
+        {
+          "id": "guide:entree:008-1",
+          "number": 1,
+          "name": "Griot de Porc with Diri ak Djon Djon",
+          "description": "Pork shoulder is first braised with citrus and epis, then crisped under the broiler. The rice is cooked in strained djon djon mushroom broth.",
+          "servings": "6",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "1 hour 45 minutes to 2 hours 15 minutes (estimated)",
+          "ingredients": [
+            "3 lb pork shoulder, cubed",
+            "1/4 cup Haitian epis seasoning",
+            "1/4 cup sour orange juice",
+            "1 tsp fine sea salt",
+            "1 cup water, for the pork",
+            "1 tbsp vegetable oil",
+            "1 cup dried culinary djon djon mushrooms",
+            "3 cups water, for the mushroom broth",
+            "1/2 cup water, for topping up the broth if needed (optional)",
+            "1 1/2 cups long-grain white rice",
+            "1 cup drained cooked lima beans"
+          ],
+          "instructions": [
+            "Bring the pork, epis, juice, salt, and pork water to a simmer. Cover and cook until the pork is tender. Lift it out of the liquid, toss with oil, and broil on a rimmed pan until the edges crisp, turning once.",
+            "Meanwhile boil the mushrooms in their water for 10 minutes. Strain through a fine sieve lined with a coffee filter, discarding the solids.",
+            "Measure 2 1/4 cups mushroom broth for the rice, using up to the listed 1/2 cup of additional water if needed. Bring the broth, rice, and lima beans to a simmer and cook covered until the rice is tender. Serve with the crisp pork."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.foodnetwork.com/recipes/food-network-kitchen/griot-20290286) — epis-seasoned pork cooked until tender and finished until crisp; [Food Network Kitchen, Diri Djon Djon](https://www.foodnetwork.com/recipes/food-network-kitchen/diri-djon-djon-20290608) — rice cooked in strained mushroom liquid; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test broiler crisping and rice liquid yield. The broiler replaces frying.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb pork shoulder, cubed",
+              "name": "pork shoulder",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup Haitian epis seasoning",
+              "name": "Haitian epis seasoning",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup sour orange juice",
+              "name": "sour orange juice",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup water, for the pork",
+              "name": "water",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup dried culinary djon djon mushrooms",
+              "name": "dried culinary djon djon mushrooms",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups water, for the mushroom broth",
+              "name": "water",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup water, for topping up the broth if needed (optional)",
+              "name": "water",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": true,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups long-grain white rice",
+              "name": "long-grain white rice",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup drained cooked lima beans",
+              "name": "drained cooked lima beans",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:008-2",
+          "number": 2,
+          "name": "Poulet aux Noix (Chicken with Cashews)",
+          "description": "Chicken pieces braise with epis, tomato, and cashews that soften in the sauce.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "50 to 65 minutes (estimated)",
+          "ingredients": [
+            "3 lb bone-in chicken thighs",
+            "3 tbsp Haitian epis seasoning",
+            "1 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "1 cup diced yellow onion",
+            "2 tbsp tomato paste",
+            "2 cups unsalted chicken stock",
+            "3/4 cup unsalted cashews",
+            "2 thyme sprigs"
+          ],
+          "instructions": [
+            "Season the chicken with epis and salt, then brown it in oil in batches.",
+            "Soften the onion in the same pot. Stir in tomato paste, stock, thyme, and cashews. Return the chicken and simmer covered until it reaches 165°F (74°C).",
+            "Remove the thyme, then simmer uncovered until the sauce coats the chicken and the cashews have softened."
+          ],
+          "foodSafety": "Cook poultry to 165°F (74°C), measuring in the thickest part away from bone. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.marga.org/food/int/haiti/cashew.html) — Poul ak Nwa pairing of braised chicken and cashews; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test cashew tenderness and sauce concentration.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in chicken thighs",
+              "name": "bone-in chicken thighs",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp Haitian epis seasoning",
+              "name": "Haitian epis seasoning",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced yellow onion",
+              "name": "diced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups unsalted chicken stock",
+              "name": "unsalted chicken stock",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3/4 cup unsalted cashews",
+              "name": "unsalted cashews",
+              "quantity": 0.75,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 2,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:008-3",
+          "number": 3,
+          "name": "Cabrit Nan Sos",
+          "description": "Goat shoulder simmers with citrus, epis, and tomato in this Haitian-style stew draft.",
+          "servings": "6",
+          "prepTime": "25 minutes active, plus 1 hour refrigerated marinating (estimated)",
+          "cookTime": "2 to 3 hours (estimated)",
+          "ingredients": [
+            "3 lb bone-in goat shoulder pieces",
+            "1/4 cup Haitian epis seasoning",
+            "2 tbsp lime juice",
+            "1 1/2 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "1 cup sliced yellow onion",
+            "2 tbsp tomato paste",
+            "3 cups water",
+            "3 thyme sprigs",
+            "1 whole Scotch bonnet chile"
+          ],
+          "instructions": [
+            "Coat the goat in epis, lime, and salt and refrigerate for an hour. Brown the pieces in oil in batches.",
+            "Soften the onion, then stir in the tomato paste and water. Add the goat, thyme, and whole chile and simmer covered.",
+            "Cook until the goat is fork-tender. Remove the chile intact and discard the thyme stems, then reduce the sauce uncovered if needed."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.youtube.com/watch?v=UDgshSSDpP8) — firsthand demonstration of Haitian goat in sauce; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Confirm the epis and tomato proportions, regional presentation, and goat tenderness.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in goat shoulder pieces",
+              "name": "bone-in goat shoulder pieces",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup Haitian epis seasoning",
+              "name": "Haitian epis seasoning",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced yellow onion",
+              "name": "sliced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups water",
+              "name": "water",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 3,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 whole Scotch bonnet chile",
+              "name": "Scotch bonnet chile",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Panama",
+      "entrees": [
+        {
+          "id": "guide:entree:009-1",
+          "number": 1,
+          "name": "Sancocho Panameño",
+          "description": "Chicken and ñame simmer in a broth scented with culantro and oregano.",
+          "servings": "6",
+          "prepTime": "20 minutes active (estimated)",
+          "cookTime": "1 hour to 1 hour 20 minutes (estimated)",
+          "ingredients": [
+            "3 lb bone-in chicken pieces",
+            "10 cups water",
+            "1 cup diced yellow onion",
+            "3 garlic cloves, crushed",
+            "1 1/2 tsp fine sea salt",
+            "1 1/2 lb peeled ñame, cut into chunks",
+            "6 culantro leaves, chopped",
+            "1 tsp dried oregano"
+          ],
+          "instructions": [
+            "Bring the chicken, water, onion, garlic, and salt to a simmer. Skim the surface and simmer gently until the chicken begins to soften.",
+            "Add the ñame, oregano, and half the culantro. Continue cooking until the ñame is fork-tender and the chicken reaches 165°F (74°C).",
+            "Stir in the remaining culantro just before serving the chicken and ñame with the broth."
+          ],
+          "foodSafety": "Cook poultry to 165°F (74°C), measuring in the thickest part away from bone. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.saboreslatinos.net/recipe/15) — Panamanian chicken sancocho with ñame and culantro; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check the selected ñame variety and broth consistency.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in chicken pieces",
+              "name": "bone-in chicken pieces",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "10 cups water",
+              "name": "water",
+              "quantity": 10,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced yellow onion",
+              "name": "diced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, crushed",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb peeled ñame, cut into chunks",
+              "name": "peeled ñame",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 culantro leaves, chopped",
+              "name": "fresh culantro",
+              "quantity": 6,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:009-2",
+          "number": 2,
+          "name": "Ropa Vieja Panameña con Arroz con Guandú",
+          "description": "Shredded beef finishes in a tomato and pepper sauce and is served with pigeon pea rice.",
+          "servings": "6",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "2 hours 45 minutes to 3 hours 15 minutes (estimated)",
+          "ingredients": [
+            "2 lb flank steak",
+            "5 cups unsalted beef stock",
+            "2 tbsp vegetable oil",
+            "1 cup sliced yellow onion",
+            "1 cup sliced red bell pepper",
+            "3 garlic cloves, minced",
+            "1 1/2 cups crushed tomatoes",
+            "1 1/2 tsp fine sea salt, divided",
+            "1 1/2 cups long-grain white rice",
+            "1 cup drained cooked pigeon peas",
+            "2 1/4 cups water"
+          ],
+          "instructions": [
+            "Braise the flank steak in the stock until it shreds easily. Reserve 1 cup of the broth and shred the beef.",
+            "Soften the onion, pepper, and garlic in the oil. Add tomato, reserved broth, and 1 tsp salt. Simmer until thickened, then fold in the beef.",
+            "Simmer the rice, pigeon peas, water, and remaining salt in a covered pot until the rice is tender. Serve the beef with the rice."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://info.usma.ac.pa/6991-2-ropa-vieja-fifita-bichili/) — Panamanian ropa vieja preparation; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test rice and sauce yields and confirm accompaniments with a Panamanian source.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 lb flank steak",
+              "name": "flank steak",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "5 cups unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced yellow onion",
+              "name": "sliced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced red bell pepper",
+              "name": "sliced red bell pepper",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups crushed tomatoes",
+              "name": "crushed tomatoes",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt, divided",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups long-grain white rice",
+              "name": "long-grain white rice",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup drained cooked pigeon peas",
+              "name": "drained cooked pigeon peas",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 1/4 cups water",
+              "name": "water",
+              "quantity": 2.25,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:009-3",
+          "number": 3,
+          "name": "Tapado de Mariscos",
+          "description": "Fish and shrimp finish in a coconut broth thickened by plantain and sweet potato. This draft draws on Panama’s Caribbean rondón method.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "35 to 50 minutes (estimated)",
+          "ingredients": [
+            "1 1/2 lb firm white fish, cut into chunks",
+            "12 oz peeled shrimp",
+            "2 cups unsweetened coconut milk",
+            "2 cups unsalted fish stock",
+            "1 cup diced onion",
+            "3 garlic cloves, minced",
+            "1 green plantain, peeled and sliced",
+            "1 lb peeled sweet potato, cubed",
+            "3 thyme sprigs",
+            "1 tsp fine sea salt"
+          ],
+          "instructions": [
+            "Bring the coconut milk, stock, onion, garlic, thyme, and salt to a gentle simmer. Add plantain and sweet potato and cook until tender.",
+            "Add the fish, then the shrimp once the fish starts to turn opaque. Keep the broth below a rolling boil until the fish reaches 145°F (63°C) and the shrimp turn firm and opaque.",
+            "Remove thyme and spoon the seafood, vegetables, and broth into bowls."
+          ],
+          "foodSafety": "Cook fish to 145°F (63°C) and shrimp until the flesh is firm, pearly, and opaque. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://sicultura.gob.pa/manifestaciones-culturales/gastronomia-de-bocas-del-toro-rondon) — Panamanian Caribbean coconut seafood stew analogue; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Verify use of the name Tapado de Mariscos in Panama before approving this entry. Test broth and seafood timing.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 1/2 lb firm white fish, cut into chunks",
+              "name": "firm white fish",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "12 oz peeled shrimp",
+              "name": "peeled shrimp",
+              "quantity": 12,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups unsweetened coconut milk",
+              "name": "unsweetened coconut milk",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups unsalted fish stock",
+              "name": "unsalted fish stock",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced onion",
+              "name": "diced onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 green plantain, peeled and sliced",
+              "name": "green plantain",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb peeled sweet potato, cubed",
+              "name": "peeled sweet potato",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 3,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Barbados",
+      "entrees": [
+        {
+          "id": "guide:entree:010-1",
+          "number": 1,
+          "name": "Cou-Cou and Flying Fish",
+          "description": "Flying fish fillets simmer in an onion and tomato sauce, served over cornmeal and okra cou-cou.",
+          "servings": "4",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "35 to 45 minutes (estimated)",
+          "ingredients": [
+            "1 lb flying fish fillets, deboned",
+            "1 tbsp lime juice",
+            "1 tsp fine sea salt, divided",
+            "1 tbsp vegetable oil",
+            "1 cup diced yellow onion",
+            "2 garlic cloves, minced",
+            "1 cup crushed tomatoes",
+            "1/2 cup water, for the fish",
+            "2 thyme sprigs",
+            "1 cup sliced okra",
+            "3 cups water, for the cou-cou",
+            "1 cup fine yellow cornmeal",
+            "1 tbsp unsalted butter"
+          ],
+          "instructions": [
+            "Cook the okra in its water until softened. Whisk the cornmeal into the simmering liquid with 1/2 tsp salt. Stir over low heat until thick and smooth, then stir in the butter.",
+            "Season the fish with lime juice and the remaining salt. Soften the onion and garlic in oil. Add tomatoes, the fish water, and thyme and simmer to form a sauce.",
+            "Lay the fish in the sauce and cover. Simmer gently until the fish reaches 145°F (63°C). Remove thyme and spoon the fish and sauce over the cou-cou."
+          ],
+          "foodSafety": "Cook fish to 145°F (63°C). Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.insandoutsbarbados.com/recipe/cou-cou-and-flying-fish) — cornmeal and okra cou-cou served with seasoned flying fish; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test cornmeal hydration and timing with the available fillet thickness.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 lb flying fish fillets, deboned",
+              "name": "flying fish fillets",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt, divided",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced yellow onion",
+              "name": "diced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup crushed tomatoes",
+              "name": "crushed tomatoes",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup water, for the fish",
+              "name": "water",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 2,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced okra",
+              "name": "sliced okra",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups water, for the cou-cou",
+              "name": "water",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup fine yellow cornmeal",
+              "name": "fine yellow cornmeal",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:010-2",
+          "number": 2,
+          "name": "Bajan Brown Stew Chicken / Pork",
+          "description": "This chicken version braises browned thighs with Bajan seasoning, peppers, and tomato.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "50 to 65 minutes (estimated)",
+          "ingredients": [
+            "3 lb bone-in chicken thighs",
+            "3 tbsp Bajan green seasoning",
+            "1 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "1 cup sliced yellow onion",
+            "1 cup sliced red bell pepper",
+            "2 tbsp tomato paste",
+            "1 1/2 cups unsalted chicken stock",
+            "2 thyme sprigs"
+          ],
+          "instructions": [
+            "Coat the chicken with green seasoning and salt. Brown it in hot oil in batches and set it aside.",
+            "Soften the onion and pepper in the same pot. Stir in tomato paste, stock, and thyme, then return the chicken.",
+            "Cover and simmer until the chicken reaches 165°F (74°C). Remove the thyme and reduce the gravy uncovered until it coats the chicken."
+          ],
+          "foodSafety": "Cook poultry to 165°F (74°C), measuring in the thickest part away from bone. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://world.food/recipes/barbados/brown-stew-chicken) — Bajan-seasoned chicken with vegetables in brown stew; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Confirm Bajan seasoning salinity and regional method. This entry covers chicken.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb bone-in chicken thighs",
+              "name": "bone-in chicken thighs",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp Bajan green seasoning",
+              "name": "Bajan green seasoning",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced yellow onion",
+              "name": "sliced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced red bell pepper",
+              "name": "sliced red bell pepper",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups unsalted chicken stock",
+              "name": "unsalted chicken stock",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 2,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:010-3",
+          "number": 3,
+          "name": "Bajan Pudding and Souse",
+          "description": "A steamed sweet potato pudding accompanies poached pork dressed with cucumber, lime, and parsley.",
+          "servings": "6",
+          "prepTime": "35 minutes active (estimated)",
+          "cookTime": "1 hour 45 minutes to 2 hours (estimated)",
+          "ingredients": [
+            "2 lb boneless pork shoulder, cubed",
+            "6 cups water, for the pork",
+            "1 1/2 tsp fine sea salt, divided",
+            "1 1/2 lb sweet potato, peeled and grated",
+            "1 tbsp unsalted butter",
+            "1 tbsp brown sugar",
+            "1/4 tsp ground allspice",
+            "1 cup diced cucumber",
+            "1/2 cup thinly sliced white onion",
+            "1/3 cup lime juice",
+            "1/4 cup chopped parsley"
+          ],
+          "instructions": [
+            "Simmer the pork with its water and 1 tsp salt until fork-tender, then drain. Transfer to a shallow container and refrigerate while the pudding finishes.",
+            "Mix the grated sweet potato with butter, brown sugar, allspice, and 1/2 tsp salt. Pack into a covered heatproof dish and steam over water according to your steamer’s fill instructions until the center is tender and the mixture holds together.",
+            "Combine cucumber, onion, lime juice, and parsley. Toss with the chilled pork and serve with portions of warm pudding."
+          ],
+          "foodSafety": "Refrigerate the cooked pork promptly in a shallow container and keep the dressed souse refrigerated until serving. Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.insandoutsbarbados.com/recipe/pudding-and-souce) — lime and cucumber pork souse with sweet potato pudding; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — prompt refrigeration in shallow containers.",
+          "review": "needs review — Test pudding texture and souse balance. Boneless shoulder replaces the traditional head or trotters.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 lb boneless pork shoulder, cubed",
+              "name": "boneless pork shoulder",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups water, for the pork",
+              "name": "water",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt, divided",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb sweet potato, peeled and grated",
+              "name": "sweet potato",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp brown sugar",
+              "name": "brown sugar",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground allspice",
+              "name": "ground allspice",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced cucumber",
+              "name": "diced cucumber",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup thinly sliced white onion",
+              "name": "thinly sliced white onion",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/3 cup lime juice",
+              "name": "lime juice",
+              "quantity": 0.3333333333333333,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped parsley",
+              "name": "chopped parsley",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

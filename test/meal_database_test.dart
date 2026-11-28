@@ -1,12 +1,17 @@
 import 'dart:io';
 
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:meal_planner_app/entree_catalog.dart';
 import 'package:meal_planner_app/meal.dart';
 import 'package:meal_planner_app/meal_database.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 void main() {
-  setUpAll(sqfliteFfiInit);
+  setUpAll(() {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    sqfliteFfiInit();
+  });
 
   test('renames existing teriyaki recipe ID and keeps planner references',
       () async {
@@ -100,6 +105,8 @@ void main() {
       );
       expect(teriyakiChicken.name, 'Teriyaki Chicken');
       expect(teriyakiChicken.ingredients.single.name, 'chicken');
+      expect(teriyakiChicken.ingredients.single.kind, IngredientKind.food);
+      expect(teriyakiChicken.ingredients.single.scaleWithServings, isTrue);
       expect(teriyakiChicken.instructions, ['Cook the chicken.']);
       expect(await database.getPlannedMeals(), [
         {
@@ -189,6 +196,68 @@ void main() {
 
       await database.removePlannedMeal(day: 'Monday', slot: 'breakfast');
       expect(await database.getPlannedMeals(), isEmpty);
+    } finally {
+      await database.close();
+      await directory.delete(recursive: true);
+    }
+  });
+
+  test('persists entrée shopping metadata and planned entrée selections',
+      () async {
+    final directory =
+        await Directory.systemTemp.createTemp('entree-catalog-test-');
+    final path = '${directory.path}/meal_planner.db';
+    final catalogJson =
+        await rootBundle.loadString('data/entree_shopping_prototype_30.json');
+    final entreeMeals = parseEntreeShoppingPrototype(catalogJson);
+    var database = await MealPlannerDatabase.open(
+      factory: databaseFactoryFfi,
+      path: path,
+      catalogSeeds: entreeMeals,
+    );
+
+    try {
+      final brisket = (await database.getMeals()).singleWhere(
+        (meal) => meal.id == 'guide:entree:001-1',
+      );
+      expect(brisket.isEntree, isTrue);
+      expect(brisket.entreeDetails!.country, 'United States');
+      expect(brisket.entreeDetails!.sourceIngredients.first,
+          contains('5 to 6 lb'));
+      expect(
+        brisket.ingredients
+            .singleWhere(
+              (ingredient) => ingredient.kind == IngredientKind.supply,
+            )
+            .scaleWithServings,
+        isFalse,
+      );
+
+      await database.savePlannedMeal(
+        day: 'Monday',
+        slot: 'dinner',
+        mealId: brisket.id,
+        servings: 10,
+      );
+      await database.close();
+
+      database = await MealPlannerDatabase.open(
+        factory: databaseFactoryFfi,
+        path: path,
+      );
+      final restored = (await database.getMeals()).singleWhere(
+        (meal) => meal.id == 'guide:entree:001-1',
+      );
+      expect(restored.entreeDetails!.reviewStatus, 'complete');
+      expect(restored.ingredients.first.sourceText, contains('5 to 6 lb'));
+      expect(await database.getPlannedMeals(), [
+        {
+          'day': 'Monday',
+          'slot': 'dinner',
+          'meal_id': 'guide:entree:001-1',
+          'servings': 10,
+        },
+      ]);
     } finally {
       await database.close();
       await directory.delete(recursive: true);

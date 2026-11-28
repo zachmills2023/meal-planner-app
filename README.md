@@ -2,17 +2,37 @@
 
 This Flutter/Dart app targets Android and iOS; Linux desktop is enabled as a
 development convenience. The current UI has a searchable recipe browser,
-recipe details, and a weekly planner for breakfast, lunch, and dinner across
-seven days. Users can assign, change, or remove a recipe, adjust planned
-servings, view scaled ingredients, and open a combined shopping list for the
-week. Recipes and the weekly plan are stored in a local SQLite database. The
-four sample recipes seed a relational catalog with separate ingredient and
-instruction records. Existing weekly plans saved by the earlier prototype are
+recipe details, a Plan Meal tab, and a weekly planner for breakfast, lunch,
+and dinner across seven days. Plan Meal offers the existing Quick meal builder
+and a Restaurant-style menu entry point. The recipe browser and weekly planner
+include a 30-entry entrée shopping prototype; multi-recipe restaurant menus
+with sides and sauces are not implemented yet. Users can assign, change, or
+remove a recipe, adjust planned servings, view scaled ingredients, and open a
+combined shopping list for the week. The app defaults to its dark theme on all
+targets, including Linux.
+Recipes and the weekly plan are stored in a local SQLite database. Four sample
+recipes and the 30-entry entrée prototype seed a relational catalog with
+separate ingredient and instruction records. Entrée ingredient text, review
+notes, food-safety notes, sources, and shopping metadata are preserved. Three
+entrées are marked complete; the other 27 are drafts needing kitchen
+validation. Their parsed shopping quantities are a prototype and should be
+checked against the preserved source ingredient text. Existing weekly plans
+saved by the earlier prototype are
 migrated from shared preferences the first time the database-backed planner
 opens. The recipe ID rename for Teriyaki Chicken is also migrated without
 losing its ingredients, instructions, or existing weekly-plan assignments. The
 user has confirmed the app runs on Linux desktop and an Android emulator. iOS
 has not been tested.
+
+The app also includes a custom meal builder backed by a project-provided sauce
+guide with 100 country entries and three sauce ideas per country. Users select
+a country and sauce, protein, carbohydrate, and optionally a vegetable, then
+save the composed meal into a weekly planner slot. The guide is an idea source,
+not a verified or exhaustive culinary reference, and the composed meals are
+not complete measured recipes. Their selected components are tracked as
+portions, so shopping-list quantities for them are portion counts rather than
+measured ingredient amounts; no nutrition estimates are produced for these
+custom meals.
 
 The app also bundles a USDA FoodData Central Foundation Foods snapshot. On
 startup, it loads the JSON asset and imports its 363 valid food records,
@@ -24,6 +44,14 @@ browser in the UI yet, and recipe-ingredient matching, supported unit
 conversions, and recipe nutrition estimates remain unimplemented. USDA
 FoodData Central is credited as the source. No paid API or AI model is used.
 
+The project owner reports that the OpenRecipes dataset license is verified for
+prototype use (CC BY 3.0). The local `recipeItems.json` dump has 173,278 JSONL
+records and is about 141.7 MB; it is not bundled as an app asset. The generated
+20-entry pilot queue is for human review only: just one selected record has
+directions in the dataset, and no candidate is approved. Verify each linked
+recipe's provenance and reuse rights, and review or supply complete directions
+and structured ingredients before importing any candidate into SQLite.
+
 ## Project files
 
 - `pubspec.yaml` tells Flutter the app's package name, Dart version range, and
@@ -31,13 +59,50 @@ FoodData Central is credited as the source. No paid API or AI model is used.
   `shared_preferences` remains only to migrate plans created by the earlier
   prototype.
 - `lib/main.dart` starts the app and builds its navigation, recipe browser,
-  recipe details, and database-backed weekly planner. `main()` loads the USDA
-  JSON asset and opens the database before showing the app.
+  recipe details, and database-backed weekly planner. `main()` loads the USDA,
+  sauce, and 30-entry entrée shopping-prototype assets before opening the
+  database.
 - `lib/meal_database.dart` creates the SQLite schema, seeds the initial sample
-  catalog, imports the bundled USDA dataset when the USDA tables are empty,
-  and provides recipe, USDA food, and weekly-plan queries.
+  catalog, persists entrée review and shopping metadata, imports the bundled
+  USDA dataset when the USDA tables are empty, and provides recipe, USDA food,
+  and weekly-plan queries.
 - `lib/meal.dart` defines `Meal` recipes, structured `Ingredient` quantities
-  and units, planned servings, shopping-list aggregation, and sample recipes.
+  and units, entrée metadata, custom meal compositions, planned servings,
+  shopping-list aggregation, and sample recipes.
+- `lib/entree_catalog.dart` validates and parses the shopping-prototype JSON,
+  retaining original ingredient text alongside the prototype's parsed
+  quantities.
+- `lib/sauce_catalog.dart` parses the bundled country and sauce guide.
+- `data/sauce_catalog.json` contains the generated catalog of 100 countries
+  and 300 sauce ideas, derived from the project-provided `sauces.md` guide.
+- `tool/generate_sauce_catalog.py` regenerates that JSON asset from a supplied
+  copy of `sauces.md`.
+- `data/entree_shopping_prototype_30.json` is the bundled 30-entry pilot for
+  the first ten country groups (United States through Barbados). It includes
+  original recipe text plus `shoppingServings` and structured
+  `shoppingIngredients`; the source text remains visible for auditing parsed
+  amounts.
+- `data/entree_catalog.json` contains the larger 300-entry guide export for
+  future curation and integration; it is not bundled by the current app.
+- `data/entree_shopping_prototype_31_to_80.json` contains the next 50
+  shopping-reviewed entries. The current app loads the 30-entry pilot.
+  Generate the new export with
+  `python3 meal_planner_app/tool/generate_entree_catalog.py entrees.md --shopping-prototype-next-50`.
+- `data/entree_shopping_prototype_81_to_100.json` contains 20 more
+  shopping-reviewed entries. Generate it with
+  `python3 meal_planner_app/tool/generate_entree_catalog.py entrees.md --shopping-prototype-81-to-100`.
+- `data/entree_shopping_prototype_101_to_150.json` contains the next 50
+  shopping-reviewed entries. Generate it with
+  `python3 meal_planner_app/tool/generate_entree_catalog.py entrees.md --shopping-prototype-101-to-150`.
+- Regenerate the entrée asset from the repository root with
+  `python3 meal_planner_app/tool/generate_entree_catalog.py entrees.md --shopping-prototype-only`.
+- `tool/generate_openrecipes_pilot.py` creates a review-only candidate queue
+  from the local OpenRecipes JSONL dump; it does not add recipes to the app.
+- `tool/openrecipes-pilot-review.json` contains the first 20 pilot candidates,
+  their source links, raw ingredient lines, and pending review states. It is
+  not a Flutter asset.
+- `tool/test_generate_openrecipes_pilot.py` tests the candidate selection and
+  review-queue generation.
 - `lib/usda_food.dart` defines USDA food, nutrient, and household portion
   records.
 - `data/FoodData_Recipe.json` contains the bundled USDA Foundation Foods
@@ -53,13 +118,19 @@ FoodData Central is credited as the source. No paid API or AI model is used.
 - `test/meal_suggester_test.dart` checks the recommendation rule with a few
   examples.
 - `test/meal_database_test.dart` verifies catalog seeding and that weekly plans
-  survive closing and reopening the SQLite database.
+  survive closing and reopening the SQLite database, including entrée
+  metadata.
+- `test/entree_catalog_test.dart` verifies prototype parsing, source ingredient
+  preservation, review states, and shopping-item behavior.
 - `test/usda_database_test.dart` verifies importing and searching the USDA
   foods, preserving nutrient amounts and serving portions, and idempotent
   imports, including null nutrient amounts.
-- `test/widget_test.dart` checks the recipe browser, recipe details, weekly
-  planning, scaled ingredients, shopping list UI, and restoring the plan in a
-  newly created app widget.
+- `test/custom_meal_test.dart` verifies the sauce catalog, composition
+  persistence, and portion-based shopping-list scaling.
+- `test/widget_test.dart` checks the recipe browser, entrée details and review
+  status, entrée planning and shopping, scaled ingredients, shopping-list UI,
+  and restoring the plan in a newly created app widget, along with building
+  and saving a custom meal.
 
 ## Get it running
 

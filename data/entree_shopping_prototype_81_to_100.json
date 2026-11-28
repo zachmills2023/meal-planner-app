@@ -1,0 +1,2627 @@
+{
+  "schemaVersion": 1,
+  "source": "entrees.md",
+  "sourceSha256": "7b3eca57d80fc1a488965e5683e0b9694cb03ad9975ee41b80a46cc85a6e6592",
+  "countryCount": 8,
+  "entreeCount": 20,
+  "countries": [
+    {
+      "number": 27,
+      "name": "Portugal",
+      "entrees": [
+        {
+          "id": "guide:entree:027-3",
+          "number": 3,
+          "name": "Francesinha",
+          "description": "A grilled steak, ham, and sausage sandwich is covered with melted cheese and a hot tomato-and-beer sauce.",
+          "servings": "4",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "45 to 60 minutes (estimated)",
+          "ingredients": [
+            "1 tbsp olive oil",
+            "1 cup diced yellow onion",
+            "2 garlic cloves, minced",
+            "1 cup crushed tomatoes",
+            "1 cup pale beer",
+            "1 cup unsalted beef stock",
+            "1 tbsp tomato paste",
+            "1/4 tsp crushed red pepper",
+            "4 thin whole-muscle beef sirloin steaks, 4 oz each",
+            "8 oz raw pork linguiça",
+            "4 slices cooked ham",
+            "8 thick slices white sandwich bread",
+            "8 slices mild melting cheese"
+          ],
+          "instructions": [
+            "Soften onion and garlic in the oil. Add tomatoes, beer, stock, tomato paste, and red pepper. Simmer to a pourable sauce and blend until smooth.",
+            "Cook the linguiça to 160°F (71°C), then split it lengthwise. Sear the steaks in the skillet used for the sausage until they reach 145°F (63°C) and rest them for at least 3 minutes.",
+            "Toast the bread. Fill each sandwich with steak, sausage, and ham, then cover with cheese. Broil briefly until melted and spoon hot sauce over each sandwich."
+          ],
+          "foodSafety": "Cook raw pork sausage to 160°F (71°C) and steaks to 145°F (63°C), followed by a 3-minute rest for the steaks. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://backoffice.visitporto.travel/pt-PT/french-inspiration-in-porto) — Porto sandwich identity and its connection to toasted meat and cheese sandwiches; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test sauce concentration and sandwich proportions. This draft uses tomato, stock, and beer.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 tbsp olive oil",
+              "name": "olive oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced yellow onion",
+              "name": "diced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup crushed tomatoes",
+              "name": "crushed tomatoes",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup pale beer",
+              "name": "pale beer",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp crushed red pepper",
+              "name": "crushed red pepper",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 thin whole-muscle beef sirloin steaks, 4 oz each",
+              "name": "thin whole-muscle beef sirloin steaks",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz raw pork linguiça",
+              "name": "raw pork linguiça",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 slices cooked ham",
+              "name": "cooked ham",
+              "quantity": 4,
+              "unit": "slice",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 thick slices white sandwich bread",
+              "name": "thick white sandwich bread",
+              "quantity": 8,
+              "unit": "slice",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 slices mild melting cheese",
+              "name": "mild melting cheese",
+              "quantity": 8,
+              "unit": "slice",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "name": "United Kingdom",
+      "entrees": [
+        {
+          "id": "guide:entree:028-1",
+          "number": 1,
+          "name": "Sunday Roast Beef with Yorkshire Pudding",
+          "description": "Roast beef is carved and served with crisp Yorkshire puddings and gravy made from the pan drippings.",
+          "servings": "6",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "1 hour 45 minutes to 2 hours 30 minutes (estimated)",
+          "ingredients": [
+            "3 lb whole-muscle boneless beef rib roast",
+            "2 tsp fine sea salt",
+            "1 tsp ground black pepper",
+            "3 large eggs",
+            "1 cup all-purpose flour, divided",
+            "1 cup whole milk",
+            "2 tbsp beef dripping",
+            "2 cups unsalted beef stock"
+          ],
+          "instructions": [
+            "Season the beef with salt and pepper. Roast at 425°F (218°C) for 15 minutes, then at 325°F (163°C) until its center reaches 145°F (63°C). Transfer to a board and rest at least 3 minutes, reserving the drippings.",
+            "Whisk eggs, 7/8 cup flour, and milk. Heat the beef dripping in six wells of a muffin tin at 425°F (218°C). Carefully divide the batter among them and bake until puffed and set.",
+            "Whisk the remaining 2 tbsp flour into the roast drippings over medium heat, then gradually add the stock and simmer until thickened. Carve the beef and serve with the puddings and gravy."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://downloads.bbc.co.uk/radioberkshire/pdf/roast_beef.pdf) — British roast beef preparation; [BBC, John Molloy’s Yorkshire Puddings](https://downloads.bbc.co.uk/radioscotland/recipes/john_molloy_yorkie_recipe.pdf) — Yorkshire pudding preparation; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check batter volume and oven scheduling; puddings should set fully.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb whole-muscle boneless beef rib roast",
+              "name": "whole-muscle boneless beef rib roast",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 large eggs",
+              "name": "large egg",
+              "quantity": 3,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup all-purpose flour, divided",
+              "name": "all-purpose flour",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup whole milk",
+              "name": "whole milk",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp beef dripping",
+              "name": "beef dripping",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:028-2",
+          "number": 2,
+          "name": "Beef Wellington",
+          "description": "A beef fillet is wrapped in mushroom duxelles, prosciutto, and pastry, then baked and sliced.",
+          "servings": "6",
+          "prepTime": "40 minutes active, plus 30 minutes refrigerated chilling (estimated)",
+          "cookTime": "45 to 65 minutes (estimated)",
+          "ingredients": [
+            "2 lb whole-muscle center-cut beef tenderloin",
+            "1 tsp fine sea salt",
+            "1 tbsp vegetable oil",
+            "1 lb cremini mushrooms, finely chopped",
+            "2 tbsp unsalted butter",
+            "1 tbsp Dijon mustard",
+            "6 slices prosciutto",
+            "14 oz puff pastry, thawed in the refrigerator",
+            "1 large egg, beaten",
+            "1 sheet baking parchment, for wrapping"
+          ],
+          "instructions": [
+            "Season and sear the beef on all sides in oil. Brush it with mustard and refrigerate while making the filling. Cook the chopped mushrooms in butter until their moisture evaporates, then cool the mixture in a shallow dish in the refrigerator.",
+            "Overlap prosciutto slices on the parchment, spread them with mushroom mixture, and wrap them tightly around the beef. Chill 30 minutes, then enclose the bundle in pastry, sealing the edges. Brush the pastry with egg.",
+            "Bake at 400°F (204°C) until the pastry browns and the beef center reaches 145°F (63°C). Rest at least 3 minutes before slicing."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.gordonramsay.com/gr/recipes/beef-wellington/amp) — tenderloin wrapped in mushrooms, cured meat, and puff pastry; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test pastry browning and internal temperature. The project temperature target gives a firmer doneness than many Wellington recipes.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 lb whole-muscle center-cut beef tenderloin",
+              "name": "whole-muscle center-cut beef tenderloin",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb cremini mushrooms, finely chopped",
+              "name": "cremini mushrooms",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp Dijon mustard",
+              "name": "Dijon mustard",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 slices prosciutto",
+              "name": "prosciutto",
+              "quantity": 6,
+              "unit": "slice",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "14 oz puff pastry, thawed in the refrigerator",
+              "name": "puff pastry",
+              "quantity": 14,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 large egg, beaten",
+              "name": "large egg",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 sheet baking parchment, for wrapping",
+              "name": "baking parchment",
+              "quantity": 1,
+              "unit": "sheet",
+              "kind": "supply",
+              "optional": false,
+              "scaleWithServings": false
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:028-3",
+          "number": 3,
+          "name": "Fish and Chips with Mushy Peas",
+          "description": "Battered cod is served with chips and a coarse mash of green peas and butter.",
+          "servings": "4",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "40 to 55 minutes (estimated)",
+          "ingredients": [
+            "1 1/2 lb skinless cod fillets, cut into 4 pieces",
+            "1 1/2 lb russet potatoes, cut into thick chips",
+            "2 tbsp vegetable oil, for the chips",
+            "1 1/2 tsp fine sea salt, divided",
+            "1 1/4 cups all-purpose flour, divided",
+            "1 cup chilled sparkling water",
+            "2 cups neutral frying oil, for frying in batches",
+            "2 cups frozen peas",
+            "1/2 cup water, for the peas",
+            "2 tbsp unsalted butter"
+          ],
+          "instructions": [
+            "Toss the chips with their oil and 1/2 tsp salt. Roast at 425°F (218°C), turning once, until crisp.",
+            "Simmer peas in their water until tender. Drain and roughly mash with butter and 1/2 tsp salt.",
+            "Pat the fish dry and dust it lightly with 1/4 cup flour. Whisk the rest of the flour with sparkling water and remaining salt. Dip the fish in batter and carefully lower the pieces into the measured neutral frying oil heated to 350°F (177°C), frying in batches until crisp and the cod reaches 145°F (63°C). Serve with the chips and pea mash."
+          ],
+          "foodSafety": "Cook fish to 145°F (63°C). Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://rickstein.com/blog/five-top-tips-to-great-fish-and-chips/) — British battered fish and chips technique; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test batter consistency. This version oven-cooks the chips and uses green peas instead of marrowfat peas.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 1/2 lb skinless cod fillets, cut into 4 pieces",
+              "name": "skinless cod fillets",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb russet potatoes, cut into thick chips",
+              "name": "russet potato",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil, for the chips",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt, divided",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/4 cups all-purpose flour, divided",
+              "name": "all-purpose flour",
+              "quantity": 1.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup chilled sparkling water",
+              "name": "chilled sparkling water",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups neutral frying oil, for frying in batches",
+              "name": "neutral frying oil",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": false
+            },
+            {
+              "sourceText": "2 cups frozen peas",
+              "name": "frozen peas",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup water, for the peas",
+              "name": "water",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "name": "Ireland",
+      "entrees": [
+        {
+          "id": "guide:entree:029-1",
+          "number": 1,
+          "name": "Traditional Irish Lamb Stew",
+          "description": "Lamb shoulder, onions, potatoes, and carrots simmer until some potatoes break down and thicken the broth.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "2 hours to 2 hours 45 minutes (estimated)",
+          "ingredients": [
+            "2 lb boneless lamb shoulder, cubed",
+            "1 tbsp vegetable oil",
+            "1 1/2 cups sliced yellow onion",
+            "2 tsp fine sea salt",
+            "6 cups unsalted lamb stock",
+            "4 thyme sprigs",
+            "1 lb russet potatoes, peeled and sliced",
+            "1 lb waxy potatoes, peeled and cubed",
+            "12 oz carrots, cut into chunks",
+            "1/4 cup chopped parsley"
+          ],
+          "instructions": [
+            "Heat the oil and lightly brown the lamb in batches. Soften the onions and add salt, stock, thyme, and lamb.",
+            "Simmer covered until the meat begins to soften. Add both kinds of potato and the carrots, then cook until the lamb and vegetables are tender.",
+            "Remove the thyme stems and crush a few russet slices against the pot to thicken the broth. Stir in the parsley."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://prod.bordbia.ie/recipes/lamb-recipes/irish-stew/) — Irish lamb stew with potatoes and root vegetables; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test broth thickness and lamb timing.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 lb boneless lamb shoulder, cubed",
+              "name": "boneless lamb shoulder",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups sliced yellow onion",
+              "name": "sliced yellow onion",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups unsalted lamb stock",
+              "name": "unsalted lamb stock",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 4,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb russet potatoes, peeled and sliced",
+              "name": "russet potato",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb waxy potatoes, peeled and cubed",
+              "name": "waxy potatoes",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "12 oz carrots, cut into chunks",
+              "name": "carrots",
+              "quantity": 12,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped parsley",
+              "name": "chopped parsley",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:029-2",
+          "number": 2,
+          "name": "Irish Bacon and Cabbage with Parsley Sauce",
+          "description": "A joint of Irish boiling bacon is sliced and served with cabbage, potatoes, and a milk-based parsley sauce.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "1 hour 30 minutes to 2 hours (estimated)",
+          "ingredients": [
+            "2 1/2 lb uncooked Irish boiling bacon joint",
+            "10 cups water, for simmering",
+            "1 1/2 lb waxy potatoes, peeled and halved",
+            "1 lb green cabbage, cut into wedges",
+            "3 tbsp unsalted butter",
+            "3 tbsp all-purpose flour",
+            "2 cups whole milk",
+            "1/4 cup chopped parsley",
+            "1/4 tsp ground black pepper"
+          ],
+          "instructions": [
+            "Place the joint in the water and simmer according to its package directions until it reaches at least 145°F (63°C). Remove it to rest for at least 3 minutes.",
+            "Cook the potatoes and cabbage in the simmering bacon liquid until tender, adding the cabbage after the potatoes begin to soften. Drain the vegetables.",
+            "Whisk the flour into melted butter. Whisk in milk gradually and simmer until thick, then add parsley and pepper. Serve the sliced bacon with the vegetables and sauce."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://intergather.bordbia.ie/en/recipes/ham-bacon-recipes/traditional-bacon-and-cabbage-with-mustard-sauce/) — Irish boiled bacon and cabbage cooking method; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check the cured joint's package directions and salt level. The draft uses parsley sauce.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 1/2 lb uncooked Irish boiling bacon joint",
+              "name": "uncooked Irish boiling bacon joint",
+              "quantity": 2.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "10 cups water, for simmering",
+              "name": "water",
+              "quantity": 10,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb waxy potatoes, peeled and halved",
+              "name": "waxy potatoes",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb green cabbage, cut into wedges",
+              "name": "green cabbage",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp all-purpose flour",
+              "name": "all-purpose flour",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups whole milk",
+              "name": "whole milk",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped parsley",
+              "name": "chopped parsley",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:029-3",
+          "number": 3,
+          "name": "Shepherd's Pie",
+          "description": "A ground lamb and vegetable filling is topped with mashed potato and baked until browned.",
+          "servings": "6",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "1 hour to 1 hour 20 minutes (estimated)",
+          "ingredients": [
+            "2 lb russet potatoes, peeled and cubed",
+            "6 cups water, for boiling potatoes",
+            "3 tbsp unsalted butter",
+            "1/2 cup whole milk",
+            "1 1/2 tsp fine sea salt, divided",
+            "1 tbsp vegetable oil",
+            "1 cup diced yellow onion",
+            "1 cup diced carrots",
+            "1 1/2 lb ground lamb",
+            "2 tbsp tomato paste",
+            "1 cup unsalted beef stock",
+            "1 tsp Worcestershire sauce",
+            "1 cup frozen peas"
+          ],
+          "instructions": [
+            "Boil the potatoes in the measured water until tender. Drain and mash with butter, milk, and 1/2 tsp salt.",
+            "Soften onion and carrots in oil. Add the lamb and cook it to 160°F (71°C), breaking it up. Stir in the remaining salt, tomato paste, stock, and Worcestershire sauce. Simmer until thick and add the peas.",
+            "Spread the filling in a baking dish and cover it with mash. Bake at 400°F (204°C) until browned and the center reaches 165°F (74°C)."
+          ],
+          "foodSafety": "Cook ground lamb to 160°F (71°C) and bake the assembled pie until its center reaches 165°F (74°C). Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://donalskehan.com/recipes/shepherds-pie-with-champ-mash/) — ground lamb filling and mashed potato topping; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Verify filling thickness and bake time. This draft uses plain mash.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 lb russet potatoes, peeled and cubed",
+              "name": "russet potato",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups water, for boiling potatoes",
+              "name": "water",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup whole milk",
+              "name": "whole milk",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt, divided",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced yellow onion",
+              "name": "diced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced carrots",
+              "name": "diced carrots",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb ground lamb",
+              "name": "ground lamb",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp Worcestershire sauce",
+              "name": "Worcestershire sauce",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup frozen peas",
+              "name": "frozen peas",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "name": "Germany",
+      "entrees": [
+        {
+          "id": "guide:entree:030-1",
+          "number": 1,
+          "name": "Rheinischer Sauerbraten",
+          "description": "Beef is marinated in wine and vinegar, then braised and served with a sweet-sour raisin sauce.",
+          "servings": "6",
+          "prepTime": "30 minutes active, plus 2 days refrigerated marinating (estimated)",
+          "cookTime": "3 hours to 4 hours (estimated)",
+          "ingredients": [
+            "2 1/2 lb beef bottom round roast",
+            "2 cups dry red wine",
+            "1/2 cup red wine vinegar",
+            "1 cup water",
+            "1 cup sliced yellow onion",
+            "1 cup sliced carrot",
+            "2 dried bay leaves",
+            "6 juniper berries, crushed",
+            "2 tbsp vegetable oil",
+            "2 cups unsalted beef stock",
+            "1 tsp fine sea salt",
+            "1/3 cup raisins",
+            "2 tbsp crushed plain gingerbread"
+          ],
+          "instructions": [
+            "Combine wine, vinegar, water, vegetables, bay, and juniper in a nonreactive container. Add the beef, cover, and refrigerate for two days, turning once with clean tongs.",
+            "Drain and pat dry the beef, reserving 1 cup strained marinade and discarding the rest. Brown the beef in oil, then add the marinade and stock. Bring the liquid to a boil, reduce to a simmer, and cover the pot until the beef is tender.",
+            "Remove and rest the beef for at least 3 minutes. Stir salt, raisins, and gingerbread into the simmering braising liquid until thickened. Slice the beef and spoon sauce over it."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.chefkoch.de/magazin/artikel/168192174840730-rheinischer-sauerbraten) — Rhineland sour roast and the sweet-sour sauce tradition; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test marinade strength, roast tenderness, and gingerbread thickness.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 1/2 lb beef bottom round roast",
+              "name": "beef bottom round roast",
+              "quantity": 2.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups dry red wine",
+              "name": "dry red wine",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup red wine vinegar",
+              "name": "red wine vinegar",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup water",
+              "name": "water",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced yellow onion",
+              "name": "sliced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced carrot",
+              "name": "sliced carrot",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 dried bay leaves",
+              "name": "dried bay leaf",
+              "quantity": 2,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 juniper berries, crushed",
+              "name": "juniper berries",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/3 cup raisins",
+              "name": "raisins",
+              "quantity": 0.3333333333333333,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp crushed plain gingerbread",
+              "name": "crushed plain gingerbread",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:030-2",
+          "number": 2,
+          "name": "Rinderrouladen",
+          "description": "Thin beef slices are rolled around mustard, bacon, onion, and pickle, then braised in gravy.",
+          "servings": "4",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "2 hours to 2 hours 45 minutes (estimated)",
+          "ingredients": [
+            "4 thin whole-muscle beef top-round slices, 5 oz each",
+            "2 tbsp German mustard",
+            "4 slices bacon",
+            "1 cup sliced yellow onion, divided",
+            "2 dill pickles, cut into spears",
+            "1 tbsp vegetable oil",
+            "1 tbsp tomato paste",
+            "2 1/2 cups unsalted beef stock",
+            "1/2 tsp fine sea salt",
+            "4 pieces food-safe kitchen twine, one per roll"
+          ],
+          "instructions": [
+            "Spread mustard over each slice of beef. Add bacon, half the onion, and the pickle spears, then roll up each slice and secure with kitchen twine.",
+            "Brown the rolls in oil. Soften the remaining onion, add tomato paste and stock, and return the rolls to the pot. Cover and simmer until the beef is fork-tender and the centers reach 165°F (74°C).",
+            "Remove the twine. Simmer the sauce uncovered to thicken it and season with salt before serving."
+          ],
+          "foodSafety": "Cook the stuffed rolls until their centers reach 165°F (74°C). Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.lecker.de/klassische-rinderrouladen-23918.html) — German beef rolls filled with mustard, bacon, onion, and pickle; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check ease of rolling and center temperature with the available cuts.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "4 thin whole-muscle beef top-round slices, 5 oz each",
+              "name": "thin whole-muscle beef top-round slices",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp German mustard",
+              "name": "German mustard",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 slices bacon",
+              "name": "bacon",
+              "quantity": 4,
+              "unit": "slice",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced yellow onion, divided",
+              "name": "sliced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 dill pickles, cut into spears",
+              "name": "dill pickles",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 1/2 cups unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 2.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 pieces food-safe kitchen twine, one per roll",
+              "name": "food-safe kitchen twine",
+              "quantity": 4,
+              "unit": "piece",
+              "kind": "supply",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:030-3",
+          "number": 3,
+          "name": "Schweinshaxe",
+          "description": "A fresh pork hock roasts over onions and stock until the meat is tender and the skin crisps.",
+          "servings": "4",
+          "prepTime": "20 minutes active (estimated)",
+          "cookTime": "3 to 4 hours (estimated)",
+          "ingredients": [
+            "2 fresh skin-on pork hocks, 1 1/2 lb each",
+            "2 tsp fine sea salt",
+            "1 tsp crushed caraway seed",
+            "1 cup sliced yellow onion",
+            "2 cups unsalted pork stock"
+          ],
+          "instructions": [
+            "Pat the hocks dry and rub them with salt and caraway. Set them on a rack over a roasting pan with the onions and stock underneath.",
+            "Roast at 325°F (163°C) until the meat is fork-tender. Check the pan periodically and add hot tap water if needed to keep the stock from boiling completely dry.",
+            "Increase the oven to 450°F (232°C) and watch closely until the skin blisters and crisps. Rest at least 3 minutes, carve the meat, and serve with the onions and pan juices."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.munich.travel/en/topics/eat-drink/bavarian-food) — Bavarian roasted pork knuckle as a dish identity reference; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test skin crisping and edible yield from fresh hocks.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 fresh skin-on pork hocks, 1 1/2 lb each",
+              "name": "fresh skin-on pork hocks",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp crushed caraway seed",
+              "name": "crushed caraway seed",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced yellow onion",
+              "name": "sliced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups unsalted pork stock",
+              "name": "unsalted pork stock",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "name": "Austria",
+      "entrees": [
+        {
+          "id": "guide:entree:031-1",
+          "number": 1,
+          "name": "Wiener Schnitzel",
+          "description": "Thin veal cutlets are coated in breadcrumbs and fried in clarified butter, then served with warm vinegar-dressed potato salad.",
+          "servings": "4",
+          "prepTime": "35 minutes active (estimated)",
+          "cookTime": "35 to 45 minutes (estimated)",
+          "ingredients": [
+            "4 whole-muscle veal cutlets, 5 oz each",
+            "1 tsp fine sea salt, divided",
+            "1/2 cup all-purpose flour",
+            "2 large eggs, beaten",
+            "1 1/2 cups fine dry breadcrumbs",
+            "1 cup clarified butter, for frying in batches",
+            "1 lemon, cut into wedges",
+            "1 1/2 lb waxy potatoes",
+            "6 cups tap water, for boiling potatoes",
+            "1/2 cup minced yellow onion",
+            "3 tbsp white wine vinegar",
+            "2 tbsp vegetable oil",
+            "1/3 cup unsalted beef stock",
+            "1 tbsp chopped chives"
+          ],
+          "instructions": [
+            "Boil the potatoes in the measured tap water until tender. Drain and slice, then toss while warm with the onion, vinegar, oil, stock, chives, and half the salt.",
+            "Pound the cutlets thin and season with the remaining salt. Coat each in flour, egg, and breadcrumbs. Heat the clarified butter in a heavy skillet.",
+            "Fry in batches, turning once, until the coating is golden and the veal reaches 145°F (63°C). Rest for 3 minutes and serve with lemon and potato salad."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.austria.info/en-us/recipes/wiener-schnitzel/) — Viennese veal cutlets with flour, egg, breadcrumbs, and lemon; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check coating adhesion, frying depth, and salad dressing balance. Clarified butter is a skillet setup amount.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "4 whole-muscle veal cutlets, 5 oz each",
+              "name": "whole-muscle veal cutlets",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt, divided",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup all-purpose flour",
+              "name": "all-purpose flour",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 large eggs, beaten",
+              "name": "large egg",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups fine dry breadcrumbs",
+              "name": "fine dry breadcrumbs",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup clarified butter, for frying in batches",
+              "name": "clarified butter",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": false
+            },
+            {
+              "sourceText": "1 lemon, cut into wedges",
+              "name": "lemon",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb waxy potatoes",
+              "name": "waxy potatoes",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups tap water, for boiling potatoes",
+              "name": "water",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup minced yellow onion",
+              "name": "minced yellow onion",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp white wine vinegar",
+              "name": "white wine vinegar",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/3 cup unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 0.3333333333333333,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp chopped chives",
+              "name": "chopped chives",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:031-2",
+          "number": 2,
+          "name": "Tafelspitz",
+          "description": "Simmered beef is served in slices with potatoes, chive sauce, and apple-horseradish.",
+          "servings": "6",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "2 hours 45 minutes to 3 hours 30 minutes (estimated)",
+          "ingredients": [
+            "3 lb beef top round roast",
+            "2 beef marrow bones",
+            "10 cups tap water, for the broth",
+            "12 oz carrots, cut into chunks",
+            "2 leeks, trimmed and washed",
+            "8 oz peeled celeriac, cubed",
+            "1 yellow onion, halved",
+            "1 dried bay leaf",
+            "1 tsp whole black peppercorns",
+            "2 tsp fine sea salt",
+            "1 1/2 lb waxy potatoes, peeled and halved",
+            "1/2 cup prepared chive sauce",
+            "1/2 cup prepared apple-horseradish sauce"
+          ],
+          "instructions": [
+            "Bring the beef, bones, and water to a simmer. Skim the surface, then add onion, bay leaf, peppercorns, and salt. Simmer gently until the beef has begun to soften.",
+            "Add carrots, leeks, celeriac, and potatoes. Continue simmering until the beef and vegetables are tender.",
+            "Rest the beef at least 3 minutes before slicing it across the grain. Discard the bones, bay leaf, and peppercorns. Serve with the potatoes, vegetables, broth, and prepared sauces."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.austria.info/en-gb/recipes/tafelspitz/) — Austrian boiled beef with root vegetables, chive sauce, and apple-horseradish; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check roast tenderness and broth yield. Prepared sauces have measured volumes and variable package yields.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb beef top round roast",
+              "name": "beef top round roast",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 beef marrow bones",
+              "name": "beef marrow bones",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "10 cups tap water, for the broth",
+              "name": "water",
+              "quantity": 10,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "12 oz carrots, cut into chunks",
+              "name": "carrots",
+              "quantity": 12,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 leeks, trimmed and washed",
+              "name": "leeks",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz peeled celeriac, cubed",
+              "name": "peeled celeriac",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 yellow onion, halved",
+              "name": "yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 dried bay leaf",
+              "name": "dried bay leaf",
+              "quantity": 1,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp whole black peppercorns",
+              "name": "whole black peppercorns",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 2,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb waxy potatoes, peeled and halved",
+              "name": "waxy potatoes",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup prepared chive sauce",
+              "name": "prepared chive sauce",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup prepared apple-horseradish sauce",
+              "name": "prepared apple-horseradish sauce",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:031-3",
+          "number": 3,
+          "name": "Rindsgulasch",
+          "description": "Beef chuck braises in a paprika sauce thickened with onions and is served with bread dumplings.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "2 hours 45 minutes to 3 hours 20 minutes (estimated)",
+          "ingredients": [
+            "2 1/2 lb beef chuck, cubed",
+            "1 1/2 lb yellow onions, thinly sliced",
+            "2 tbsp vegetable oil",
+            "3 tbsp sweet paprika",
+            "1 tsp caraway seeds",
+            "1 tsp dried marjoram",
+            "2 tbsp red wine vinegar",
+            "2 cups unsalted beef stock",
+            "1 1/2 tsp fine sea salt",
+            "6 prepared bread dumplings",
+            "1/2 cup drained pickled peppers"
+          ],
+          "instructions": [
+            "Cook onions in the oil over medium-low heat until soft and deep golden. Take the pot off the heat and stir in paprika, caraway, marjoram, and vinegar.",
+            "Stir in stock, salt, and beef. Simmer gently, partially covered, until the beef is fork-tender and the onions have thickened the sauce.",
+            "Heat the dumplings according to their package instructions. Serve them with the goulash and measured pickled peppers."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.wien.info/en/dine-drink/viennese-cuisine/recipes/meat-fish/viennese-goulash-364202) — Viennese beef goulash with onion, sweet paprika, caraway, and marjoram; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check the onion reduction, sauce volume, and packaged dumpling size.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 1/2 lb beef chuck, cubed",
+              "name": "beef chuck",
+              "quantity": 2.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb yellow onions, thinly sliced",
+              "name": "yellow onions",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 tbsp sweet paprika",
+              "name": "sweet paprika",
+              "quantity": 3,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp caraway seeds",
+              "name": "caraway seeds",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried marjoram",
+              "name": "dried marjoram",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp red wine vinegar",
+              "name": "red wine vinegar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 prepared bread dumplings",
+              "name": "prepared bread dumplings",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup drained pickled peppers",
+              "name": "drained pickled peppers",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "name": "Switzerland",
+      "entrees": [
+        {
+          "id": "guide:entree:032-1",
+          "number": 1,
+          "name": "Zürcher Geschnetzeltes mit Rösti",
+          "description": "Thin veal strips and mushrooms are finished in a white wine and cream sauce and served with a grated potato rösti.",
+          "servings": "4",
+          "prepTime": "35 minutes active (estimated)",
+          "cookTime": "40 to 55 minutes (estimated)",
+          "ingredients": [
+            "1 1/2 lb whole-muscle veal cutlets, thinly sliced",
+            "8 oz button mushrooms, sliced",
+            "2 shallots, minced",
+            "2 tbsp unsalted butter",
+            "1/2 cup dry white wine",
+            "1 cup heavy cream",
+            "1 tsp grated lemon zest",
+            "1 1/2 tsp fine sea salt, divided",
+            "1/4 tsp ground black pepper",
+            "2 lb waxy potatoes, peeled and grated",
+            "2 tbsp vegetable oil"
+          ],
+          "instructions": [
+            "Squeeze excess moisture from the potatoes. Toss with 1/2 tsp salt and press into a skillet heated with 1 tbsp oil. Cook until browned underneath, invert onto a plate, and slide back into the skillet with the remaining oil. Cook until both sides are golden and the middle is tender.",
+            "Season veal with remaining salt and pepper and sear it in batches in half the butter. Transfer it to a clean plate. Use the remaining butter to soften shallots and brown mushrooms.",
+            "Add wine and simmer briefly. Stir in cream and reduce until it coats a spoon. Return the veal and cook the thickest pieces to 145°F (63°C), then rest for 3 minutes off heat. Finish with zest and serve with wedges of rösti."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.myswitzerland.com/-/media/st/documents/recipes/rezepte/zurcher_geschnetzeltes_41800.pdf) — Zurich-style veal strips, mushrooms, wine, cream, and rösti pairing; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check rösti thickness and sauce yield. The salt and pepper are prototype estimates.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 1/2 lb whole-muscle veal cutlets, thinly sliced",
+              "name": "whole-muscle veal cutlets",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz button mushrooms, sliced",
+              "name": "button mushrooms",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 shallots, minced",
+              "name": "shallots",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup dry white wine",
+              "name": "dry white wine",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup heavy cream",
+              "name": "heavy cream",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp grated lemon zest",
+              "name": "grated lemon zest",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt, divided",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 lb waxy potatoes, peeled and grated",
+              "name": "waxy potatoes",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:032-2",
+          "number": 2,
+          "name": "Berner Platte",
+          "description": "A Bernese platter pairs beef, pork, cooked ham, and smoked sausage with sauerkraut, green beans, and potatoes.",
+          "servings": "8",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "2 hours 30 minutes to 3 hours 20 minutes (estimated)",
+          "ingredients": [
+            "1 lb beef chuck, cut into large pieces",
+            "1 lb fresh pork belly, cut into chunks",
+            "1 lb pork ribs",
+            "6 cups unsalted beef stock",
+            "2 lb drained sauerkraut",
+            "1 tsp juniper berries, crushed",
+            "1 lb fully cooked ham, sliced",
+            "12 oz fully cooked smoked pork sausage",
+            "1 lb trimmed green beans",
+            "2 lb waxy potatoes, peeled and halved",
+            "6 cups tap water, for vegetables"
+          ],
+          "instructions": [
+            "Simmer beef, pork belly, and ribs in the stock until nearly tender. Add sauerkraut and juniper and simmer until the fresh meats are tender. Heat the ham and sausage in the pot according to package directions.",
+            "Cook the potatoes in the measured water until nearly tender, then add green beans and continue cooking until both are tender. Drain.",
+            "Rest the fresh meat for at least 3 minutes. Arrange it with the ham, sliced sausage, sauerkraut, beans, and potatoes."
+          ],
+          "foodSafety": "Cook fresh beef and pork cuts to at least 145°F (63°C) with a 3-minute rest. Follow the package reheating directions for fully cooked meats. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.bettybossi.ch/de/rezepte/rezept/berner-platte-10001423/) — Bernese platter of assorted meats and sausages with sauerkraut, beans, and potatoes; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check salinity and confirm yield with the selected fully cooked ham and sausage.",
+          "shoppingServings": 8,
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 lb beef chuck, cut into large pieces",
+              "name": "beef chuck",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb fresh pork belly, cut into chunks",
+              "name": "fresh pork belly",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb pork ribs",
+              "name": "pork ribs",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 lb drained sauerkraut",
+              "name": "drained sauerkraut",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp juniper berries, crushed",
+              "name": "juniper berries",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb fully cooked ham, sliced",
+              "name": "fully cooked ham",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "12 oz fully cooked smoked pork sausage",
+              "name": "fully cooked smoked pork sausage",
+              "quantity": 12,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb trimmed green beans",
+              "name": "trimmed green beans",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 lb waxy potatoes, peeled and halved",
+              "name": "waxy potatoes",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups tap water, for vegetables",
+              "name": "water",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:032-3",
+          "number": 3,
+          "name": "Fondue Moitié-Moitié",
+          "description": "Gruyère and Vacherin Fribourgeois melt into white wine for dipping bread and small potatoes.",
+          "servings": "4",
+          "prepTime": "20 minutes active (estimated)",
+          "cookTime": "30 to 40 minutes (estimated)",
+          "ingredients": [
+            "8 oz pasteurized Gruyère cheese, grated",
+            "8 oz pasteurized Vacherin Fribourgeois cheese, grated",
+            "1 cup dry white wine",
+            "1 garlic clove, halved",
+            "1 tbsp cornstarch",
+            "1 tbsp kirsch",
+            "1/8 tsp ground nutmeg",
+            "1/8 tsp ground white pepper",
+            "12 oz crusty bread, cubed",
+            "1 lb small waxy potatoes",
+            "5 cups tap water, for boiling potatoes"
+          ],
+          "instructions": [
+            "Boil potatoes until tender in the measured water, then drain. Rub the fondue pot with the cut garlic and remove the clove.",
+            "Heat the wine gently. Add the cheeses in handfuls, stirring until smooth. Stir cornstarch into the kirsch, whisk it in, and let the fondue bubble gently until it thickens.",
+            "Season with nutmeg and pepper. Keep warm over a fondue burner and serve with the bread and potatoes."
+          ],
+          "foodSafety": "Use cheeses made from pasteurized milk for this prototype. Refrigerate leftovers promptly. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.swissmilk.ch/fr/recettes-idees/recettes/LM200411_08/fondue-moitie-moitie/) — equal parts Gruyère and Vacherin Fribourgeois with wine and a starch binder; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check cheese availability and thickness. The bread weight and seasonings are prototype estimates.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "8 oz pasteurized Gruyère cheese, grated",
+              "name": "pasteurized Gruyère cheese",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz pasteurized Vacherin Fribourgeois cheese, grated",
+              "name": "pasteurized Vacherin Fribourgeois cheese",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup dry white wine",
+              "name": "dry white wine",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 garlic clove, halved",
+              "name": "garlic",
+              "quantity": 1,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp cornstarch",
+              "name": "cornstarch",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp kirsch",
+              "name": "kirsch",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/8 tsp ground nutmeg",
+              "name": "ground nutmeg",
+              "quantity": 0.125,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/8 tsp ground white pepper",
+              "name": "ground white pepper",
+              "quantity": 0.125,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "12 oz crusty bread, cubed",
+              "name": "crusty bread",
+              "quantity": 12,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb small waxy potatoes",
+              "name": "small waxy potatoes",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "5 cups tap water, for boiling potatoes",
+              "name": "water",
+              "quantity": 5,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "name": "Belgium",
+      "entrees": [
+        {
+          "id": "guide:entree:033-1",
+          "number": 1,
+          "name": "Carbonnade Flamande (Stoverij)",
+          "description": "Beef chuck braises in Belgian ale with onions and gingerbread and is served with fries.",
+          "servings": "6",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "2 hours 45 minutes to 3 hours 30 minutes (estimated)",
+          "ingredients": [
+            "2 1/2 lb beef chuck, cubed",
+            "1 1/2 tsp fine sea salt",
+            "2 tbsp vegetable oil",
+            "2 cups sliced yellow onion",
+            "2 tbsp all-purpose flour",
+            "3 cups Belgian brown ale",
+            "2 oz plain gingerbread",
+            "1 tbsp Dijon mustard",
+            "2 dried bay leaves",
+            "3 thyme sprigs",
+            "1 1/2 lb frozen fries"
+          ],
+          "instructions": [
+            "Season the beef with salt and brown it in oil in batches. Set it aside and soften the onion in the same pot.",
+            "Stir in the flour, then pour in the ale while scraping the pot. Return the beef and add gingerbread, mustard, bay leaves, and thyme. Simmer gently, partially covered, until the meat is fork-tender and the sauce thickens.",
+            "Bake the fries according to their package. Discard the herbs and serve the stew with fries."
+          ],
+          "foodSafety": "Cook whole cuts of meat to at least 145°F (63°C) and rest for 3 minutes. Braised cuts may need longer cooking to become tender. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://visit.gent.be/en/ghent-style-stoverij) — Ghent-style beef and beer stew and fries pairing; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Check sweetness, beer bitterness, and thickening with the selected gingerbread.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 1/2 lb beef chuck, cubed",
+              "name": "beef chuck",
+              "quantity": 2.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups sliced yellow onion",
+              "name": "sliced yellow onion",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp all-purpose flour",
+              "name": "all-purpose flour",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 cups Belgian brown ale",
+              "name": "Belgian brown ale",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 oz plain gingerbread",
+              "name": "plain gingerbread",
+              "quantity": 2,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp Dijon mustard",
+              "name": "Dijon mustard",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 dried bay leaves",
+              "name": "dried bay leaf",
+              "quantity": 2,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 thyme sprigs",
+              "name": "fresh thyme",
+              "quantity": 3,
+              "unit": "sprig",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb frozen fries",
+              "name": "frozen fries",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:033-2",
+          "number": 2,
+          "name": "Waterzooi de Volaille / Poisson",
+          "description": "This chicken version of waterzooi uses leeks, carrots, celery, and potatoes in a broth enriched with cream and egg yolks.",
+          "servings": "4",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "55 to 75 minutes (estimated)",
+          "ingredients": [
+            "2 lb bone-in chicken thighs",
+            "5 cups unsalted chicken stock",
+            "1 tbsp unsalted butter",
+            "2 cups sliced leeks",
+            "8 oz carrots, cut into sticks",
+            "2 celery stalks, sliced",
+            "1 lb waxy potatoes, cut into chunks",
+            "3/4 cup heavy cream",
+            "3 large egg yolks",
+            "1 tsp fine sea salt",
+            "1/4 cup chopped parsley"
+          ],
+          "instructions": [
+            "Simmer the chicken in the stock until the thickest pieces reach 165°F (74°C). Transfer to a clean plate. Pull the meat from the bones when cool enough to handle.",
+            "Soften leeks, carrots, and celery in butter. Add potatoes and the chicken cooking stock and simmer until the vegetables are tender. Return the chicken.",
+            "Whisk the cream and yolks together. Gradually whisk in 1 cup hot broth, then return this mixture to the pot. Stir over low heat until it reaches 160°F (71°C) and thickens slightly. Finish with salt and parsley."
+          ],
+          "foodSafety": "Cook chicken to 165°F (74°C) away from the bone and heat the egg-enriched broth to 160°F (71°C). Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://visit.gent.be/en/waterzooi) — Ghent waterzooi with a chicken variation and recipe reference; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test the broth-to-cream ratio and tempering. This draft covers chicken.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 lb bone-in chicken thighs",
+              "name": "bone-in chicken thighs",
+              "quantity": 2,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "5 cups unsalted chicken stock",
+              "name": "unsalted chicken stock",
+              "quantity": 5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups sliced leeks",
+              "name": "sliced leeks",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz carrots, cut into sticks",
+              "name": "carrots",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 celery stalks, sliced",
+              "name": "celery",
+              "quantity": 2,
+              "unit": "stalk",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb waxy potatoes, cut into chunks",
+              "name": "waxy potatoes",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3/4 cup heavy cream",
+              "name": "heavy cream",
+              "quantity": 0.75,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 large egg yolks",
+              "name": "large egg yolks",
+              "quantity": 3,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped parsley",
+              "name": "chopped parsley",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        },
+        {
+          "id": "guide:entree:033-3",
+          "number": 3,
+          "name": "Moules-Frites",
+          "description": "Live mussels steam with shallots, celery, and white wine and are served with fries and mayonnaise.",
+          "servings": "4",
+          "prepTime": "30 minutes active (estimated)",
+          "cookTime": "35 to 50 minutes (estimated)",
+          "ingredients": [
+            "4 lb live mussels in shells, scrubbed and debearded",
+            "2 shallots, minced",
+            "2 celery stalks, diced",
+            "3 garlic cloves, minced",
+            "2 tbsp unsalted butter",
+            "1 cup dry white wine",
+            "1/4 cup chopped parsley",
+            "1 1/2 lb frozen fries",
+            "1/2 cup prepared mayonnaise"
+          ],
+          "instructions": [
+            "Bake the fries according to their package. Discard cracked mussels and any open ones that do not close when tapped.",
+            "Soften shallots, celery, and garlic in butter in a large pot. Add wine and bring it to a simmer. Add the mussels, cover, and steam until the shells open, shaking the covered pot once.",
+            "Discard mussels with shells that stay closed. Spoon the mussels and cooking liquid into bowls, finish with parsley, and serve with the fries and mayonnaise."
+          ],
+          "foodSafety": "Cook mussels until their shells open and discard any that stay closed. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.delhaize.be/fr/recettes/recetteDetails/Moules-au-vin-blanc-frites-et-mayonnaise-maison/r/R00036007) — Belgian pairing of wine-steamed mussels with fries and mayonnaise; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Confirm pot capacity and serving yield. The measured mussel weight includes shells, and this draft uses oven fries.",
+          "shoppingServings": 4,
+          "shoppingIngredients": [
+            {
+              "sourceText": "4 lb live mussels in shells, scrubbed and debearded",
+              "name": "live mussels in shells",
+              "quantity": 4,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 shallots, minced",
+              "name": "shallots",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 celery stalks, diced",
+              "name": "celery",
+              "quantity": 2,
+              "unit": "stalk",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup dry white wine",
+              "name": "dry white wine",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped parsley",
+              "name": "chopped parsley",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 lb frozen fries",
+              "name": "frozen fries",
+              "quantity": 1.5,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup prepared mayonnaise",
+              "name": "prepared mayonnaise",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "name": "Netherlands",
+      "entrees": [
+        {
+          "id": "guide:entree:034-1",
+          "number": 1,
+          "name": "Boerenkool Stamppot met Rookworst",
+          "description": "Mashed potatoes and curly kale are served with smoked rookworst, crisp bacon, and warm gravy.",
+          "servings": "6",
+          "prepTime": "25 minutes active (estimated)",
+          "cookTime": "35 to 45 minutes (estimated)",
+          "ingredients": [
+            "3 lb floury potatoes, peeled and cubed",
+            "1 lb trimmed curly kale, chopped",
+            "8 cups tap water, for boiling potatoes and kale",
+            "1 tsp fine sea salt, divided",
+            "4 tbsp unsalted butter",
+            "1/2 cup whole milk",
+            "1/4 tsp ground nutmeg",
+            "4 slices bacon",
+            "12 oz fully cooked rookworst",
+            "1 cup prepared gravy"
+          ],
+          "instructions": [
+            "Simmer potatoes in the measured water with half the salt until nearly tender. Add the kale and cook until both vegetables are tender. Drain well.",
+            "Cook the bacon until crisp. Heat the rookworst according to the package instructions and warm the gravy.",
+            "Mash the potatoes and kale with butter, milk, nutmeg, and remaining salt. Crumble the bacon over the mash and serve with sliced rookworst and gravy."
+          ],
+          "foodSafety": "Follow the package reheating directions for fully cooked sausage. Reheat leftovers to 165°F (74°C).",
+          "sources": "[Recipe or method reference](https://www.ah.nl/allerhande/recept/R-R1199340/boerenkool-met-zaanlander-rookworst-en-spekjes-van-irene-schouten) — Dutch kale and potato stamppot with rookworst and bacon; [FoodSafety.gov temperature chart](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures) — cooking and reheating guidance.",
+          "review": "needs review — Test kale-to-potato ratio and confirm sausage and gravy salinity.",
+          "shoppingServings": 6,
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 lb floury potatoes, peeled and cubed",
+              "name": "floury potatoes",
+              "quantity": 3,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 lb trimmed curly kale, chopped",
+              "name": "trimmed curly kale",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 cups tap water, for boiling potatoes and kale",
+              "name": "water",
+              "quantity": 8,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt, divided",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 4,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup whole milk",
+              "name": "whole milk",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground nutmeg",
+              "name": "ground nutmeg",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 slices bacon",
+              "name": "bacon",
+              "quantity": 4,
+              "unit": "slice",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "12 oz fully cooked rookworst",
+              "name": "fully cooked rookworst",
+              "quantity": 12,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup prepared gravy",
+              "name": "prepared gravy",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
