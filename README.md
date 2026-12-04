@@ -3,18 +3,25 @@
 This Flutter/Dart app targets Android and iOS; Linux desktop is enabled as a
 development convenience. The current UI has a searchable recipe browser,
 recipe details, a Plan Meal tab, and a weekly planner for breakfast, lunch,
-and dinner across seven days. Plan Meal offers the existing Quick meal builder
-and a Restaurant-style menu entry point. The recipe browser and weekly planner
-include a 30-entry entrée shopping prototype; multi-recipe restaurant menus
-with sides and sauces are not implemented yet. Users can assign, change, or
-remove a recipe, adjust planned servings, view scaled ingredients, and open a
-combined shopping list for the week. The app defaults to its dark theme on all
-targets, including Linux.
+and dinner across seven days. Plan Meal opens the custom meal builder directly:
+users search the full sauce catalog by name or country, choose an entrée and
+carb, optionally add a vegetable and one side or appetizer, and select a
+calendar slot. Choosing a sauce also updates the selected country. The side
+catalog is currently an empty placeholder pending curation. Saved custom meals
+can also be selected from the weekly planner. The recipe browser and weekly
+planner include a 300-entry entrée shopping catalog; multi-recipe restaurant
+menus are not implemented yet.
+Users can assign, change, or remove a recipe, adjust planned servings, view
+scaled ingredients, and open a combined shopping list for the week. The weekly
+planner lets users set a persistent default serving count for newly planned
+meals while retaining per-meal serving edits. Recipe details, scaled
+ingredients, and the shopping list have visible back controls. The app
+defaults to its dark theme on all targets, including Linux.
 Recipes and the weekly plan are stored in a local SQLite database. Four sample
-recipes and the 30-entry entrée prototype seed a relational catalog with
+recipes and the 300-entry entrée catalog seed a relational catalog with
 separate ingredient and instruction records. Entrée ingredient text, review
 notes, food-safety notes, sources, and shopping metadata are preserved. Three
-entrées are marked complete; the other 27 are drafts needing kitchen
+entrées are marked complete; the other 297 are drafts needing kitchen
 validation. Their parsed shopping quantities are a prototype and should be
 checked against the preserved source ingredient text. Existing weekly plans
 saved by the earlier prototype are
@@ -25,14 +32,18 @@ user has confirmed the app runs on Linux desktop and an Android emulator. iOS
 has not been tested.
 
 The app also includes a custom meal builder backed by a project-provided sauce
-guide with 100 country entries and three sauce ideas per country. Users select
-a country and sauce, protein, carbohydrate, and optionally a vegetable, then
-save the composed meal into a weekly planner slot. The guide is an idea source,
-not a verified or exhaustive culinary reference, and the composed meals are
-not complete measured recipes. Their selected components are tracked as
-portions, so shopping-list quantities for them are portion counts rather than
-measured ingredient amounts; no nutrition estimates are produced for these
-custom meals.
+guide with 100 countries and at least three sauce ideas per country. Users can
+search sauces across the catalog by sauce name or country; selecting one updates
+the country field. They choose an entrée and carb, optionally a vegetable and
+one side or appetizer, then save the composed meal into a weekly planner slot.
+Side choices are loaded from `data/side_catalog.json`; its versioned schema
+stores numbered countries and sides with unique IDs, names, and descriptions,
+and its declared country and side counts must match. The guide and side catalog
+are idea sources, not verified or exhaustive culinary references, and the
+composed meals are not complete measured recipes. Their selected components are
+tracked as portions, so shopping-list quantities for them are portion counts
+rather than measured ingredient amounts; no nutrition estimates are produced
+for these custom meals.
 
 The app also bundles a USDA FoodData Central Foundation Foods snapshot. On
 startup, it loads the JSON asset and imports its 363 valid food records,
@@ -60,7 +71,7 @@ and structured ingredients before importing any candidate into SQLite.
   prototype.
 - `lib/main.dart` starts the app and builds its navigation, recipe browser,
   recipe details, and database-backed weekly planner. `main()` loads the USDA,
-  sauce, and 30-entry entrée shopping-prototype assets before opening the
+  sauce, and 300-entry entrée catalog assets before opening the
   database.
 - `lib/meal_database.dart` creates the SQLite schema, seeds the initial sample
   catalog, persists entrée review and shopping metadata, imports the bundled
@@ -73,19 +84,19 @@ and structured ingredients before importing any candidate into SQLite.
   retaining original ingredient text alongside the prototype's parsed
   quantities.
 - `lib/sauce_catalog.dart` parses the bundled country and sauce guide.
+- `lib/side_catalog.dart` parses the optional side and appetizer catalog.
 - `data/sauce_catalog.json` contains the generated catalog of 100 countries
-  and 300 sauce ideas, derived from the project-provided `sauces.md` guide.
+  and 302 sauce ideas, derived from the project-provided `sauces.md` guide.
+- `data/side_catalog.json` is the currently empty, versioned placeholder for
+  curated side and appetizer choices.
 - `tool/generate_sauce_catalog.py` regenerates that JSON asset from a supplied
   copy of `sauces.md`.
-- `data/entree_shopping_prototype_30.json` is the bundled 30-entry pilot for
-  the first ten country groups (United States through Barbados). It includes
-  original recipe text plus `shoppingServings` and structured
-  `shoppingIngredients`; the source text remains visible for auditing parsed
-  amounts.
-- `data/entree_catalog.json` contains the larger 300-entry guide export for
-  future curation and integration; it is not bundled by the current app.
+- `data/entree_catalog.json` is the bundled catalog of 300 entrées across
+  100 countries. It includes original recipe text, `shoppingServings`, and
+  structured `shoppingIngredients`. Opening an existing database adds missing
+  recipe IDs and preserves saved weekly plans.
 - `data/entree_shopping_prototype_31_to_80.json` contains the next 50
-  shopping-reviewed entries. The current app loads the 30-entry pilot.
+  shopping-reviewed entries 31–80 as a standalone export.
   Generate the new export with
   `python3 meal_planner_app/tool/generate_entree_catalog.py entrees.md --shopping-prototype-next-50`.
 - `data/entree_shopping_prototype_81_to_100.json` contains 20 more
@@ -94,8 +105,18 @@ and structured ingredients before importing any candidate into SQLite.
 - `data/entree_shopping_prototype_101_to_150.json` contains the next 50
   shopping-reviewed entries. Generate it with
   `python3 meal_planner_app/tool/generate_entree_catalog.py entrees.md --shopping-prototype-101-to-150`.
-- Regenerate the entrée asset from the repository root with
-  `python3 meal_planner_app/tool/generate_entree_catalog.py entrees.md --shopping-prototype-only`.
+- `data/entree_shopping_prototype_154_to_203.json` contains the 50
+  shopping-reviewed entries after the Bulgaria checkpoint. From the workspace
+  directory containing both repositories, generate it with
+  `python3 meal_planner_app/tool/generate_entree_catalog.py meal-planner-private/entrees.md --shopping-prototype-154-to-203`.
+- `data/entree_shopping_prototype_204_to_253.json` contains the next 50
+  shopping-reviewed entries. From the workspace above both repositories, run
+  `python3 meal_planner_app/tool/generate_entree_catalog.py meal-planner-private/entrees.md --shopping-prototype-204-to-253`.
+- `data/entree_shopping_prototype_254_to_300.json` contains the final 47
+  shopping-reviewed entries. From the workspace above both repositories, run
+  `python3 meal_planner_app/tool/generate_entree_catalog.py meal-planner-private/entrees.md --shopping-prototype-254-to-300`.
+- Regenerate the bundled entrée asset from the workspace containing both repositories with
+  `python3 meal_planner_app/tool/generate_entree_catalog.py meal-planner-private/entrees.md`. The generator also retains the smaller prototype exports.
 - `tool/generate_openrecipes_pilot.py` creates a review-only candidate queue
   from the local OpenRecipes JSONL dump; it does not add recipes to the app.
 - `tool/openrecipes-pilot-review.json` contains the first 20 pilot candidates,

@@ -11,25 +11,27 @@ void main() {
   late String catalogJson;
 
   setUpAll(() async {
-    catalogJson =
-        await rootBundle.loadString('data/entree_shopping_prototype_30.json');
+    catalogJson = await rootBundle.loadString('data/entree_catalog.json');
   });
 
-  test('parses the 30-entry pilot and retains review details', () {
+  test('parses the full 300-entry catalog and retains review details', () {
     final meals = parseEntreeShoppingPrototype(catalogJson);
 
-    expect(meals, hasLength(30));
-    expect(meals.map((meal) => meal.id).toSet(), hasLength(30));
+    expect(meals, hasLength(300));
+    expect(meals.map((meal) => meal.id).toSet(), hasLength(300));
     expect(
       meals.where((meal) => meal.entreeDetails!.reviewStatus == 'complete'),
       hasLength(3),
     );
     expect(
       meals.where((meal) => meal.entreeDetails!.reviewStatus == 'needs review'),
-      hasLength(27),
+      hasLength(297),
     );
     expect(meals.first.entreeDetails!.country, 'United States');
-    expect(meals.last.entreeDetails!.country, 'Barbados');
+    expect(meals.last.entreeDetails!.country, 'Fiji');
+    expect(meals[30].id, 'guide:entree:011-1');
+    expect(meals[49].id, 'guide:entree:017-2');
+    expect(meals.last.id, 'guide:entree:100-3');
     expect(meals.first.entreeDetails!.reviewNote, isNull);
     expect(meals[3].entreeDetails!.reviewNote, isNotEmpty);
   });
@@ -60,7 +62,7 @@ void main() {
 
   test('rejects a prototype with an incorrect entry count', () {
     final decoded = jsonDecode(catalogJson) as Map<String, dynamic>;
-    decoded['entreeCount'] = 29;
+    decoded['entreeCount'] = 299;
 
     expect(
       () => parseEntreeShoppingPrototype(jsonEncode(decoded)),

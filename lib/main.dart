@@ -8,6 +8,10 @@ import 'entree_catalog.dart';
 import 'meal.dart';
 import 'meal_database.dart';
 import 'sauce_catalog.dart';
+import 'side_catalog.dart';
+
+const _defaultServingsPreferenceKey = 'default_servings_v1';
+const _initialDefaultServings = 4;
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -16,7 +20,8 @@ Future<void> main() async {
   final sauceCatalogJson =
       await rootBundle.loadString('data/sauce_catalog.json');
   final entreeCatalogJson =
-      await rootBundle.loadString('data/entree_shopping_prototype_30.json');
+      await rootBundle.loadString('data/entree_catalog.json');
+  final sideCatalogJson = await rootBundle.loadString('data/side_catalog.json');
   final entreeMeals = parseEntreeShoppingPrototype(entreeCatalogJson);
   final database = await MealPlannerDatabase.open(
     catalogSeeds: [...sampleMeals, ...entreeMeals],
@@ -26,6 +31,7 @@ Future<void> main() async {
     MealPlannerApp(
       database: database,
       sauceCatalog: parseSauceCatalog(sauceCatalogJson),
+      sideCatalog: parseSideCatalog(sideCatalogJson),
     ),
   );
 }
@@ -34,11 +40,13 @@ class MealPlannerApp extends StatelessWidget {
   const MealPlannerApp({
     required this.database,
     required this.sauceCatalog,
+    this.sideCatalog = const [],
     super.key,
   });
 
   final MealPlannerDatabase database;
   final List<CountrySauce> sauceCatalog;
+  final List<CountrySide> sideCatalog;
 
   @override
   Widget build(BuildContext context) {
@@ -62,6 +70,7 @@ class MealPlannerApp extends StatelessWidget {
       home: MealPlannerHome(
         database: database,
         sauceCatalog: sauceCatalog,
+        sideCatalog: sideCatalog,
       ),
     );
   }
@@ -71,11 +80,13 @@ class MealPlannerHome extends StatefulWidget {
   const MealPlannerHome({
     required this.database,
     required this.sauceCatalog,
+    this.sideCatalog = const [],
     super.key,
   });
 
   final MealPlannerDatabase database;
   final List<CountrySauce> sauceCatalog;
+  final List<CountrySide> sideCatalog;
 
   @override
   State<MealPlannerHome> createState() => _MealPlannerHomeState();
@@ -137,6 +148,7 @@ class _MealPlannerHomeState extends State<MealPlannerHome> {
           PlanMealPage(
             database: widget.database,
             sauceCatalog: widget.sauceCatalog,
+            sideCatalog: widget.sideCatalog,
             onMealSaved: _onComposedMealSaved,
           ),
           WeeklyPlannerPage(
@@ -185,129 +197,27 @@ class _MealPlannerHomeState extends State<MealPlannerHome> {
   }
 }
 
-enum _MealPlanningMode { choose, quick, restaurant }
-
-class PlanMealPage extends StatefulWidget {
+class PlanMealPage extends StatelessWidget {
   const PlanMealPage({
     required this.database,
     required this.sauceCatalog,
+    this.sideCatalog = const [],
     required this.onMealSaved,
     super.key,
   });
 
   final MealPlannerDatabase database;
   final List<CountrySauce> sauceCatalog;
+  final List<CountrySide> sideCatalog;
   final ValueChanged<Meal> onMealSaved;
 
   @override
-  State<PlanMealPage> createState() => _PlanMealPageState();
-}
-
-class _PlanMealPageState extends State<PlanMealPage> {
-  _MealPlanningMode _mode = _MealPlanningMode.choose;
-
-  @override
   Widget build(BuildContext context) {
-    return switch (_mode) {
-      _MealPlanningMode.choose => _buildModeChoices(context),
-      _MealPlanningMode.quick => Column(
-          children: [
-            Align(
-              alignment: Alignment.centerLeft,
-              child: TextButton.icon(
-                key: const ValueKey('quick-meal-back-button'),
-                onPressed: () {
-                  setState(() => _mode = _MealPlanningMode.choose);
-                },
-                icon: const Icon(Icons.arrow_back),
-                label: const Text('Back to meal options'),
-              ),
-            ),
-            Expanded(
-              child: MealBuilderPage(
-                database: widget.database,
-                sauceCatalog: widget.sauceCatalog,
-                onMealSaved: widget.onMealSaved,
-              ),
-            ),
-          ],
-        ),
-      _MealPlanningMode.restaurant => _buildRestaurantStyle(context),
-    };
-  }
-
-  Widget _buildModeChoices(BuildContext context) {
-    return ListView(
-      key: const ValueKey('plan-meal-choices'),
-      padding: const EdgeInsets.all(16),
-      children: [
-        Text(
-          'How would you like to plan?',
-          style: Theme.of(context).textTheme.headlineSmall,
-        ),
-        const SizedBox(height: 8),
-        const Text(
-            'Choose a quick custom meal or plan a restaurant-style menu.'),
-        const SizedBox(height: 16),
-        Card(
-          child: ListTile(
-            key: const ValueKey('quick-meal-option'),
-            leading: const Icon(Icons.bolt),
-            title: const Text('Quick meal'),
-            subtitle: const Text(
-              'Choose a sauce, protein, carbohydrate, and optional vegetable.',
-            ),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () {
-              setState(() => _mode = _MealPlanningMode.quick);
-            },
-          ),
-        ),
-        Card(
-          child: ListTile(
-            key: const ValueKey('restaurant-style-option'),
-            leading: const Icon(Icons.restaurant_menu),
-            title: const Text('Restaurant-style menu'),
-            subtitle: const Text(
-              'Plan an entrée with optional appetizers, sides, and sauces.',
-            ),
-            trailing: const Icon(Icons.chevron_right),
-            onTap: () {
-              setState(() => _mode = _MealPlanningMode.restaurant);
-            },
-          ),
-        ),
-      ],
-    );
-  }
-
-  Widget _buildRestaurantStyle(BuildContext context) {
-    return ListView(
-      key: const ValueKey('restaurant-style-intro'),
-      padding: const EdgeInsets.all(16),
-      children: [
-        Align(
-          alignment: Alignment.centerLeft,
-          child: TextButton.icon(
-            key: const ValueKey('restaurant-style-back-button'),
-            onPressed: () {
-              setState(() => _mode = _MealPlanningMode.choose);
-            },
-            icon: const Icon(Icons.arrow_back),
-            label: const Text('Back to meal options'),
-          ),
-        ),
-        Text(
-          'Restaurant-style menu',
-          style: Theme.of(context).textTheme.headlineSmall,
-        ),
-        const SizedBox(height: 8),
-        const Text(
-          'The recipe browser and weekly planner now include a 30-entrée '
-          'prototype. Most entries still need kitchen validation. Planning '
-          'multi-recipe menus with sides and sauces is not available yet.',
-        ),
-      ],
+    return MealBuilderPage(
+      database: database,
+      sauceCatalog: sauceCatalog,
+      sideCatalog: sideCatalog,
+      onMealSaved: onMealSaved,
     );
   }
 }
@@ -381,12 +291,14 @@ class MealBuilderPage extends StatefulWidget {
   const MealBuilderPage({
     required this.database,
     required this.sauceCatalog,
+    this.sideCatalog = const [],
     required this.onMealSaved,
     super.key,
   });
 
   final MealPlannerDatabase database;
   final List<CountrySauce> sauceCatalog;
+  final List<CountrySide> sideCatalog;
   final ValueChanged<Meal> onMealSaved;
 
   @override
@@ -394,7 +306,7 @@ class MealBuilderPage extends StatefulWidget {
 }
 
 class _MealBuilderPageState extends State<MealBuilderPage> {
-  static const _proteins = [
+  static const _entrees = [
     'Chicken',
     'Beef',
     'Pork',
@@ -437,9 +349,10 @@ class _MealBuilderPageState extends State<MealBuilderPage> {
 
   late int _countryNumber;
   late String _sauceId;
-  String _protein = _proteins.first;
+  String _entree = _entrees.first;
   String _carbohydrate = _carbohydrates.first;
   String _vegetable = _vegetables.first;
+  String? _sideId;
   String _day = _days.first;
   MealSlot _slot = MealSlot.dinner;
   bool _isSaving = false;
@@ -465,6 +378,80 @@ class _MealBuilderPageState extends State<MealBuilderPage> {
   CountrySauce get _selectedSauce =>
       widget.sauceCatalog.singleWhere((sauce) => sauce.id == _sauceId);
 
+  CountrySide? get _selectedSide {
+    final sideId = _sideId;
+    if (sideId == null) {
+      return null;
+    }
+    return widget.sideCatalog.singleWhere((side) => side.id == sideId);
+  }
+
+  Future<void> _chooseSauce() async {
+    var query = '';
+    final sauce = await showDialog<CountrySauce>(
+      context: context,
+      builder: (context) => StatefulBuilder(
+        builder: (context, setDialogState) {
+          final normalizedQuery = query.trim().toLowerCase();
+          final matches = widget.sauceCatalog.where((sauce) {
+            return sauce.name.toLowerCase().contains(normalizedQuery) ||
+                sauce.country.toLowerCase().contains(normalizedQuery);
+          }).toList(growable: false);
+
+          return AlertDialog(
+            title: const Text('Choose a sauce'),
+            content: SizedBox(
+              width: 420,
+              height: 380,
+              child: Column(
+                children: [
+                  TextField(
+                    key: const ValueKey('builder-sauce-search'),
+                    autofocus: true,
+                    decoration: const InputDecoration(
+                      labelText: 'Search sauces or countries',
+                      prefixIcon: Icon(Icons.search),
+                      border: OutlineInputBorder(),
+                    ),
+                    onChanged: (value) {
+                      setDialogState(() => query = value);
+                    },
+                  ),
+                  const SizedBox(height: 12),
+                  Expanded(
+                    child: matches.isEmpty
+                        ? const Center(child: Text('No matching sauces.'))
+                        : ListView.builder(
+                            itemCount: matches.length,
+                            itemBuilder: (context, index) {
+                              final match = matches[index];
+                              return ListTile(
+                                key: ValueKey(
+                                  'builder-sauce-result-${match.id}',
+                                ),
+                                title: Text(match.name),
+                                subtitle: Text(match.country),
+                                onTap: () => Navigator.pop(context, match),
+                              );
+                            },
+                          ),
+                  ),
+                ],
+              ),
+            ),
+          );
+        },
+      ),
+    );
+
+    if (sauce != null && mounted) {
+      setState(() {
+        _countryNumber = sauce.countryNumber;
+        _sauceId = sauce.id;
+      });
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     if (widget.sauceCatalog.isEmpty) {
@@ -481,8 +468,9 @@ class _MealBuilderPageState extends State<MealBuilderPage> {
         ),
         const SizedBox(height: 8),
         const Text(
-          'Choose a country-inspired sauce, protein, carbohydrate, and '
-          'optional vegetable, then add your combination to the week.',
+          'Build a custom meal with a country-inspired sauce, entrée, and '
+          'carb. Add an optional vegetable and choose where it goes in your '
+          'week.',
         ),
         const SizedBox(height: 12),
         const Card(
@@ -519,20 +507,22 @@ class _MealBuilderPageState extends State<MealBuilderPage> {
           },
         ),
         const SizedBox(height: 12),
-        DropdownButtonFormField<String>(
-          key: ValueKey('builder-sauce-dropdown-$_countryNumber'),
-          initialValue: _sauceId,
-          decoration: const InputDecoration(
-            labelText: 'Sauce',
-            border: OutlineInputBorder(),
+        Semantics(
+          button: true,
+          label: 'Sauce: ${_selectedSauce.name}',
+          child: InkWell(
+            key: ValueKey('builder-sauce-dropdown-$_countryNumber'),
+            borderRadius: BorderRadius.circular(4),
+            onTap: _chooseSauce,
+            child: InputDecorator(
+              decoration: const InputDecoration(
+                labelText: 'Sauce',
+                suffixIcon: Icon(Icons.search),
+                border: OutlineInputBorder(),
+              ),
+              child: Text(_selectedSauce.name),
+            ),
           ),
-          items: [
-            for (final sauce in _selectedCountrySauces)
-              DropdownMenuItem(value: sauce.id, child: Text(sauce.name)),
-          ],
-          onChanged: (value) {
-            if (value != null) setState(() => _sauceId = value);
-          },
         ),
         const SizedBox(height: 8),
         Card(
@@ -543,16 +533,16 @@ class _MealBuilderPageState extends State<MealBuilderPage> {
         ),
         const SizedBox(height: 12),
         _buildDropdown<String>(
-          key: const ValueKey('builder-protein-dropdown'),
-          label: 'Protein',
-          value: _protein,
-          options: _proteins,
-          onChanged: (value) => setState(() => _protein = value),
+          key: const ValueKey('builder-entree-dropdown'),
+          label: 'Entrée',
+          value: _entree,
+          options: _entrees,
+          onChanged: (value) => setState(() => _entree = value),
         ),
         const SizedBox(height: 12),
         _buildDropdown<String>(
           key: const ValueKey('builder-carbohydrate-dropdown'),
-          label: 'Carbohydrate',
+          label: 'Carb',
           value: _carbohydrate,
           options: _carbohydrates,
           onChanged: (value) => setState(() => _carbohydrate = value),
@@ -565,6 +555,48 @@ class _MealBuilderPageState extends State<MealBuilderPage> {
           options: _vegetables,
           onChanged: (value) => setState(() => _vegetable = value),
         ),
+        const SizedBox(height: 12),
+        if (widget.sideCatalog.isEmpty)
+          const Card(
+            child: Padding(
+              padding: EdgeInsets.all(12),
+              child: Text(
+                'Side and appetizer choices will appear when their catalog '
+                'is added.',
+              ),
+            ),
+          )
+        else ...[
+          DropdownButtonFormField<String?>(
+            key: const ValueKey('builder-side-dropdown'),
+            initialValue: _sideId,
+            decoration: const InputDecoration(
+              labelText: 'Side or appetizer (optional)',
+              border: OutlineInputBorder(),
+            ),
+            items: [
+              const DropdownMenuItem<String?>(
+                value: null,
+                child: Text('No side or appetizer'),
+              ),
+              for (final side in widget.sideCatalog)
+                DropdownMenuItem(
+                  value: side.id,
+                  child: Text('${side.country} · ${side.name}'),
+                ),
+            ],
+            onChanged: (value) => setState(() => _sideId = value),
+          ),
+          if (_selectedSide case final side?) ...[
+            const SizedBox(height: 8),
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(12),
+                child: Text(side.description),
+              ),
+            ),
+          ],
+        ],
         const SizedBox(height: 12),
         _buildDropdown<String>(
           key: const ValueKey('builder-day-dropdown'),
@@ -666,16 +698,27 @@ class _MealBuilderPageState extends State<MealBuilderPage> {
       sauceId: _selectedSauce.id,
       sauceName: _selectedSauce.name,
       sauceDescription: _selectedSauce.description,
-      protein: _protein.toLowerCase(),
+      protein: _entree.toLowerCase(),
       carbohydrate: _carbohydrate.toLowerCase(),
       vegetable: selectedVegetable,
+      sideCountryNumber: _selectedSide?.countryNumber,
+      sideCountry: _selectedSide?.country,
+      sideId: _selectedSide?.id,
+      sideName: _selectedSide?.name,
+      sideDescription: _selectedSide?.description,
     );
     try {
+      final preferences = await SharedPreferences.getInstance();
+      final savedDefaultServings =
+          preferences.getInt(_defaultServingsPreferenceKey) ??
+              _initialDefaultServings;
       final meal = await widget.database.saveComposedMeal(
         composition: composition,
         day: _day,
         slot: _slot.name,
-        servings: 1,
+        servings: savedDefaultServings > 0
+            ? savedDefaultServings
+            : _initialDefaultServings,
       );
       if (mounted) {
         setState(() => _isSaving = false);
@@ -887,15 +930,31 @@ class _WeeklyPlannerPageState extends State<WeeklyPlannerPage> {
   ];
 
   static const String _weeklyPlanKey = 'weekly_plan_v1';
-
   final Map<String, Map<MealSlot, PlannedMeal>> _plan = {};
+  late final TextEditingController _defaultServingsController;
+  late final FocusNode _defaultServingsFocusNode;
+  int _defaultServings = _initialDefaultServings;
   bool _isLoading = true;
   Object? _loadError;
 
   @override
   void initState() {
     super.initState();
+    _defaultServingsController = TextEditingController(
+      text: '$_initialDefaultServings',
+    );
+    _defaultServingsFocusNode = FocusNode()
+      ..addListener(_onDefaultServingsFocusChanged);
     _loadPlan();
+  }
+
+  @override
+  void dispose() {
+    _defaultServingsController.dispose();
+    _defaultServingsFocusNode
+      ..removeListener(_onDefaultServingsFocusChanged)
+      ..dispose();
+    super.dispose();
   }
 
   @override
@@ -931,6 +990,43 @@ class _WeeklyPlannerPageState extends State<WeeklyPlannerPage> {
           ),
         ),
         Card(
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Row(
+              children: [
+                const Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text('Default servings for new meals'),
+                      SizedBox(height: 4),
+                      Text('You can adjust servings for each meal anytime.'),
+                    ],
+                  ),
+                ),
+                SizedBox(
+                  width: 76,
+                  child: TextField(
+                    key: const ValueKey('default-servings-field'),
+                    controller: _defaultServingsController,
+                    focusNode: _defaultServingsFocusNode,
+                    keyboardType: TextInputType.number,
+                    textAlign: TextAlign.center,
+                    inputFormatters: [
+                      FilteringTextInputFormatter.digitsOnly,
+                    ],
+                    decoration: const InputDecoration(
+                      labelText: 'Servings',
+                      border: OutlineInputBorder(),
+                    ),
+                    onSubmitted: _commitDefaultServings,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+        Card(
           child: ListTile(
             leading: const Icon(Icons.shopping_cart_outlined),
             title: const Text('Shopping list'),
@@ -948,10 +1044,13 @@ class _WeeklyPlannerPageState extends State<WeeklyPlannerPage> {
   Future<void> _loadPlan() async {
     try {
       final mealsById = {for (final meal in widget.meals) meal.id: meal};
+      final prefs = await SharedPreferences.getInstance();
+      final savedDefaultServings =
+          prefs.getInt(_defaultServingsPreferenceKey) ??
+              _initialDefaultServings;
       var plannedRows = await widget.database.getPlannedMeals();
 
       if (plannedRows.isEmpty) {
-        final prefs = await SharedPreferences.getInstance();
         final rawPlan = prefs.getString(_weeklyPlanKey);
         if (rawPlan != null) {
           final decoded = jsonDecode(rawPlan);
@@ -1016,6 +1115,10 @@ class _WeeklyPlannerPageState extends State<WeeklyPlannerPage> {
         setState(() {
           _plan.clear();
           _plan.addAll(loadedPlan);
+          _defaultServings = savedDefaultServings > 0
+              ? savedDefaultServings
+              : _initialDefaultServings;
+          _defaultServingsController.text = '$_defaultServings';
           _isLoading = false;
         });
       }
@@ -1025,6 +1128,46 @@ class _WeeklyPlannerPageState extends State<WeeklyPlannerPage> {
           _loadError = error;
           _isLoading = false;
         });
+      }
+    }
+  }
+
+  void _onDefaultServingsFocusChanged() {
+    if (!_defaultServingsFocusNode.hasFocus) {
+      _commitDefaultServings(_defaultServingsController.text);
+    }
+  }
+
+  Future<void> _commitDefaultServings(String value) async {
+    final servings = int.tryParse(value);
+    if (servings == null || servings < 1) {
+      _defaultServingsController.text = '$_defaultServings';
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Enter a whole number above zero.')),
+      );
+      return;
+    }
+    if (servings == _defaultServings) {
+      return;
+    }
+
+    setState(() {
+      _defaultServings = servings;
+    });
+    try {
+      final prefs = await SharedPreferences.getInstance();
+      final saved = await prefs.setInt(_defaultServingsPreferenceKey, servings);
+      if (!saved && mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Could not save the default servings.')),
+        );
+      }
+    } catch (error) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+              content: Text('Could not save the default servings: $error')),
+        );
       }
     }
   }
@@ -1109,7 +1252,16 @@ class _WeeklyPlannerPageState extends State<WeeklyPlannerPage> {
                           : null,
                       icon: const Icon(Icons.remove_circle_outline),
                     ),
-                    Text('${plannedMeal.servings}'),
+                    SizedBox(
+                      width: 56,
+                      child: ServingCountField(
+                        key: ValueKey('${day}_${slot.name}_servings'),
+                        servings: plannedMeal.servings,
+                        tooltip: 'Set ${slot.label} servings for $day',
+                        onChanged: (servings) =>
+                            _setServings(day, slot, servings),
+                      ),
+                    ),
                     IconButton(
                       tooltip: 'Increase ${slot.label} servings for $day',
                       visualDensity: VisualDensity.compact,
@@ -1227,13 +1379,13 @@ class _WeeklyPlannerPageState extends State<WeeklyPlannerPage> {
         day: day,
         slot: slot.name,
         mealId: selectedMeal.id,
-        servings: selectedMeal.servings,
+        servings: _defaultServings,
       );
       if (mounted) {
         setState(() {
           (_plan[day] ??= {})[slot] = PlannedMeal(
             meal: selectedMeal,
-            servings: selectedMeal.servings,
+            servings: _defaultServings,
           );
         });
       }
@@ -1269,10 +1421,10 @@ class _WeeklyPlannerPageState extends State<WeeklyPlannerPage> {
     );
   }
 
-  Future<void> _setServings(String day, MealSlot slot, int servings) async {
+  Future<bool> _setServings(String day, MealSlot slot, int servings) async {
     final plannedMeal = _plan[day]?[slot];
     if (plannedMeal == null) {
-      return;
+      return false;
     }
 
     try {
@@ -1290,8 +1442,10 @@ class _WeeklyPlannerPageState extends State<WeeklyPlannerPage> {
           );
         });
       }
+      return true;
     } catch (error) {
       _showDatabaseError(error);
+      return false;
     }
   }
 
@@ -1386,6 +1540,100 @@ class ScaledIngredientsSheet extends StatelessWidget {
   }
 }
 
+class ServingCountField extends StatefulWidget {
+  const ServingCountField({
+    required this.servings,
+    required this.tooltip,
+    required this.onChanged,
+    super.key,
+  });
+
+  final int servings;
+  final String tooltip;
+  final Future<bool> Function(int servings) onChanged;
+
+  @override
+  State<ServingCountField> createState() => _ServingCountFieldState();
+}
+
+class _ServingCountFieldState extends State<ServingCountField> {
+  late final TextEditingController _controller;
+  late final FocusNode _focusNode;
+  int? _pendingValue;
+
+  @override
+  void initState() {
+    super.initState();
+    _controller = TextEditingController(text: '${widget.servings}');
+    _focusNode = FocusNode()..addListener(_onFocusChanged);
+  }
+
+  @override
+  void didUpdateWidget(covariant ServingCountField oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.servings != oldWidget.servings && !_focusNode.hasFocus) {
+      _controller.text = '${widget.servings}';
+    }
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    _focusNode
+      ..removeListener(_onFocusChanged)
+      ..dispose();
+    super.dispose();
+  }
+
+  void _onFocusChanged() {
+    if (!_focusNode.hasFocus) {
+      _commit(_controller.text);
+    }
+  }
+
+  Future<void> _commit(String value) async {
+    final servings = int.tryParse(value);
+    if (servings == null || servings < 1) {
+      _controller.text = '${widget.servings}';
+      return;
+    }
+    if (servings == widget.servings || _pendingValue == servings) {
+      return;
+    }
+
+    _pendingValue = servings;
+    final saved = await widget.onChanged(servings);
+    _pendingValue = null;
+    if (!mounted || !saved) {
+      if (mounted) {
+        _controller.text = '${widget.servings}';
+      }
+      return;
+    }
+    _controller.text = '$servings';
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Tooltip(
+      message: widget.tooltip,
+      child: TextField(
+        controller: _controller,
+        focusNode: _focusNode,
+        keyboardType: TextInputType.number,
+        textAlign: TextAlign.center,
+        inputFormatters: [FilteringTextInputFormatter.digitsOnly],
+        decoration: const InputDecoration(
+          border: OutlineInputBorder(),
+          isDense: true,
+          contentPadding: EdgeInsets.symmetric(vertical: 8, horizontal: 4),
+        ),
+        onSubmitted: _commit,
+      ),
+    );
+  }
+}
+
 class ShoppingListSheet extends StatelessWidget {
   const ShoppingListSheet({
     required this.items,
@@ -1407,9 +1655,20 @@ class ShoppingListSheet extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(
-              'Shopping list',
-              style: Theme.of(context).textTheme.headlineSmall,
+            Row(
+              children: [
+                IconButton(
+                  tooltip: 'Back to weekly plan',
+                  onPressed: () => Navigator.pop(context),
+                  icon: const Icon(Icons.arrow_back),
+                ),
+                Expanded(
+                  child: Text(
+                    'Shopping list',
+                    style: Theme.of(context).textTheme.headlineSmall,
+                  ),
+                ),
+              ],
             ),
             const SizedBox(height: 8),
             if (items.isEmpty)

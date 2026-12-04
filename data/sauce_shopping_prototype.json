@@ -1,0 +1,4822 @@
+{
+  "schemaVersion": 1,
+  "source": "sauces.md",
+  "countryCount": 17,
+  "sauceCount": 50,
+  "countries": [
+    {
+      "number": 1,
+      "name": "United States",
+      "sauces": [
+        {
+          "id": "001-1",
+          "name": "Barbecue Sauce (BBQ Sauce)",
+          "description": "A diverse family of sweet, tangy, and smoky sauces used for basting and dipping smoked and grilled meats. Key styles include Kansas City (tomato, molasses, brown sugar, and cider vinegar), Carolina Gold (yellow mustard, vinegar, brown sugar, and spices), and Texas style (beef drippings, tomato puree, black pepper, and chili powder).",
+          "batchYield": "3 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 3,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cups tomato ketchup",
+            "1/2 cup unsulfured molasses",
+            "1/2 cup packed brown sugar",
+            "1/3 cup apple cider vinegar",
+            "2 tbsp Worcestershire sauce",
+            "1 tbsp yellow mustard",
+            "1 tbsp smoked paprika",
+            "1 tsp garlic powder",
+            "1 tsp onion powder",
+            "1/2 tsp ground cayenne",
+            "1/4 tsp fine sea salt",
+            "1/2 tsp ground black pepper"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cups tomato ketchup",
+              "name": "tomato ketchup",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup unsulfured molasses",
+              "name": "unsulfured molasses",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup packed brown sugar",
+              "name": "packed brown sugar",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/3 cup apple cider vinegar",
+              "name": "apple cider vinegar",
+              "quantity": 0.3333333333333333,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp Worcestershire sauce",
+              "name": "Worcestershire sauce",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp yellow mustard",
+              "name": "yellow mustard",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp smoked paprika",
+              "name": "smoked paprika",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp garlic powder",
+              "name": "garlic powder",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp onion powder",
+              "name": "onion powder",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground cayenne",
+              "name": "ground cayenne",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Whisk all ingredients in a saucepan over medium heat. When the sauce begins to bubble, reduce the heat and simmer gently, stirring along the bottom, until it lightly coats a spoon, about 15 to 20 minutes.",
+            "Measure the finished sauce after it cools and record the actual batch yield. Reserve a clean portion for serving before any basting."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean container. Discard sauce that has touched raw meat or a brush used on raw meat.",
+          "sources": "[AmazingRibs, Kansas City BBQ Sauce](https://amazingribs.com/tested-recipes/barbecue-sauce-recipes/kc-classic-bbq-sauce-recipe/) — Kansas City tomato, molasses, and vinegar profile.",
+          "review": "needs review — This draft covers Kansas City style. Test reduction, sweetness, and finished volume."
+        },
+        {
+          "id": "001-2",
+          "name": "Buffalo Sauce",
+          "description": "A tangy, fiery emulsified sauce created in Buffalo, New York, made by blending cayenne pepper hot sauce (traditionally Frank's RedHot) with melted unsalted butter and a dash of Worcestershire sauce or garlic powder. Ubiquitously tossed over crispy fried chicken wings.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup cayenne pepper hot sauce",
+            "1/2 cup unsalted butter",
+            "1 tbsp Worcestershire sauce",
+            "1 tsp garlic powder",
+            "1/2 tsp ground black pepper"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup cayenne pepper hot sauce",
+              "name": "cayenne pepper hot sauce",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp Worcestershire sauce",
+              "name": "Worcestershire sauce",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp garlic powder",
+              "name": "garlic powder",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Warm the hot sauce with Worcestershire, garlic powder, and pepper over low heat.",
+            "Remove from the heat and whisk in the butter a few pieces at a time until smooth. Serve warm or transfer to a clean container for refrigeration."
+          ],
+          "foodSafety": "Refrigerate leftovers promptly. Reserve a clean portion before using any sauce on raw poultry.",
+          "sources": "[Frank’s RedHot, Original Buffalo Chicken Wings](https://www.franksredhot.com/en-au/recipes/franks-redhot-original-buffalo-chicken-wings) — cayenne hot sauce and butter pairing.",
+          "review": "needs review — Test emulsion stability and finished volume. The hot sauce supplies the salt."
+        },
+        {
+          "id": "001-3",
+          "name": "Ranch Dressing & Dip",
+          "description": "America's most popular dressing and dipping sauce, invented by Steve Henson in the 1950s at Hidden Valley Ranch. Made from buttermilk, mayonnaise or sour cream, minced garlic, onion, mustard, and fresh herbs (dill, parsley, and chives).",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup commercial mayonnaise",
+            "1/2 cup buttermilk",
+            "1/2 cup sour cream",
+            "1 tbsp minced fresh dill",
+            "1 tbsp minced fresh parsley",
+            "1 tsp minced fresh chives",
+            "1 tsp garlic powder",
+            "1 tsp onion powder",
+            "1/2 tsp ground mustard powder",
+            "1 tbsp lemon juice",
+            "1/4 tsp fine sea salt",
+            "1/4 tsp ground black pepper"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup commercial mayonnaise",
+              "name": "commercial mayonnaise",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup buttermilk",
+              "name": "buttermilk",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup sour cream",
+              "name": "sour cream",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp minced fresh dill",
+              "name": "minced fresh dill",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp minced fresh parsley",
+              "name": "minced fresh parsley",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp minced fresh chives",
+              "name": "minced fresh chives",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp garlic powder",
+              "name": "garlic powder",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp onion powder",
+              "name": "onion powder",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground mustard powder",
+              "name": "ground mustard powder",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp lemon juice",
+              "name": "lemon juice",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Whisk mayonnaise, buttermilk, sour cream, and lemon juice until smooth. Stir in the herbs, seasonings, salt, and pepper.",
+            "Cover and refrigerate for 30 minutes to let the flavors develop. Stir and measure the finished batch before serving."
+          ],
+          "foodSafety": "Keep at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Hidden Valley, Homemade Buttermilk Ranch](https://www.hiddenvalley.com/recipe/homemade-restaurant-style-buttermilk-ranch/) — buttermilk ranch dressing format; the fresh-herb mix is a prototype adaptation.",
+          "review": "needs review — Test consistency, seasoning, and chilled yield."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Mexico",
+      "sauces": [
+        {
+          "id": "002-1",
+          "name": "Mole Poblano",
+          "description": "A legendary, complex, and velvety sauce originating in Puebla, made by grinding dozens of ingredients including dried chiles (ancho, pasilla, mulato), Mexican dark chocolate, roasted seeds, nuts, raisins, plantains, cloves, and cinnamon. Traditionally paired with turkey or chicken.",
+          "batchYield": "6 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 6,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "4 dried mulato chiles",
+            "4 dried ancho chiles",
+            "3 dried pasilla chiles",
+            "1/4 cup sesame seeds",
+            "1/4 cup unsalted almonds",
+            "2 tbsp pumpkin seeds",
+            "2 oz Mexican chocolate",
+            "1/4 cup raisins",
+            "1/2 ripe plantain",
+            "2 plum tomatoes",
+            "1 yellow onion",
+            "4 garlic cloves",
+            "1 tsp ground cinnamon",
+            "1/4 tsp ground cloves",
+            "6 cups unsalted chicken stock",
+            "2 tbsp lard",
+            "1 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "4 dried mulato chiles",
+              "name": "dried mulato chiles",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 dried ancho chiles",
+              "name": "dried ancho chiles",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 dried pasilla chiles",
+              "name": "dried pasilla chiles",
+              "quantity": 3,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup sesame seeds",
+              "name": "sesame seeds",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup unsalted almonds",
+              "name": "unsalted almonds",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp pumpkin seeds",
+              "name": "pumpkin seeds",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 oz Mexican chocolate",
+              "name": "Mexican chocolate",
+              "quantity": 2,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup raisins",
+              "name": "raisins",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 ripe plantain",
+              "name": "ripe plantain",
+              "quantity": 0.5,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 plum tomatoes",
+              "name": "plum tomatoes",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 yellow onion",
+              "name": "yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground cinnamon",
+              "name": "ground cinnamon",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground cloves",
+              "name": "ground cloves",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 cups unsalted chicken stock",
+              "name": "unsalted chicken stock",
+              "quantity": 6,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp lard",
+              "name": "lard",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Stem and seed the chiles, toast briefly, and soften in 2 cups hot stock. Brown plantain, onion, and garlic in lard and toast seeds and nuts separately.",
+            "Blend with tomatoes, raisins, spices, and stock in batches. Simmer with chocolate and salt until smooth and spoonable, stirring regularly."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.rickbayless.com/recipe/beginners-mole/) — Poblano-style combination of dried chiles, seeds, and chocolate; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check chile weight, thickness, and reduction."
+        },
+        {
+          "id": "002-2",
+          "name": "Salsa Verde",
+          "description": "A vibrant, tangy sauce made from husked, roasted or boiled tomatillos blended with serrano or jalapeño chiles, white onion, fresh cilantro, garlic, and lime juice. Served with enchiladas suizas, tacos, and chilaquiles.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 lb tomatillos, husked",
+            "2 serrano chiles",
+            "1/2 white onion",
+            "2 garlic cloves",
+            "1/2 cup chopped cilantro",
+            "1 tbsp lime juice",
+            "1 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 lb tomatillos, husked",
+              "name": "tomatillos",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 serrano chiles",
+              "name": "serrano chiles",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 white onion",
+              "name": "white onion",
+              "quantity": 0.5,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup chopped cilantro",
+              "name": "chopped cilantro",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Broil tomatillos, chiles, onion, and garlic until softened and spotted with char. Cool briefly, then pulse with cilantro, lime, and salt."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.rickbayless.com/recipe/roasted-tomatillo-salsa/) — roasted tomatillo salsa method; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check acidity, chile heat, and finished volume."
+        },
+        {
+          "id": "002-3",
+          "name": "Guacamole / Pico de Gallo",
+          "description": "Quintessential fresh Mexican salsas. Guacamole is a rich, creamy sauce made of mashed ripe avocados, lime juice, diced white onions, cilantro, and serrano chiles; Pico de Gallo is its bright, uncooked chunky counterpart featuring diced tomatoes, onions, chiles, and cilantro.",
+          "variants": [
+            {
+              "id": "002-3:guacamole",
+              "name": "Guacamole",
+              "batchYield": "2 cups (estimated)",
+              "shoppingBatchYield": {
+                "quantity": 2,
+                "unit": "cup",
+                "estimated": true
+              },
+              "ingredients": [
+                "3 ripe avocados",
+                "1 tbsp lime juice",
+                "1/4 cup diced white onion",
+                "1 serrano chile, minced",
+                "1/4 cup chopped cilantro",
+                "1/2 tsp fine sea salt"
+              ],
+              "shoppingIngredients": [
+                {
+                  "sourceText": "3 ripe avocados",
+                  "name": "ripe avocados",
+                  "quantity": 3,
+                  "unit": "count",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1 tbsp lime juice",
+                  "name": "lime juice",
+                  "quantity": 1,
+                  "unit": "tbsp",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1/4 cup diced white onion",
+                  "name": "diced white onion",
+                  "quantity": 0.25,
+                  "unit": "cup",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1 serrano chile, minced",
+                  "name": "serrano chile",
+                  "quantity": 1,
+                  "unit": "count",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1/4 cup chopped cilantro",
+                  "name": "chopped cilantro",
+                  "quantity": 0.25,
+                  "unit": "cup",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1/2 tsp fine sea salt",
+                  "name": "fine sea salt",
+                  "quantity": 0.5,
+                  "unit": "tsp",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                }
+              ],
+              "instructions": [
+                "Mash avocado with lime and salt. Fold in onion, chile, and cilantro and serve chilled."
+              ],
+              "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+              "sources": "[Dish reference](https://www.rickbayless.com/recipe/a-master-class-in-guacamoles/) — avocado mash and fresh seasoning context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+              "review": "needs review — Measure avocado yield. This is a separate batch from pico de gallo."
+            },
+            {
+              "id": "002-3:pico-de-gallo",
+              "name": "Pico de Gallo",
+              "batchYield": "2 cups (estimated)",
+              "shoppingBatchYield": {
+                "quantity": 2,
+                "unit": "cup",
+                "estimated": true
+              },
+              "ingredients": [
+                "3 ripe plum tomatoes, diced",
+                "1/2 white onion, diced",
+                "1 jalapeño, minced",
+                "1/4 cup chopped cilantro",
+                "1 tbsp lime juice",
+                "1/2 tsp fine sea salt"
+              ],
+              "shoppingIngredients": [
+                {
+                  "sourceText": "3 ripe plum tomatoes, diced",
+                  "name": "ripe plum tomatoes",
+                  "quantity": 3,
+                  "unit": "count",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1/2 white onion, diced",
+                  "name": "white onion",
+                  "quantity": 0.5,
+                  "unit": "count",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1 jalapeño, minced",
+                  "name": "jalapeño",
+                  "quantity": 1,
+                  "unit": "count",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1/4 cup chopped cilantro",
+                  "name": "chopped cilantro",
+                  "quantity": 0.25,
+                  "unit": "cup",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1 tbsp lime juice",
+                  "name": "lime juice",
+                  "quantity": 1,
+                  "unit": "tbsp",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                },
+                {
+                  "sourceText": "1/2 tsp fine sea salt",
+                  "name": "fine sea salt",
+                  "quantity": 0.5,
+                  "unit": "tsp",
+                  "kind": "food",
+                  "optional": false,
+                  "scaleWithServings": true
+                }
+              ],
+              "instructions": [
+                "Mix tomato, onion, and chile with cilantro, lime, and salt. Chill briefly and stir before serving."
+              ],
+              "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+              "sources": "[Dish reference](https://www.rickbayless.com/recipe/chopped-tomato-salsa-aka-pico-de-gallo/) — fresh chopped tomato salsa; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+              "review": "needs review — Measure drained and undrained yield before selecting a serving convention."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Canada",
+      "sauces": [
+        {
+          "id": "003-1",
+          "name": "Poutine Gravy (Sauce Brune)",
+          "description": "A rich, savory brown sauce made from a roux of butter and flour, simmered with beef stock, chicken broth (or a combination of both), cracked black pepper, and Worcestershire sauce. Poured piping hot over crispy french fries and fresh white cheddar cheese curds.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 tbsp unsalted butter",
+            "2 tbsp all-purpose flour",
+            "1 cup unsalted beef stock",
+            "1 cup unsalted chicken stock",
+            "1 tbsp Worcestershire sauce",
+            "1/2 tsp ground black pepper",
+            "1/2 tsp garlic powder",
+            "1/4 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp all-purpose flour",
+              "name": "all-purpose flour",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup unsalted beef stock",
+              "name": "unsalted beef stock",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup unsalted chicken stock",
+              "name": "unsalted chicken stock",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp Worcestershire sauce",
+              "name": "Worcestershire sauce",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp garlic powder",
+              "name": "garlic powder",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Cook flour in melted butter until lightly browned. Gradually whisk in the stocks, Worcestershire, pepper, garlic, and salt and simmer until spoonable."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.ricardocuisine.com/en/recipes/4858-poutine-with-homemade-gravy) — Québécois poutine gravy context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Test roux and stock reduction."
+        },
+        {
+          "id": "003-2",
+          "name": "Donair Sauce",
+          "description": "The signature condiment of Halifax, Nova Scotia, created by Greek-Canadian restaurateur Peter Gamoulakos in the 1970s. A sweet, garlicky white sauce made by whisking sweetened condensed or evaporated milk, granulated sugar, garlic powder, and white vinegar.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 can sweetened condensed milk, 300 mL",
+            "1/4 cup white vinegar",
+            "1 tsp garlic powder"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 can sweetened condensed milk, 300 mL",
+              "name": "can sweetened condensed milk",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup white vinegar",
+              "name": "white vinegar",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp garlic powder",
+              "name": "garlic powder",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Whisk garlic powder into condensed milk. Add vinegar and stir just until combined, then chill until thickened."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://ca.ooni.com/blogs/recipes/canadian-donair-sauce) — Halifax-style condensed milk and vinegar sauce; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — This version uses sweetened condensed milk. Confirm thickness and volume."
+        },
+        {
+          "id": "003-3",
+          "name": "Maple Mustard Glaze",
+          "description": "A quintessential Canadian sweet-and-savory sauce combining pure Canadian dark amber maple syrup with coarse grainy Dijon mustard, apple cider vinegar, and fresh thyme. Used for basting roasted salmon, ham, and pork chops.",
+          "batchYield": "3/4 cup (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 0.75,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1/2 cup pure maple syrup",
+            "1/4 cup whole-grain Dijon mustard",
+            "2 tbsp apple cider vinegar",
+            "1 tbsp chopped fresh thyme",
+            "1/2 tsp ground black pepper",
+            "1/8 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1/2 cup pure maple syrup",
+              "name": "pure maple syrup",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup whole-grain Dijon mustard",
+              "name": "whole-grain Dijon mustard",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp apple cider vinegar",
+              "name": "apple cider vinegar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp chopped fresh thyme",
+              "name": "chopped fresh thyme",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/8 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.125,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Whisk all ingredients together and simmer briefly to a light glaze. Cool and reserve a clean portion before basting."
+          ],
+          "foodSafety": "Refrigerate promptly at or below 40°F (4°C). Discard any portion that contacts raw meat.",
+          "sources": "[Dish reference](https://maplefromcanada.ca/recipes/) — Canadian maple glaze context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Confirm reduction and mustard intensity."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Jamaica",
+      "sauces": [
+        {
+          "id": "004-1",
+          "name": "Jerk Sauce & Marinade",
+          "description": "An intensely aromatic, fiery Jamaican seasoning sauce made by pureeing fresh Scotch bonnet peppers, allspice berries (pimento), fresh thyme, scallions, garlic, ginger, brown sugar, soy sauce, and lime juice. Slathered over chicken or pork before slow-smoking over pimento wood.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "3 Scotch bonnet chiles",
+            "6 scallions",
+            "1 yellow onion",
+            "6 garlic cloves",
+            "2 tbsp fresh thyme leaves",
+            "1 tbsp ground allspice",
+            "1 tbsp brown sugar",
+            "2 tbsp soy sauce",
+            "2 tbsp lime juice",
+            "1 tbsp grated ginger",
+            "1 tsp ground cinnamon",
+            "1/2 tsp ground nutmeg",
+            "1/4 cup vegetable oil",
+            "1 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 Scotch bonnet chiles",
+              "name": "Scotch bonnet chiles",
+              "quantity": 3,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 scallions",
+              "name": "scallion",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 yellow onion",
+              "name": "yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 garlic cloves",
+              "name": "garlic",
+              "quantity": 6,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp fresh thyme leaves",
+              "name": "fresh thyme leaves",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp ground allspice",
+              "name": "ground allspice",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp brown sugar",
+              "name": "brown sugar",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp soy sauce",
+              "name": "soy sauce",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp grated ginger",
+              "name": "grated ginger",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground cinnamon",
+              "name": "ground cinnamon",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground nutmeg",
+              "name": "ground nutmeg",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Blend chiles, aromatics, and spices into a coarse paste with soy, lime, oil, and salt. Reserve any table portion before marinating meat."
+          ],
+          "foodSafety": "Refrigerate promptly at or below 40°F (4°C). Discard any portion that contacts raw meat.",
+          "sources": "[Dish reference](https://gracefoods.com/jerk) — Jamaican jerk seasoning context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Test heat before treating the three-chile quantity as settled."
+        },
+        {
+          "id": "004-2",
+          "name": "Pickapeppa Sauce",
+          "description": "Known as \"Jamaican Ketchup,\" this tangy, aged brown sauce has been produced in Manchester, Jamaica since 1921. Made from sweet mangoes, tomatoes, raisins, onions, Scotch bonnet peppers, cane vinegar, and sea salt, aged in oak barrels.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup chopped ripe mango",
+            "1/2 cup tomato purée",
+            "1/4 cup raisins",
+            "1/4 cup chopped yellow onion",
+            "1 Scotch bonnet chile",
+            "1/2 cup cane vinegar",
+            "2 tbsp brown sugar",
+            "1 tsp ground allspice",
+            "1/4 tsp ground cloves",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup chopped ripe mango",
+              "name": "chopped ripe mango",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup tomato purée",
+              "name": "tomato purée",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup raisins",
+              "name": "raisins",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped yellow onion",
+              "name": "chopped yellow onion",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 Scotch bonnet chile",
+              "name": "Scotch bonnet chile",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup cane vinegar",
+              "name": "cane vinegar",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp brown sugar",
+              "name": "brown sugar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground allspice",
+              "name": "ground allspice",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground cloves",
+              "name": "ground cloves",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Simmer the ingredients until the fruit and onion soften. Blend carefully and resume simmering until pourable."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.pickapeppa.com/) — Jamaican branded sauce context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Fresh home approximation. Product aging and proprietary flavor are outside this formula."
+        },
+        {
+          "id": "004-3",
+          "name": "Scotch Bonnet Pepper Sauce",
+          "description": "A staple fiery table sauce found in every Jamaican household, made by simmering sliced Scotch bonnet peppers with vinegar, onions, carrots, garlic, and mustard seed.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "6 Scotch bonnet chiles",
+            "1 cup white vinegar",
+            "1 yellow onion, chopped",
+            "8 oz carrots, chopped",
+            "4 garlic cloves",
+            "1 tbsp yellow mustard seeds",
+            "1/2 cup tap water",
+            "1 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "6 Scotch bonnet chiles",
+              "name": "Scotch bonnet chiles",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup white vinegar",
+              "name": "white vinegar",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 yellow onion, chopped",
+              "name": "yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 oz carrots, chopped",
+              "name": "carrots",
+              "quantity": 8,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp yellow mustard seeds",
+              "name": "yellow mustard seeds",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup tap water",
+              "name": "water",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Gently simmer all ingredients until the carrots soften. Cool briefly and blend to a pourable sauce."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C). This quick pickle is for refrigerated use.",
+          "sources": "[Dish reference](https://jamaicaexperiences.com/blogs/details/article/walk-good-with-a-taste-of-walkerswood) — Jamaican pepper condiment context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Test heat and reduction. Refrigerated condiment."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Cuba",
+      "sauces": [
+        {
+          "id": "005-1",
+          "name": "Mojo Criollo",
+          "description": "The lifeblood of Cuban seasoning, this zesty sauce is made from bitter orange juice (*naranja agria*), copious crushed garlic, cumin, oregano, and hot Spanish olive oil poured over the mixture to release the aromatics. Used as a marinade and table sauce for roast pork (*lechon asado*) and cassava (*yuca con mojo*).",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup sour orange juice",
+            "1/2 cup olive oil",
+            "8 garlic cloves, crushed",
+            "1 tsp ground cumin",
+            "1 tsp dried oregano",
+            "1 tsp fine sea salt",
+            "1/2 tsp ground black pepper"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup sour orange juice",
+              "name": "sour orange juice",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup olive oil",
+              "name": "olive oil",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 garlic cloves, crushed",
+              "name": "garlic",
+              "quantity": 8,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground cumin",
+              "name": "ground cumin",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Whisk garlic, spices, and salt into the orange juice. Slowly whisk in oil and serve or use as a marinade."
+          ],
+          "foodSafety": "Make for immediate use or refrigerate promptly at or below 40°F (4°C). Use refrigerated garlic-in-oil mixtures within 4 days.",
+          "sources": "[Dish reference](https://www.epicurious.com/recipes/food/views/mojo-criollo) — Cuban sour-orange and garlic mojo; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [CDC, Botulism Prevention](https://www.cdc.gov/botulism/prevention/index.html) — refrigerating garlic or herb oils and the four-day limit.",
+          "review": "needs review — Confirm sour-orange acidity. Discard marinade that touches raw meat."
+        },
+        {
+          "id": "005-2",
+          "name": "Salsa Criolla",
+          "description": "A slow-simmered, savory Creole sauce made from a base of sautéed onions, green bell peppers, garlic, crushed tomatoes, dry white cooking wine (*vino seco*), and bay leaves.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 yellow onion, diced",
+            "1 green bell pepper, diced",
+            "4 garlic cloves, minced",
+            "2 cups crushed tomatoes",
+            "1/2 cup dry white wine",
+            "1 dried bay leaf",
+            "2 tbsp olive oil",
+            "1 tsp ground cumin",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 yellow onion, diced",
+              "name": "yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 green bell pepper, diced",
+              "name": "green bell pepper",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 cups crushed tomatoes",
+              "name": "crushed tomatoes",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup dry white wine",
+              "name": "dry white wine",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 dried bay leaf",
+              "name": "dried bay leaf",
+              "quantity": 1,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp olive oil",
+              "name": "olive oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground cumin",
+              "name": "ground cumin",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Soften onion, pepper, and garlic in oil. Add tomatoes, wine, cumin, salt, and bay and simmer until thick, then remove bay."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.cibercuba.com/s/cocinacubana/en/recipes/criolla-sauce) — Cuban tomato, pepper, and onion sauce context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check wine reduction."
+        },
+        {
+          "id": "005-3",
+          "name": "Sofrito Cubano",
+          "description": "The foundational aromatic sauce that underpins Cuban stews and rice dishes, cooked slowly in olive oil with finely minced onions, green bell peppers, garlic, tomato paste, cumin, and oregano.",
+          "batchYield": "1 cup (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 yellow onion, minced",
+            "1 green bell pepper, minced",
+            "6 garlic cloves, minced",
+            "1/2 cup tomato paste",
+            "2 tbsp olive oil",
+            "1 tsp ground cumin",
+            "1 tsp dried oregano",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 yellow onion, minced",
+              "name": "yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 green bell pepper, minced",
+              "name": "green bell pepper",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 6,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup tomato paste",
+              "name": "tomato paste",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp olive oil",
+              "name": "olive oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground cumin",
+              "name": "ground cumin",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Cook onion and pepper slowly in oil until soft. Add garlic, then tomato paste, cumin, oregano, and salt and stir until fragrant and thick."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.cibercuba.com/s/cocinacubana/en/recipes/criolla-sauce) — Cuban aromatic cooking base context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Estimated yield revised to reflect reduction. Check as a concentrated cooking base."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Dominican Republic",
+      "sauces": [
+        {
+          "id": "006-1",
+          "name": "Wasakaka",
+          "description": "A bright, garlicky citrus sauce used primarily for roasted chicken and grilled meats. Made with abundant pressed garlic, sour orange or lime juice, fresh parsley, olive oil, and black pepper, often whisked into a savory emulsion.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "8 garlic cloves, minced",
+            "1/2 cup sour orange juice",
+            "1/4 cup lime juice",
+            "1/2 cup olive oil",
+            "1/4 cup chopped parsley",
+            "1/2 tsp ground black pepper",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "8 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 8,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup sour orange juice",
+              "name": "sour orange juice",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup lime juice",
+              "name": "lime juice",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup olive oil",
+              "name": "olive oil",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped parsley",
+              "name": "chopped parsley",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Whisk garlic, juices, parsley, pepper, and salt. Slowly whisk in the oil and serve."
+          ],
+          "foodSafety": "Make for immediate use or refrigerate promptly at or below 40°F (4°C). Use refrigerated garlic-in-oil mixtures within 4 days.",
+          "sources": "[Dish reference](https://www.cocinadominicana.com/wasakaka-salsa-dominicana) — Dominican garlic and parsley sauce context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [CDC, Botulism Prevention](https://www.cdc.gov/botulism/prevention/index.html) — refrigerating garlic or herb oils and the four-day limit.",
+          "review": "needs review — Check citrus ratio and measure the emulsion."
+        },
+        {
+          "id": "006-2",
+          "name": "Sofrito Dominicano (Sazón)",
+          "description": "A rich green aromatic cooking sauce made by blending cubanelle peppers, sweet chili peppers (*ajíes gustosos*), culantro, onions, garlic, and oregano, forming the bedrock of Dominican stews and beans.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cubanelle peppers, seeded",
+            "4 ají dulce peppers, seeded",
+            "1/2 cup packed culantro leaves",
+            "1 yellow onion",
+            "8 garlic cloves",
+            "1 tbsp dried oregano",
+            "2 tbsp olive oil",
+            "1 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cubanelle peppers, seeded",
+              "name": "cubanelle peppers",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 ají dulce peppers, seeded",
+              "name": "ají dulce peppers",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup packed culantro leaves",
+              "name": "packed culantro leaves",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 yellow onion",
+              "name": "yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "8 garlic cloves",
+              "name": "garlic",
+              "quantity": 8,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp olive oil",
+              "name": "olive oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Roughly chop vegetables and pulse with herbs, oil, and salt to a coarse paste. Portion immediately and refrigerate or freeze."
+          ],
+          "foodSafety": "Make for immediate use or refrigerate promptly at or below 40°F (4°C). Use refrigerated garlic-in-oil mixtures within 4 days.",
+          "sources": "[Dish reference](https://www.cocinadominicana.com/recetas/sazones-condimentos) — Dominican cooking seasoning context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [CDC, Botulism Prevention](https://www.cdc.gov/botulism/prevention/index.html) — refrigerating garlic or herb oils and the four-day limit.",
+          "review": "needs review — Culantro is measured packed rather than by bunch."
+        },
+        {
+          "id": "006-3",
+          "name": "Salsa Golf (Dominican Style)",
+          "description": "A creamy pink dipping sauce blending mayonnaise, ketchup, a splash of Worcestershire sauce, lime juice, and hot pepper sauce, essential for fried plantains (*tostones*) and seafood.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup commercial mayonnaise",
+            "1/2 cup ketchup",
+            "1 tbsp Worcestershire sauce",
+            "1 tbsp lime juice",
+            "1 tsp hot pepper sauce"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup commercial mayonnaise",
+              "name": "commercial mayonnaise",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup ketchup",
+              "name": "ketchup",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp Worcestershire sauce",
+              "name": "Worcestershire sauce",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp hot pepper sauce",
+              "name": "hot pepper sauce",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Whisk ingredients together until uniform. Chill and stir before serving."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.dominicancooking.com/recipes/seasonings-condiments) — Dominican condiment context; this is a project adaptation; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Confirm the local name and check seasoning."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Trinidad and Tobago",
+      "sauces": [
+        {
+          "id": "007-1",
+          "name": "Chadon Beni Sauce (Shadow Beni)",
+          "description": "A vibrant, herbaceous green table sauce made by blending fresh culantro (chadon beni), Scotch bonnet peppers, garlic cloves, lime juice, and sea salt. Ubiquitous alongside street-food staples like bake and shark.",
+          "batchYield": "1 cup (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cups packed culantro leaves",
+            "1 Scotch bonnet chile",
+            "4 garlic cloves",
+            "1/4 cup lime juice",
+            "1/4 cup tap water",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cups packed culantro leaves",
+              "name": "packed culantro leaves",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 Scotch bonnet chile",
+              "name": "Scotch bonnet chile",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup lime juice",
+              "name": "lime juice",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup tap water",
+              "name": "water",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Blend culantro, chile, garlic, lime, water, and salt to a finely chopped sauce. Chill before serving or use immediately."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.foodienationtt.com/single-post/2020/01/10/How-To-Make-Trini-Chadon-Beni-Sauce) — Trinidadian culantro table sauce; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Test packed leaf yield and heat."
+        },
+        {
+          "id": "007-2",
+          "name": "Kuchela",
+          "description": "A fiery, tangy green mango relish and condiment sauce made with grated unripe mangoes dried in the sun, spiced with amchar masala (roasted cumin, coriander, and fennel), mustard oil, garlic, and Scotch bonnet peppers.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cups grated unripe mango",
+            "2 tbsp amchar masala",
+            "3 garlic cloves, minced",
+            "1 Scotch bonnet chile, minced",
+            "1/4 cup food-grade mustard oil",
+            "1 tbsp lime juice",
+            "1 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cups grated unripe mango",
+              "name": "grated unripe mango",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp amchar masala",
+              "name": "amchar masala",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 Scotch bonnet chile, minced",
+              "name": "Scotch bonnet chile",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup food-grade mustard oil",
+              "name": "food-grade mustard oil",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Squeeze liquid from grated mango. Toss with masala, garlic, chile, food-grade oil, lime, and salt. Serve fresh."
+          ],
+          "foodSafety": "Make for immediate use or refrigerate promptly at or below 40°F (4°C). Use refrigerated garlic-in-oil mixtures within 4 days.",
+          "sources": "[Dish reference](https://www.simplytrinicooking.com/kuchela/) — Trinidadian green mango and amchar masala relish; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [CDC, Botulism Prevention](https://www.cdc.gov/botulism/prevention/index.html) — refrigerating garlic or herb oils and the four-day limit.",
+          "review": "needs review — Fresh refrigerated adaptation uses no outdoor drying or preservation. Check texture and oil."
+        },
+        {
+          "id": "007-3",
+          "name": "Trini Pepper Sauce",
+          "description": "A pungent, mustard-colored hot sauce combining local Moruga scorpion or Scotch bonnet peppers, yellow mustard, garlic, chadon beni, vinegar, and cucumber or green papaya.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "6 Scotch bonnet chiles",
+            "1/4 cup prepared yellow mustard",
+            "4 garlic cloves",
+            "1/2 cup packed culantro leaves",
+            "1/2 cup white vinegar",
+            "1/2 cup diced cucumber",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "6 Scotch bonnet chiles",
+              "name": "Scotch bonnet chiles",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup prepared yellow mustard",
+              "name": "prepared yellow mustard",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup packed culantro leaves",
+              "name": "packed culantro leaves",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup white vinegar",
+              "name": "white vinegar",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup diced cucumber",
+              "name": "diced cucumber",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Blend chiles, garlic, culantro, cucumber, vinegar, mustard, and salt until the desired texture is reached. Refrigerate promptly."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C). This quick pickle is for refrigerated use.",
+          "sources": "[Dish reference](https://www.foodienationtt.com/single-post/2019/05/24/How-To-Make-Trini-Pepper-Sauce) — Trinidadian pepper sauce method context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Confirm fresh yield. Refrigerated condiment."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Haiti",
+      "sauces": [
+        {
+          "id": "008-1",
+          "name": "Sos Ti-Malice",
+          "description": "A spicy, tangy Creole sauce named after the clever folk hero Ti-Malice. Made with sautéed shallots, garlic, habanero or Scotch bonnet chiles, tomato paste, lime juice, and cane vinegar, famously poured over fried pork (*griot*).",
+          "batchYield": "1 cup (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup sliced shallots",
+            "3 garlic cloves, minced",
+            "1 Scotch bonnet chile, minced",
+            "1 tbsp tomato paste",
+            "1/4 cup lime juice",
+            "1/4 cup cane vinegar",
+            "1 tbsp olive oil",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup sliced shallots",
+              "name": "sliced shallots",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 Scotch bonnet chile, minced",
+              "name": "Scotch bonnet chile",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp tomato paste",
+              "name": "tomato paste",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup lime juice",
+              "name": "lime juice",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup cane vinegar",
+              "name": "cane vinegar",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp olive oil",
+              "name": "olive oil",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Soften shallots, garlic, and chile in oil. Stir in paste, then add lime, vinegar, and salt and simmer briefly."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.whats4eats.com/sauces/sos-ti-malice-recipe) — Haitian spicy onion and vinegar sauce; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check acidity and shallot yield."
+        },
+        {
+          "id": "008-2",
+          "name": "Pikliz",
+          "description": "An essential pickled chili condiment and slaw consisting of shredded cabbage, carrots, bell peppers, and fiery Scotch bonnet peppers steeped in white cane vinegar, citrus juice, and cloves.",
+          "batchYield": "4 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 4,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "3 cups shredded green cabbage",
+            "1 cup julienned carrots",
+            "1/2 cup sliced bell pepper",
+            "2 Scotch bonnet chiles, sliced",
+            "1 cup cane vinegar",
+            "1/4 cup lime juice",
+            "4 whole cloves",
+            "1 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 cups shredded green cabbage",
+              "name": "shredded green cabbage",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup julienned carrots",
+              "name": "julienned carrots",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup sliced bell pepper",
+              "name": "sliced bell pepper",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 Scotch bonnet chiles, sliced",
+              "name": "Scotch bonnet chiles",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup cane vinegar",
+              "name": "cane vinegar",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup lime juice",
+              "name": "lime juice",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 whole cloves",
+              "name": "whole cloves",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Pack vegetables into a clean container. Stir vinegar, lime, cloves, and salt together, pour over vegetables, cover, and refrigerate before serving."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C). This quick pickle is for refrigerated use.",
+          "sources": "[Dish reference](https://www.sylviacenter.org/recipe-sos-pwa-nwa-mayi-moulen-pikliz/) — Haitian pikliz condiment context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Confirm volume once packed and refrigerated. Cloves are removed when serving."
+        },
+        {
+          "id": "008-3",
+          "name": "Sos Pwa (Bean Sauce)",
+          "description": "A silky, savory purée made by boiling black, red, or white beans with garlic, shallots, and epice seasoning, then blending and straining until velvety to spoon over rice.",
+          "batchYield": "3 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 3,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cups drained cooked black beans",
+            "4 garlic cloves, minced",
+            "1/2 cup minced shallots",
+            "1 tsp Haitian epis seasoning",
+            "1 1/2 cups tap water",
+            "2 tbsp olive oil",
+            "1/2 tsp fine sea salt",
+            "1/4 tsp ground black pepper"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cups drained cooked black beans",
+              "name": "drained cooked black beans",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup minced shallots",
+              "name": "minced shallots",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp Haitian epis seasoning",
+              "name": "Haitian epis seasoning",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups tap water",
+              "name": "water",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp olive oil",
+              "name": "olive oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Soften garlic and shallots in oil. Add epis, beans, water, salt, and pepper and simmer until the beans are very tender.",
+            "Blend with an immersion blender and adjust by simmering to a pourable consistency."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.sylviacenter.org/recipe-sos-pwa-nwa-mayi-moulen-pikliz/) — Haitian black bean sauce context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check reduction and cooked bean yield."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Panama",
+      "sauces": [
+        {
+          "id": "009-1",
+          "name": "Ají Chombo Sauce",
+          "description": "A fiercely hot Caribbean-influenced Panamanian table sauce made from fiery ají chombo (habanero-type) peppers, yellow mustard, vinegar, garlic, and carrots.",
+          "batchYield": "1 cup (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "6 ají chombo chiles",
+            "1/4 cup prepared yellow mustard",
+            "1/2 cup white vinegar",
+            "3 garlic cloves",
+            "4 oz carrot, chopped",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "6 ají chombo chiles",
+              "name": "ají chombo chiles",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup prepared yellow mustard",
+              "name": "prepared yellow mustard",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup white vinegar",
+              "name": "white vinegar",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 oz carrot, chopped",
+              "name": "carrot",
+              "quantity": 4,
+              "unit": "oz",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Simmer carrot, garlic, and chile in vinegar until softened. Cool briefly and blend with mustard and salt."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C). This quick pickle is for refrigerated use.",
+          "sources": "[Dish reference](https://chefjacques.wordpress.com/2010/12/11/panamanian-hot-sauce/) — Panamanian hot sauce reference; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check batch volume and local chile strength."
+        },
+        {
+          "id": "009-2",
+          "name": "Salsa Criolla Panameña",
+          "description": "A rich tomato sauce simmered with culantro, sweet ají dulce peppers, onions, garlic, and achiote oil, used to smother fried fish and braised flank steak (*ropa vieja*).",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cups diced tomatoes",
+            "1 cup diced yellow onion",
+            "2 ají dulce peppers, minced",
+            "4 garlic cloves, minced",
+            "1/4 cup chopped culantro",
+            "2 tbsp achiote oil",
+            "1 tsp dried oregano",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cups diced tomatoes",
+              "name": "diced tomatoes",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup diced yellow onion",
+              "name": "diced yellow onion",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 ají dulce peppers, minced",
+              "name": "ají dulce peppers",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped culantro",
+              "name": "chopped culantro",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp achiote oil",
+              "name": "achiote oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Soften onion, peppers, and garlic in achiote oil. Add tomatoes, oregano, and salt and simmer until spoonable. Stir in culantro."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.prensa.com/impresa/vivir/Berenjenas-apanadas-salsa-criolla_0_5081491863.html) — Panamanian salsa criolla context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check local seasoning and reduction."
+        },
+        {
+          "id": "009-3",
+          "name": "Salsa de Culantro y Ajo",
+          "description": "An all-purpose green marinade and dipping sauce made of fresh culantro leaves, crushed garlic, lime juice, and neutral oil, served with grilled seafood and patacones.",
+          "batchYield": "1 cup (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cups packed culantro leaves",
+            "6 garlic cloves",
+            "1/4 cup lime juice",
+            "1/4 cup vegetable oil",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cups packed culantro leaves",
+              "name": "packed culantro leaves",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 garlic cloves",
+              "name": "garlic",
+              "quantity": 6,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup lime juice",
+              "name": "lime juice",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Pulse culantro, garlic, lime, and salt. Blend in oil just before serving and reserve any clean portion before marinating seafood."
+          ],
+          "foodSafety": "Make for immediate use or refrigerate promptly at or below 40°F (4°C). Use refrigerated garlic-in-oil mixtures within 4 days.",
+          "sources": "[Dish reference](https://caribbeanpot.com/incredible-chadon-beni-culantro-garlic-sauce/) — Caribbean culantro-garlic method reference; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [CDC, Botulism Prevention](https://www.cdc.gov/botulism/prevention/index.html) — refrigerating garlic or herb oils and the four-day limit.",
+          "review": "needs review — Confirm the Panamanian variation and fresh leaf yield."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Barbados",
+      "sauces": [
+        {
+          "id": "010-1",
+          "name": "Bajan Pepper Sauce",
+          "description": "An iconic bright yellow hot sauce made with Scotch bonnet peppers, prepared yellow mustard, onions, turmeric, vinegar, and garlic. Found on every Bajan dining table to accompany flying fish and cutters.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "6 Scotch bonnet chiles",
+            "1/4 cup prepared yellow mustard",
+            "1 yellow onion, chopped",
+            "1 tsp ground turmeric",
+            "1 cup white vinegar",
+            "4 garlic cloves",
+            "1 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "6 Scotch bonnet chiles",
+              "name": "Scotch bonnet chiles",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup prepared yellow mustard",
+              "name": "prepared yellow mustard",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 yellow onion, chopped",
+              "name": "yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground turmeric",
+              "name": "ground turmeric",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup white vinegar",
+              "name": "white vinegar",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Simmer chiles, onion, vinegar, and garlic until soft. Cool briefly, blend with mustard, turmeric, and salt, then refrigerate."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C). This quick pickle is for refrigerated use.",
+          "sources": "[Dish reference](https://www.insandoutsbarbados.com/recipe/bajan-pepper-sauce) — Barbadian mustard pepper sauce; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check heat, gloss, and volume."
+        },
+        {
+          "id": "010-2",
+          "name": "Bajan Seasoning Sauce",
+          "description": "A thick, wet herb paste and sauce made from scallions, sweet marjoram, thyme, parsley, garlic, onions, and hot peppers, used to marinate poultry and seafood.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "6 scallions, chopped",
+            "2 tbsp fresh thyme leaves",
+            "2 tbsp chopped fresh marjoram",
+            "1/2 cup chopped parsley",
+            "6 garlic cloves",
+            "1 yellow onion",
+            "1 Scotch bonnet chile",
+            "1/4 cup white vinegar",
+            "1 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "6 scallions, chopped",
+              "name": "scallion",
+              "quantity": 6,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp fresh thyme leaves",
+              "name": "fresh thyme leaves",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp chopped fresh marjoram",
+              "name": "chopped fresh marjoram",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup chopped parsley",
+              "name": "chopped parsley",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "6 garlic cloves",
+              "name": "garlic",
+              "quantity": 6,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 yellow onion",
+              "name": "yellow onion",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 Scotch bonnet chile",
+              "name": "Scotch bonnet chile",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup white vinegar",
+              "name": "white vinegar",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Pulse washed herbs, garlic, onion, and chile with vinegar and salt until coarse. Transfer to a clean container and refrigerate."
+          ],
+          "foodSafety": "Refrigerate promptly at or below 40°F (4°C). Discard any portion that contacts raw meat.",
+          "sources": "[Dish reference](https://www.insandoutsbarbados.com/recipe/bajan-seasoning) — Bajan wet seasoning blend; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Replaced herb bunches with measured volumes. Test consistency."
+        },
+        {
+          "id": "010-3",
+          "name": "Tamarind Dip / Sauce",
+          "description": "A sweet, tart, and spiced sauce prepared from fresh boiled tamarind pulp, brown cane sugar, garlic, and hot pepper, paired with fried fish cakes.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup seedless tamarind pulp",
+            "1/3 cup brown sugar",
+            "2 garlic cloves, minced",
+            "1/2 Scotch bonnet chile, minced",
+            "1 cup tap water",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup seedless tamarind pulp",
+              "name": "seedless tamarind pulp",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/3 cup brown sugar",
+              "name": "brown sugar",
+              "quantity": 0.3333333333333333,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 Scotch bonnet chile, minced",
+              "name": "Scotch bonnet chile",
+              "quantity": 0.5,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup tap water",
+              "name": "water",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Gently simmer tamarind, sugar, garlic, chile, water, and salt. Stir until the pulp disperses, then strain if fibrous and reduce until spoonable."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.islands.com/story/caribbean/how-to-make-fish-cakes-from-barbados/) — Barbadian fish cake serving context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Confirm the pairing and test strength with seedless pulp. Concentrate requires a different amount."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "name": "Argentina",
+      "sauces": [
+        {
+          "id": "011-1",
+          "name": "Chimichurri",
+          "description": "The world-famous uncooked herb sauce made of finely chopped fresh flat-leaf parsley, minced garlic, dried oregano, crushed red pepper flakes, extra virgin olive oil, and red wine vinegar. Served alongside grilled steaks (*asado*).",
+          "batchYield": "1 cup (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1/2 cup finely chopped flat-leaf parsley",
+            "4 garlic cloves, minced",
+            "1 tbsp dried oregano",
+            "1/2 tsp crushed red pepper",
+            "1/3 cup extra-virgin olive oil",
+            "1/4 cup red wine vinegar",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1/2 cup finely chopped flat-leaf parsley",
+              "name": "finely chopped flat-leaf parsley",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 4,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp dried oregano",
+              "name": "dried oregano",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp crushed red pepper",
+              "name": "crushed red pepper",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/3 cup extra-virgin olive oil",
+              "name": "extra-virgin olive oil",
+              "quantity": 0.3333333333333333,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup red wine vinegar",
+              "name": "red wine vinegar",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Mix parsley, garlic, oregano, pepper, vinegar, and salt. Stir in oil and chill briefly before serving."
+          ],
+          "foodSafety": "Make for immediate use or refrigerate promptly at or below 40°F (4°C). Use refrigerated garlic-in-oil mixtures within 4 days.",
+          "sources": "[Dish reference](https://cocinerosargentinos.com/recetas/carne/falda-con-chimichurri-y-salsa-criolla) — Argentine parsley and vinegar chimichurri; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [CDC, Botulism Prevention](https://www.cdc.gov/botulism/prevention/index.html) — refrigerating garlic or herb oils and the four-day limit.",
+          "review": "needs review — Check herb packing and acidity."
+        },
+        {
+          "id": "011-2",
+          "name": "Salsa Criolla",
+          "description": "A fresh, crunchy condiment sauce made of finely diced ripe red tomatoes, red bell peppers, white onions, extra virgin olive oil, and red wine vinegar.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup diced tomatoes",
+            "1/2 cup diced red bell pepper",
+            "1/2 cup diced white onion",
+            "2 tbsp extra-virgin olive oil",
+            "2 tbsp red wine vinegar",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup diced tomatoes",
+              "name": "diced tomatoes",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup diced red bell pepper",
+              "name": "diced red bell pepper",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup diced white onion",
+              "name": "diced white onion",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp extra-virgin olive oil",
+              "name": "extra-virgin olive oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp red wine vinegar",
+              "name": "red wine vinegar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Combine vegetables and salt. Stir in oil and vinegar, chill briefly, then stir again."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://cocinerosargentinos.com/recetas/carne/falda-con-chimichurri-y-salsa-criolla) — Argentine diced vegetable salsa criolla; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check drained yield and dressing proportion."
+        },
+        {
+          "id": "011-3",
+          "name": "Salsa Golf",
+          "description": "A creamy sauce invented at the Golf Club of Mar del Plata by Nobel laureate chemist Luis Leloir in the 1920s, made by emulsifying mayonnaise, ketchup, lemon juice, and a dash of Cognac or Tabasco.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup commercial mayonnaise",
+            "1/2 cup ketchup",
+            "1 tbsp lemon juice",
+            "1 tsp cognac"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup commercial mayonnaise",
+              "name": "commercial mayonnaise",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup ketchup",
+              "name": "ketchup",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp lemon juice",
+              "name": "lemon juice",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp cognac",
+              "name": "cognac",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Whisk mayonnaise and ketchup until smooth, then add lemon and cognac. Chill before serving."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://cocinerosargentinos.com/recetas/salsas-y-dips/salsas-frias) — Argentine cold sauce context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Cognac is the chosen version. Check whether a separate alcohol-free variant is useful."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "name": "Brazil",
+      "sauces": [
+        {
+          "id": "012-1",
+          "name": "Molho Vinagrete",
+          "description": "A fresh, tangy relish-sauce ubiquitous at Brazilian churrascarias, made with finely diced tomatoes, onions, bell peppers, fresh parsley, olive oil, and white vinegar.",
+          "batchYield": "3 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 3,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cups diced tomatoes",
+            "1/2 cup diced yellow onion",
+            "1/2 cup diced green bell pepper",
+            "1/4 cup chopped parsley",
+            "1/4 cup olive oil",
+            "1/4 cup white vinegar",
+            "1/2 tsp fine sea salt",
+            "1/4 tsp ground black pepper"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cups diced tomatoes",
+              "name": "diced tomatoes",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup diced yellow onion",
+              "name": "diced yellow onion",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup diced green bell pepper",
+              "name": "diced green bell pepper",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped parsley",
+              "name": "chopped parsley",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup olive oil",
+              "name": "olive oil",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup white vinegar",
+              "name": "white vinegar",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 tsp ground black pepper",
+              "name": "ground black pepper",
+              "quantity": 0.25,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Fold diced vegetables and parsley together. Add oil, vinegar, and seasonings and stir before serving."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://panelinha.com.br/receita/molho-vinagrete-aperitivo) — Brazilian chopped vegetable vinagrete context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Test drained yield and vinegar ratio."
+        },
+        {
+          "id": "012-2",
+          "name": "Molho de Pimenta",
+          "description": "A spicy table sauce made by infusing tiny, fiery malagueta peppers in cachaça, vinegar, olive oil, garlic, and bay leaves.",
+          "batchYield": "1 cup (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "8 malagueta chiles",
+            "3/4 cup white vinegar",
+            "1/4 cup tap water",
+            "2 garlic cloves",
+            "1 dried bay leaf",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "8 malagueta chiles",
+              "name": "malagueta chiles",
+              "quantity": 8,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3/4 cup white vinegar",
+              "name": "white vinegar",
+              "quantity": 0.75,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup tap water",
+              "name": "water",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 dried bay leaf",
+              "name": "dried bay leaf",
+              "quantity": 1,
+              "unit": "leaf",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Gently simmer chiles, vinegar, water, garlic, bay, and salt until softened. Discard bay, cool briefly and blend. Refrigerate promptly."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C). This quick pickle is for refrigerated use.",
+          "sources": "[Dish reference](https://panelinha.com.br/receita/molho-de-pimenta-caseiro) — Brazilian home pepper sauce context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Refrigerated vinegar version omits cachaça and oil. Check heat and volume."
+        },
+        {
+          "id": "012-3",
+          "name": "Molho de Tucupi",
+          "description": "A golden, savory sauce extracted from wild bitter cassava root (boiled for days to remove toxins), seasoned with wild jambu leaves and garlic, central to Amazonian cooking.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cups commercially prepared tucupi labeled ready to use",
+            "1/2 cup chopped jambu leaves",
+            "3 garlic cloves, minced",
+            "1/4 cup diced yellow onion",
+            "1 tbsp cassava starch",
+            "2 tbsp tap water, for slurry"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cups commercially prepared tucupi labeled ready to use",
+              "name": "commercially prepared tucupi labeled ready to use",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup chopped jambu leaves",
+              "name": "chopped jambu leaves",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup diced yellow onion",
+              "name": "diced yellow onion",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp cassava starch",
+              "name": "cassava starch",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp tap water, for slurry",
+              "name": "water",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Heat ready-to-use tucupi per package with onion and garlic. Add jambu and cook until tender. Whisk starch with water and stir in, then simmer until lightly thickened."
+          ],
+          "foodSafety": "Use commercially prepared tucupi labeled ready to use and follow the package instructions. Refrigerate leftovers promptly.",
+          "sources": "[Dish reference](https://rondonia.ro.gov.br/chef-sugere-file-de-pirarucu-assado-no-forno-ao-molho-do-tucupi-para-a-ceia/) — Brazilian prepared tucupi sauce context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [Food Standards Australia New Zealand, Cassava](https://www.foodstandards.gov.au/consumer/prevention-of-foodborne-illness/cassava) — hazards of improperly processed cassava.",
+          "review": "needs review — Verify the product is labeled ready to use. This draft does not start with raw cassava."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "name": "Peru",
+      "sauces": [
+        {
+          "id": "013-1",
+          "name": "Salsa Huancaína",
+          "description": "A velvety, rich cheese sauce originating from Huancayo, made by blending sautéed yellow ají amarillo peppers, queso fresco, evaporated milk, garlic, and crushed saltine crackers. Served over boiled potatoes in *Papa a la Huancaína*.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 ají amarillo peppers, seeded",
+            "1 cup crumbled pasteurized queso fresco",
+            "1/2 cup evaporated milk",
+            "2 garlic cloves, minced",
+            "2 tbsp vegetable oil",
+            "4 saltine crackers"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 ají amarillo peppers, seeded",
+              "name": "ají amarillo peppers",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup crumbled pasteurized queso fresco",
+              "name": "crumbled pasteurized queso fresco",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup evaporated milk",
+              "name": "evaporated milk",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "4 saltine crackers",
+              "name": "saltine crackers",
+              "quantity": 4,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Soften the peppers and garlic in oil. Cool briefly and blend with cheese, milk, and crackers until smooth."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.peru.travel/es/inspirate/papa-a-la-huancaina-orgullo-y-tradicion-de-la-cocina-peruana) — Peruvian ají and fresh cheese sauce; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Test cracker thickening and cheese salt."
+        },
+        {
+          "id": "013-2",
+          "name": "Ají Verde",
+          "description": "A vibrant, creamy green sauce made with ají amarillo paste, huacatay (Peruvian black mint), cilantro, garlic, mayonnaise, lime juice, and queso fresco, famous for accompanying Peruvian roast chicken (*Pollo a la Brasa*).",
+          "batchYield": "1 1/4 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.25,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 tbsp ají amarillo paste",
+            "1/4 cup packed huacatay leaves",
+            "1/4 cup packed cilantro leaves",
+            "2 garlic cloves",
+            "1/2 cup commercial mayonnaise",
+            "1/4 cup crumbled pasteurized queso fresco",
+            "2 tbsp lime juice"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 tbsp ají amarillo paste",
+              "name": "ají amarillo paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup packed huacatay leaves",
+              "name": "packed huacatay leaves",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup packed cilantro leaves",
+              "name": "packed cilantro leaves",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup commercial mayonnaise",
+              "name": "commercial mayonnaise",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup crumbled pasteurized queso fresco",
+              "name": "crumbled pasteurized queso fresco",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Blend chile paste, herbs, and garlic with mayonnaise, cheese, and lime until smooth. Chill before serving."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.nybg.org/content/uploads/2023/07/EA-FFTGT-Aji-Verde-Peruvian-Green-Sauce-1.pdf) — Peruvian-style green chile and herb sauce context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Huacatay variation. Check paste heat and finished volume."
+        },
+        {
+          "id": "013-3",
+          "name": "Salsa Criolla Peruana",
+          "description": "Thinly sliced red onions marinated in fresh key lime juice, slivers of spicy ají amarillo, chopped cilantro, and salt, creating an essential accompaniment to tamales and chicharrón.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 cups thinly sliced red onion",
+            "1 ají amarillo, julienned",
+            "1/4 cup chopped cilantro",
+            "1/4 cup lime juice",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 cups thinly sliced red onion",
+              "name": "thinly sliced red onion",
+              "quantity": 2,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 ají amarillo, julienned",
+              "name": "ají amarillo",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped cilantro",
+              "name": "chopped cilantro",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup lime juice",
+              "name": "lime juice",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Toss onions, chile, and cilantro with lime and salt. Rest briefly in the refrigerator and serve with the dressing."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.peru.travel/gastronomia/en/recipes/starters/tamal-criollo.html) — Peruvian salsa criolla serving context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Confirm reference and drained yield."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "name": "Colombia",
+      "sauces": [
+        {
+          "id": "014-1",
+          "name": "Hogao",
+          "description": "A slow-simmered, fragrant creole sauce made of ripe tomatoes, scallions (cebolla junca), garlic, ground cumin, and cilantro sautéed in oil. Spooned over arepas, beans, and grilled meats.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "3 cups diced tomatoes",
+            "1 cup sliced scallions",
+            "3 garlic cloves, minced",
+            "1 tsp ground cumin",
+            "1/4 cup chopped cilantro",
+            "2 tbsp vegetable oil",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "3 cups diced tomatoes",
+              "name": "diced tomatoes",
+              "quantity": 3,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 cup sliced scallions",
+              "name": "sliced scallions",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 3,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp ground cumin",
+              "name": "ground cumin",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup chopped cilantro",
+              "name": "chopped cilantro",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Soften scallions and garlic in oil, then add tomatoes, cumin, and salt. Simmer until softened and thick, then stir in cilantro."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://www.mycolombianrecipes.com/es/hogao-colombiano/) — Colombian tomato and scallion cooking sauce; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Test tomato water content and finished volume."
+        },
+        {
+          "id": "014-2",
+          "name": "Ají Colombiano (Ají Casero)",
+          "description": "A piquant table condiment made of finely minced scallions, cilantro, red ají peppers, white vinegar, lime juice, water, and salt.",
+          "batchYield": "1 1/4 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.25,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1/2 cup minced scallions",
+            "1/2 cup chopped cilantro",
+            "2 fresh red ají peppers, minced",
+            "1/4 cup white vinegar",
+            "2 tbsp lime juice",
+            "1/4 cup tap water",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1/2 cup minced scallions",
+              "name": "minced scallions",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup chopped cilantro",
+              "name": "chopped cilantro",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 fresh red ají peppers, minced",
+              "name": "fresh red ají peppers",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup white vinegar",
+              "name": "white vinegar",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup tap water",
+              "name": "water",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "pantry",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Stir vegetables and herbs into vinegar, lime, water, and salt. Chill briefly to let the flavors combine."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.mycolombianrecipes.com/es/aji-picante-colombiano/) — Colombian chopped ají and herb condiment; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Verify heat with the selected chile."
+        },
+        {
+          "id": "014-3",
+          "name": "Salsa Rosada",
+          "description": "A creamy dipping sauce made with mayonnaise, ketchup, lime juice, and a splash of brandy or Worcestershire, essential for quail eggs, hot dogs, and empanadas.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup commercial mayonnaise",
+            "1/2 cup ketchup",
+            "1 tbsp lime juice",
+            "1 tsp Worcestershire sauce"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup commercial mayonnaise",
+              "name": "commercial mayonnaise",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup ketchup",
+              "name": "ketchup",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp lime juice",
+              "name": "lime juice",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp Worcestershire sauce",
+              "name": "Worcestershire sauce",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Stir the ingredients together and chill before serving. Use Worcestershire as the measured seasoning."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.mycolombianrecipes.com/es/) — Colombian recipe context; this is a prototype condiment formula; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Verify the preferred local seasoning and yield."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "name": "Chile",
+      "sauces": [
+        {
+          "id": "015-1",
+          "name": "Pebre",
+          "description": "Chile's national condiment, a zesty raw sauce made of chopped fresh coriander (cilantro), crushed garlic, onions, spicy green ají cristal peppers, olive oil, red wine vinegar, and a pinch of salt. Served with warm bread and barbecue.",
+          "batchYield": "1 cup (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1/2 cup chopped cilantro",
+            "2 garlic cloves, minced",
+            "1/2 cup finely diced white onion",
+            "1 ají cristal pepper, minced",
+            "2 tbsp olive oil",
+            "2 tbsp red wine vinegar",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1/2 cup chopped cilantro",
+              "name": "chopped cilantro",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup finely diced white onion",
+              "name": "finely diced white onion",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 ají cristal pepper, minced",
+              "name": "ají cristal pepper",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp olive oil",
+              "name": "olive oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp red wine vinegar",
+              "name": "red wine vinegar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Mix cilantro, garlic, onion, and chile. Stir in oil, vinegar, and salt and refrigerate until serving."
+          ],
+          "foodSafety": "Make for immediate use or refrigerate promptly at or below 40°F (4°C). Use refrigerated garlic-in-oil mixtures within 4 days.",
+          "sources": "[Dish reference](https://cocinachilena.cl/pebre/) — Chilean fresh herb and chile pebre; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [CDC, Botulism Prevention](https://www.cdc.gov/botulism/prevention/index.html) — refrigerating garlic or herb oils and the four-day limit.",
+          "review": "needs review — Check batch yield and chile heat."
+        },
+        {
+          "id": "015-2",
+          "name": "Chancho en Piedra",
+          "description": "A rustic fresh salsa prepared by crushing whole peeled ripe tomatoes, garlic cloves, green chili peppers, vegetable oil, and salt in a stone mortar and pestle (*piedra de granito*).",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 lb ripe tomatoes, peeled and chopped",
+            "2 garlic cloves",
+            "1 fresh green chile",
+            "2 tbsp vegetable oil",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 lb ripe tomatoes, peeled and chopped",
+              "name": "ripe tomatoes",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 fresh green chile",
+              "name": "fresh green chile",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp vegetable oil",
+              "name": "vegetable oil",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Crush garlic, chile, and salt with a mortar. Crush tomatoes into the mixture, then stir in oil and serve chilled."
+          ],
+          "foodSafety": "Make for immediate use or refrigerate promptly at or below 40°F (4°C). Use refrigerated garlic-in-oil mixtures within 4 days.",
+          "sources": "[Dish reference](https://cocinachilena.cl/chancho-en-piedra/) — Chilean crushed tomato condiment; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [CDC, Botulism Prevention](https://www.cdc.gov/botulism/prevention/index.html) — refrigerating garlic or herb oils and the four-day limit.",
+          "review": "needs review — Check tomato moisture and adjust texture in kitchen testing."
+        },
+        {
+          "id": "015-3",
+          "name": "Salsa Americana",
+          "description": "A tangy, creamy relish-style sauce made of finely minced pickled cucumbers, pickled onions, and pickled carrots folded into mayonnaise, served on traditional Chilean *completos* (hot dogs).",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1/2 cup minced pickled cucumbers",
+            "1/2 cup minced pickled onions",
+            "1/2 cup minced carrots",
+            "2 tbsp white vinegar"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1/2 cup minced pickled cucumbers",
+              "name": "minced pickled cucumbers",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup minced pickled onions",
+              "name": "minced pickled onions",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup minced carrots",
+              "name": "minced carrots",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp white vinegar",
+              "name": "white vinegar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Stir the minced vegetables together with the measured vinegar. Cover, chill to let the flavors blend, and stir before serving."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C). This quick pickle is for refrigerated use.",
+          "sources": "[Dish reference](https://cocinachilena.cl/salsa-americana-receta-chilena-chilean-american-salsa/) — Chilean relish with cucumber, onion, and carrot; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Draft follows vegetable relish preparation without mayonnaise. Test pickle salinity and volume."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "name": "Venezuela",
+      "sauces": [
+        {
+          "id": "016-1",
+          "name": "Guasacaca",
+          "description": "Venezuela's prized avocado sauce, made by blending ripe avocados, fresh parsley, cilantro, green bell peppers, onions, garlic, vinegar, and olive oil into a silky, savory puree served with grilled meats and empanadas.",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "2 ripe avocados",
+            "1/2 cup packed parsley leaves",
+            "1/4 cup packed cilantro leaves",
+            "1/2 cup diced green bell pepper",
+            "1/4 cup diced white onion",
+            "2 garlic cloves",
+            "2 tbsp white vinegar",
+            "1/4 cup olive oil",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "2 ripe avocados",
+              "name": "ripe avocados",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup packed parsley leaves",
+              "name": "packed parsley leaves",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup packed cilantro leaves",
+              "name": "packed cilantro leaves",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 cup diced green bell pepper",
+              "name": "diced green bell pepper",
+              "quantity": 0.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup diced white onion",
+              "name": "diced white onion",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp white vinegar",
+              "name": "white vinegar",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup olive oil",
+              "name": "olive oil",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Blend avocado, vegetables, herbs, vinegar, and salt. Stream in oil until smooth and chill until serving."
+          ],
+          "foodSafety": "Make for immediate use or refrigerate promptly at or below 40°F (4°C). Use refrigerated garlic-in-oil mixtures within 4 days.",
+          "sources": "[Dish reference](https://recetavenezolana.com/recetas/guasacaca-tradicional) — Venezuelan avocado guasacaca profile; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance. [CDC, Botulism Prevention](https://www.cdc.gov/botulism/prevention/index.html) — refrigerating garlic or herb oils and the four-day limit.",
+          "review": "needs review — Check avocado size and acidity."
+        },
+        {
+          "id": "016-2",
+          "name": "Salsa Tártara Venezolana",
+          "description": "A rich, sweet-and-tangy mayonnaise sauce blended with chopped sweet gherkins, capers, garlic, parsley, and a hint of mustard, lavishly squirted over street-food burgers and pepitos.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup commercial mayonnaise",
+            "1/3 cup chopped sweet gherkins",
+            "2 tbsp drained capers",
+            "1 garlic clove, minced",
+            "1 tbsp chopped parsley",
+            "1 tsp prepared yellow mustard"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup commercial mayonnaise",
+              "name": "commercial mayonnaise",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/3 cup chopped sweet gherkins",
+              "name": "chopped sweet gherkins",
+              "quantity": 0.3333333333333333,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp drained capers",
+              "name": "drained capers",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 garlic clove, minced",
+              "name": "garlic",
+              "quantity": 1,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp chopped parsley",
+              "name": "chopped parsley",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tsp prepared yellow mustard",
+              "name": "prepared yellow mustard",
+              "quantity": 1,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Fold chopped pickles, capers, garlic, parsley, and mustard into mayonnaise. Chill before serving."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.valerioburgerclub.com/blog/salsa-tartara-venezolana/) — Venezuelan restaurant-style tartar sauce context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check pickle sweetness and salt from capers."
+        },
+        {
+          "id": "016-3",
+          "name": "Mojo Guayanés",
+          "description": "A traditional sauce from the Guayana region prepared with crumbled white queso llanero, sweet ají dulce peppers, scallions, garlic, butter, and warm milk.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup crumbled pasteurized queso llanero",
+            "2 ají dulce peppers, minced",
+            "1/4 cup sliced scallions",
+            "2 garlic cloves, minced",
+            "1 tbsp unsalted butter",
+            "3/4 cup whole milk"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup crumbled pasteurized queso llanero",
+              "name": "crumbled pasteurized queso llanero",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 ají dulce peppers, minced",
+              "name": "ají dulce peppers",
+              "quantity": 2,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/4 cup sliced scallions",
+              "name": "sliced scallions",
+              "quantity": 0.25,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves, minced",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 tbsp unsalted butter",
+              "name": "unsalted butter",
+              "quantity": 1,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "3/4 cup whole milk",
+              "name": "whole milk",
+              "quantity": 0.75,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Soften peppers, scallions, and garlic in butter. Add milk and heat gently, then stir in crumbled cheese until evenly dispersed. Serve warm."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://efectococuyo.com/solaz/paso-a-paso-de-la-preparacion-del-queso-guayanes-desde-el-llano-venezolano-fotos-y-videos/) — Venezuelan cheese context only; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Regional identity and cheese choice are unresolved. Test texture with the listed pasteurized cheese."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "name": "Bolivia",
+      "sauces": [
+        {
+          "id": "017-1",
+          "name": "Llajwa",
+          "description": "Bolivia's indispensable table salsa, crushed on a flat stone (*batán*) from fresh red locoto peppers, juicy tomatoes, and indigenous aromatic herbs like quirquiña or wakataya.",
+          "batchYield": "1 1/2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 1.5,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 lb ripe tomatoes",
+            "1 locoto pepper, stemmed",
+            "2 tbsp chopped quirquiña leaves",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 lb ripe tomatoes",
+              "name": "ripe tomatoes",
+              "quantity": 1,
+              "unit": "lb",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 locoto pepper, stemmed",
+              "name": "locoto pepper",
+              "quantity": 1,
+              "unit": "count",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp chopped quirquiña leaves",
+              "name": "chopped quirquiña leaves",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Crush locoto with salt, then crush in tomatoes and fold in quirquiña. Keep the texture coarse and serve chilled."
+          ],
+          "foodSafety": "Keep refrigerated at or below 40°F (4°C) and return leftovers to the refrigerator promptly.",
+          "sources": "[Dish reference](https://www.recetas.com.bo/content/llajua) — Bolivian tomato and locoto llajwa; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — Check heat and the availability of quirquiña."
+        },
+        {
+          "id": "017-2",
+          "name": "Salsa de Maní",
+          "description": "A thick, savory sauce made from toasted ground raw peanuts, chicken or vegetable broth, yellow ají paste, garlic, and cumin, served over tongue (*lengua*) or pasta (*sopa de maní*).",
+          "batchYield": "2 cups (estimated)",
+          "shoppingBatchYield": {
+            "quantity": 2,
+            "unit": "cup",
+            "estimated": true
+          },
+          "ingredients": [
+            "1 cup roasted unsalted peanuts",
+            "1 1/2 cups unsalted vegetable stock",
+            "2 tbsp ají amarillo paste",
+            "2 garlic cloves",
+            "1/2 tsp ground cumin",
+            "1/2 tsp fine sea salt"
+          ],
+          "shoppingIngredients": [
+            {
+              "sourceText": "1 cup roasted unsalted peanuts",
+              "name": "roasted unsalted peanuts",
+              "quantity": 1,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1 1/2 cups unsalted vegetable stock",
+              "name": "unsalted vegetable stock",
+              "quantity": 1.5,
+              "unit": "cup",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 tbsp ají amarillo paste",
+              "name": "ají amarillo paste",
+              "quantity": 2,
+              "unit": "tbsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "2 garlic cloves",
+              "name": "garlic",
+              "quantity": 2,
+              "unit": "clove",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp ground cumin",
+              "name": "ground cumin",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            },
+            {
+              "sourceText": "1/2 tsp fine sea salt",
+              "name": "fine sea salt",
+              "quantity": 0.5,
+              "unit": "tsp",
+              "kind": "food",
+              "optional": false,
+              "scaleWithServings": true
+            }
+          ],
+          "instructions": [
+            "Blend peanuts, stock, chile paste, garlic, cumin, and salt. Simmer gently, stirring, until smooth and spoonable."
+          ],
+          "foodSafety": "Refrigerate promptly in a clean, shallow container.",
+          "sources": "[Dish reference](https://gastronomiabolivia.com/llajua-de-mani/) — Bolivian peanut condiment context; [USDA FSIS, Handling Leftovers](https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely) — refrigeration guidance.",
+          "review": "needs review — This draft uses vegetable stock. Verify local style and final consistency."
+        }
+      ]
+    }
+  ],
+  "sourceSha256": "652ac592c9f7087d7454e1de4cb9c755c0587e6c93a22c0e607f9320face54b2"
+}

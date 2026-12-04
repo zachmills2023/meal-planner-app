@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'meal.dart';
 
+const entreePrototypeSize = 300;
+
 List<Meal> parseEntreeShoppingPrototype(String sourceJson) {
   final decoded = jsonDecode(sourceJson);
   final root = _object(decoded, 'catalog');
@@ -17,11 +19,13 @@ List<Meal> parseEntreeShoppingPrototype(String sourceJson) {
   }
 
   final countries = _array(root['countries'], 'catalog.countries');
-  if (countries.length != 10 ||
+  const expectedCountryCount = entreePrototypeSize ~/ 3;
+  if (countries.length != expectedCountryCount ||
       _integer(root, 'countryCount', 'catalog') != countries.length ||
-      _integer(root, 'entreeCount', 'catalog') != 30) {
-    throw const FormatException(
-      'The shopping prototype must contain 10 countries and 30 entrées.',
+      _integer(root, 'entreeCount', 'catalog') != entreePrototypeSize) {
+    throw FormatException(
+      'The shopping prototype must contain $expectedCountryCount countries '
+      'and $entreePrototypeSize entrées.',
     );
   }
 
@@ -144,9 +148,9 @@ List<Meal> parseEntreeShoppingPrototype(String sourceJson) {
     }
   }
 
-  if (meals.length != 30 || ids.length != meals.length) {
+  if (meals.length != entreePrototypeSize) {
     throw const FormatException(
-      'The entrée shopping prototype must contain 30 unique recipes.',
+      'The entrée shopping prototype must contain $entreePrototypeSize unique recipes.',
     );
   }
   return List.unmodifiable(meals);

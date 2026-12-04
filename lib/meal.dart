@@ -102,6 +102,11 @@ class MealComposition {
     required this.protein,
     required this.carbohydrate,
     required this.vegetable,
+    this.sideCountryNumber,
+    this.sideCountry,
+    this.sideId,
+    this.sideName,
+    this.sideDescription,
   });
 
   final int countryNumber;
@@ -112,6 +117,11 @@ class MealComposition {
   final String protein;
   final String carbohydrate;
   final String? vegetable;
+  final int? sideCountryNumber;
+  final String? sideCountry;
+  final String? sideId;
+  final String? sideName;
+  final String? sideDescription;
 
   String get mealId {
     final components = [
@@ -122,6 +132,9 @@ class MealComposition {
       carbohydrate,
       vegetable ?? 'no-vegetable',
     ];
+    if (sideId != null) {
+      components.add(sideId!);
+    }
     return components.map(_slug).join(':');
   }
 }
@@ -139,11 +152,14 @@ Meal mealFromComposition(MealComposition composition) {
     composition.carbohydrate,
     if (composition.vegetable != null) composition.vegetable!,
   ];
+  final sideDescription = composition.sideDescription;
   return Meal(
     id: composition.mealId,
-    name: '${composition.protein} with ${composition.sauceName}',
+    name: '${composition.protein} with ${composition.sauceName}'
+        '${composition.sideName == null ? '' : ' and ${composition.sideName}'}',
     description: 'Custom meal idea with ${components.join(', ')}. '
-        '${composition.sauceDescription} '
+        '${composition.sauceDescription}'
+        '${sideDescription == null ? '' : ' Side or appetizer: $sideDescription'} '
         'Component amounts are portions, not measured recipe quantities.',
     prepMinutes: null,
     servings: 1,
@@ -158,6 +174,8 @@ Meal mealFromComposition(MealComposition composition) {
       ),
       if (composition.vegetable != null)
         Ingredient(name: composition.vegetable!, quantity: 1, unit: 'portion'),
+      if (composition.sideName != null)
+        Ingredient(name: composition.sideName!, quantity: 1, unit: 'portion'),
     ],
     instructions: [
       'Use the sauce guide description as inspiration; it is not a measured '
@@ -166,6 +184,9 @@ Meal mealFromComposition(MealComposition composition) {
           'follow food-safety guidance.',
       'Prepare the selected carbohydrate and vegetable separately, then serve '
           'with the sauce and protein.',
+      if (composition.sideName != null)
+        'Serve with ${composition.sideName}, following its preparation '
+            'guidance.',
     ],
   );
 }

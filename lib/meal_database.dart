@@ -24,7 +24,7 @@ class MealPlannerDatabase {
     final database = await databaseFactory.openDatabase(
       databasePath,
       options: OpenDatabaseOptions(
-        version: 5,
+        version: 6,
         onConfigure: (database) async {
           await database.execute('PRAGMA foreign_keys = ON');
         },
@@ -152,6 +152,24 @@ class MealPlannerDatabase {
       );
       await _createEntreeDetailsSchema(database);
     }
+    if (oldVersion >= 4 && oldVersion < 6) {
+      await database.execute(
+        'ALTER TABLE meal_compositions '
+        'ADD COLUMN side_country_number INTEGER',
+      );
+      await database.execute(
+        'ALTER TABLE meal_compositions ADD COLUMN side_country TEXT',
+      );
+      await database.execute(
+        'ALTER TABLE meal_compositions ADD COLUMN side_id TEXT',
+      );
+      await database.execute(
+        'ALTER TABLE meal_compositions ADD COLUMN side_name TEXT',
+      );
+      await database.execute(
+        'ALTER TABLE meal_compositions ADD COLUMN side_description TEXT',
+      );
+    }
   }
 
   static Future<void> _createEntreeDetailsSchema(
@@ -261,7 +279,12 @@ class MealPlannerDatabase {
         sauce_description TEXT NOT NULL,
         protein TEXT NOT NULL,
         carbohydrate TEXT NOT NULL,
-        vegetable TEXT
+        vegetable TEXT,
+        side_country_number INTEGER,
+        side_country TEXT,
+        side_id TEXT,
+        side_name TEXT,
+        side_description TEXT
       )
     ''');
   }
@@ -637,6 +660,11 @@ class MealPlannerDatabase {
         protein: row['protein']! as String,
         carbohydrate: row['carbohydrate']! as String,
         vegetable: row['vegetable'] as String?,
+        sideCountryNumber: row['side_country_number'] as int?,
+        sideCountry: row['side_country'] as String?,
+        sideId: row['side_id'] as String?,
+        sideName: row['side_name'] as String?,
+        sideDescription: row['side_description'] as String?,
       );
     }
     final entreesByMeal = <String, EntreeDetails>{};
@@ -714,6 +742,11 @@ class MealPlannerDatabase {
           'protein': composition.protein,
           'carbohydrate': composition.carbohydrate,
           'vegetable': composition.vegetable,
+          'side_country_number': composition.sideCountryNumber,
+          'side_country': composition.sideCountry,
+          'side_id': composition.sideId,
+          'side_name': composition.sideName,
+          'side_description': composition.sideDescription,
         });
         for (var index = 0; index < meal.ingredients.length; index++) {
           final ingredient = meal.ingredients[index];

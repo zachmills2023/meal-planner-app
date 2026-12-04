@@ -39,11 +39,11 @@ List<CountrySauce> parseSauceCatalog(String catalogJson) {
         country is! String ||
         country.isEmpty ||
         sauceRecords is! List ||
-        sauceRecords.length != 3 ||
+        sauceRecords.length < 3 ||
         number != countryNumber + 1 ||
         !countryNames.add(country)) {
       throw const FormatException(
-        'Each numbered country must have a unique name and three sauces.',
+        'Each numbered country must have a unique name and at least three sauces.',
       );
     }
     countryNumber = number;
@@ -80,10 +80,9 @@ List<CountrySauce> parseSauceCatalog(String catalogJson) {
 
   if (countryNumber != 100 ||
       decoded['countryCount'] != countryNumber ||
-      decoded['sauceCount'] != sauces.length ||
-      sauces.length != 300) {
+      decoded['sauceCount'] != sauces.length) {
     throw const FormatException(
-      'The sauce catalog must contain exactly 100 countries and 300 sauces.',
+      'The sauce catalog must contain 100 countries and match its declared counts.',
     );
   }
   return List.unmodifiable(sauces);

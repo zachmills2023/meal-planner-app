@@ -12,9 +12,14 @@ COUNTRY = re.compile(r"^### (\d+)\. (.+)$", re.MULTILINE)
 ENTREE = re.compile(r"^#### (\d+)\.(\d+) (.+)$", re.MULTILINE)
 SECTION = re.compile(r"^(?:---|## .+)$", re.MULTILINE)
 FIRST_PROTOTYPE_END = 30
+APP_PROTOTYPE_END = 50
 SECOND_PROTOTYPE_END = 80
 THIRD_PROTOTYPE_END = 100
 FOURTH_PROTOTYPE_END = 150
+FOURTH_REVIEW_END = 153
+FIFTH_REVIEW_END = 203
+SIXTH_REVIEW_END = 253
+SHOPPING_REVIEW_END = 300
 SHOPPING_AMOUNT = re.compile(
     r"^(?P<amount>\d+ \d+/\d+|\d+/\d+|\d+\.\d+|\d+) "
     r"(?:(?P<unit>cups?|tbsp|tsp|lb|oz) )?(?P<name>.+)$"
@@ -47,6 +52,7 @@ COUNT_ITEMS = (
     (r"preserved cabbage leaves", "preserved cabbage leaf", "leaf"),
     (r"preserved sour cabbage leaves", "preserved sour cabbage leaf", "leaf"),
     (r"preserved grape leaves", "preserved grape leaf", "leaf"),
+    (r"dried culinary sorghum leaves", "dried culinary sorghum leaf", "leaf"),
 )
 SHOPPING_SUPPLIES = {
     "baking parchment",
@@ -62,6 +68,10 @@ FIXED_FRYING_AMOUNTS = {
     ("guide:entree:041-2", "lard"),
     ("guide:entree:045-1", "neutral frying oil"),
     ("guide:entree:049-1", "neutral frying oil"),
+    ("guide:entree:055-3", "neutral frying oil"),
+    ("guide:entree:086-2", "neutral frying oil"),
+    ("guide:entree:090-2", "neutral frying oil"),
+    ("guide:entree:098-3", "neutral frying oil"),
 }
 RECIPE = re.compile(
     r"\*\*Description:\*\* (?P<description>[^\n]+)\n"
@@ -121,8 +131,9 @@ def shopping_ingredient(line, recipe_id):
     elif name in SHOPPING_SUPPLIES:
         kind = "supply"
     frying_setup = (recipe_id, name) in FIXED_FRYING_AMOUNTS
-    per_roll_twine = (recipe_id, name) == (
-        "guide:entree:030-2", "food-safe kitchen twine"
+    per_roll_twine = (
+        name == "food-safe kitchen twine"
+        and recipe_id in {"guide:entree:030-2", "guide:entree:064-3"}
     )
 
     return {
@@ -174,7 +185,7 @@ def parse_recipe(body, country_number, entry_number, name):
         "sources": pending_value(match["sources"]),
         "review": match["review"],
     }
-    if (country_number - 1) * 3 + entry_number <= FOURTH_PROTOTYPE_END:
+    if (country_number - 1) * 3 + entry_number <= SHOPPING_REVIEW_END:
         if not re.fullmatch(r"[1-9]\d*", match["servings"]):
             raise ValueError(f"Prototype entrée needs a fixed yield: {recipe_id}")
         recipe["shoppingServings"] = int(match["servings"])
@@ -246,6 +257,11 @@ def main() -> None:
     parser.add_argument("source", type=Path)
     exports = parser.add_mutually_exclusive_group()
     exports.add_argument(
+        "--shopping-prototype-app",
+        action="store_true",
+        help="Export the first 50 shopping-list entrées bundled in the app.",
+    )
+    exports.add_argument(
         "--shopping-prototype-only",
         action="store_true",
         help="Export only the shopping-list prototype countries.",
@@ -265,6 +281,21 @@ def main() -> None:
         action="store_true",
         help="Export shopping-list prototype entries 101 through 150.",
     )
+    exports.add_argument(
+        "--shopping-prototype-154-to-203",
+        action="store_true",
+        help="Export shopping-list prototype entries 154 through 203.",
+    )
+    exports.add_argument(
+        "--shopping-prototype-204-to-253",
+        action="store_true",
+        help="Export shopping-list prototype entries 204 through 253.",
+    )
+    exports.add_argument(
+        "--shopping-prototype-254-to-300",
+        action="store_true",
+        help="Export shopping-list prototype entries 254 through 300.",
+    )
     parser.add_argument(
         "--output",
         type=Path,
@@ -272,7 +303,10 @@ def main() -> None:
     args = parser.parse_args()
     catalog = convert(args.source)
     filename = "entree_catalog.json"
-    if args.shopping_prototype_only:
+    if args.shopping_prototype_app:
+        catalog = select_entries(catalog, 0, APP_PROTOTYPE_END)
+        filename = "entree_shopping_prototype_50.json"
+    elif args.shopping_prototype_only:
         catalog = select_entries(catalog, 0, FIRST_PROTOTYPE_END)
         filename = "entree_shopping_prototype_30.json"
     elif args.shopping_prototype_next_50:
@@ -284,6 +318,15 @@ def main() -> None:
     elif args.shopping_prototype_101_to_150:
         catalog = select_entries(catalog, THIRD_PROTOTYPE_END, FOURTH_PROTOTYPE_END)
         filename = "entree_shopping_prototype_101_to_150.json"
+    elif args.shopping_prototype_154_to_203:
+        catalog = select_entries(catalog, FOURTH_REVIEW_END, FIFTH_REVIEW_END)
+        filename = "entree_shopping_prototype_154_to_203.json"
+    elif args.shopping_prototype_204_to_253:
+        catalog = select_entries(catalog, FIFTH_REVIEW_END, SIXTH_REVIEW_END)
+        filename = "entree_shopping_prototype_204_to_253.json"
+    elif args.shopping_prototype_254_to_300:
+        catalog = select_entries(catalog, SIXTH_REVIEW_END, SHOPPING_REVIEW_END)
+        filename = "entree_shopping_prototype_254_to_300.json"
     output = args.output or Path(__file__).resolve().parents[1] / "data" / filename
     output.write_text(
         json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",

@@ -11,12 +11,18 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUpAll(sqfliteFfiInit);
 
-  test('loads 100 countries with three sauces each', () async {
+  test('loads 100 countries including five sauces for Italy', () async {
     final catalog = parseSauceCatalog(
       await rootBundle.loadString('data/sauce_catalog.json'),
     );
 
-    expect(catalog, hasLength(300));
+    expect(catalog, hasLength(302));
+    final italianSauces = catalog.where((sauce) => sauce.country == 'Italy');
+    expect(italianSauces, hasLength(5));
+    expect(
+      italianSauces.skip(3).map((sauce) => (sauce.id, sauce.name)),
+      [('025-4', 'Sugo all’Arrabbiata'), ('025-5', 'Sugo all’Amatriciana')],
+    );
     expect(catalog.map((sauce) => sauce.countryNumber).toSet(), hasLength(100));
     expect(
       catalog
@@ -49,6 +55,11 @@ void main() {
       protein: 'chicken',
       carbohydrate: 'rice',
       vegetable: 'broccoli',
+      sideCountryNumber: 2,
+      sideCountry: 'Mexico',
+      sideId: 'mexico-side-1',
+      sideName: 'Guacamole',
+      sideDescription: 'Avocado with lime.',
     );
 
     try {
@@ -59,7 +70,7 @@ void main() {
         servings: 3,
       );
       expect(savedMeal.prepMinutes, isNull);
-      expect(savedMeal.ingredients, hasLength(4));
+      expect(savedMeal.ingredients, hasLength(5));
       expect(
         savedMeal.ingredients.every(
           (ingredient) =>
@@ -87,11 +98,13 @@ void main() {
       expect(restoredMeal.prepMinutes, isNull);
       expect(restoredMeal.composition?.sauceName, 'Salsa Verde');
       expect(restoredMeal.composition?.vegetable, 'broccoli');
+      expect(restoredMeal.composition?.sideCountry, 'Mexico');
+      expect(restoredMeal.composition?.sideName, 'Guacamole');
 
       final shoppingList = buildShoppingList([
         PlannedMeal(meal: restoredMeal, servings: 3),
       ]);
-      expect(shoppingList, hasLength(4));
+      expect(shoppingList, hasLength(5));
       expect(shoppingList.every((item) => item.quantity == 3), isTrue);
       expect(shoppingList.every((item) => item.unit == 'portion'), isTrue);
     } finally {

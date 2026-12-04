@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "sauces.md",
   "countryCount": 100,
-  "sauceCount": 300,
+  "sauceCount": 302,
   "countries": [
     {
       "number": 1,
@@ -526,6 +526,16 @@
           "id": "025-3",
           "name": "Salsa Pomodoro / Marinara",
           "description": "The foundational Italian tomato sauce prepared with San Marzano plum tomatoes simmered gently with extra virgin olive oil, smashed garlic cloves or onions, and fresh sweet basil leaves."
+        },
+        {
+          "id": "025-4",
+          "name": "Sugo all’Arrabbiata",
+          "description": "A Roman tomato sauce with garlic and dried red chile, finished with flat-leaf parsley and traditionally tossed with penne rigate."
+        },
+        {
+          "id": "025-5",
+          "name": "Sugo all’Amatriciana",
+          "description": "A tomato sauce from Amatrice made with rendered guanciale, dry white wine, and red chile, traditionally served over spaghetti with grated pecorino."
         }
       ]
     },

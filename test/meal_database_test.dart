@@ -202,18 +202,17 @@ void main() {
     }
   });
 
-  test('persists entrée shopping metadata and planned entrée selections',
+  test('adds the full catalogue while preserving existing planned entrées',
       () async {
     final directory =
         await Directory.systemTemp.createTemp('entree-catalog-test-');
     final path = '${directory.path}/meal_planner.db';
-    final catalogJson =
-        await rootBundle.loadString('data/entree_shopping_prototype_30.json');
+    final catalogJson = await rootBundle.loadString('data/entree_catalog.json');
     final entreeMeals = parseEntreeShoppingPrototype(catalogJson);
     var database = await MealPlannerDatabase.open(
       factory: databaseFactoryFfi,
       path: path,
-      catalogSeeds: entreeMeals,
+      catalogSeeds: entreeMeals.take(50),
     );
 
     try {
@@ -244,8 +243,12 @@ void main() {
       database = await MealPlannerDatabase.open(
         factory: databaseFactoryFfi,
         path: path,
+        catalogSeeds: entreeMeals,
       );
-      final restored = (await database.getMeals()).singleWhere(
+      final expanded = await database.getMeals();
+      expect(expanded, hasLength(300));
+      expect(expanded.map((meal) => meal.id), contains('guide:entree:100-3'));
+      final restored = expanded.singleWhere(
         (meal) => meal.id == 'guide:entree:001-1',
       );
       expect(restored.entreeDetails!.reviewStatus, 'complete');
